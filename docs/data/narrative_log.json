@@ -4183,5 +4183,110 @@
     ],
     "at": "2026-11-29T11:42+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-11-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "alaska-lng-trade-2026",
+    "kind": "update",
+    "verdict": "reignite",
+    "reason": "잠잠하던 알래스카 LNG 사업 인허가 승인 및 한국 투자 관련 보도가 최근 다시 이어지고 있습니다.",
+    "status": "applied",
+    "changes": {
+      "status": [
+        "dormant",
+        "active"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "\"인허가 끝, 삽만 뜨면 돼\" 알래스카 LNG 러브콜",
+        "source": "조선일보",
+        "date": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk5IV2ZOYUQ3dnBwTVhQWUJZZlJGVHpwMlZQVlRkSTYzT3BjSHp5bGFTdHRtamkwZjdWcWxDYkF5bGlldU9lUC1Ra2xoQmNEQm4tWDJqcHlnLUk1dnFxelc4WE1uc3N2UW56SXFPMzlKdkt1OEVoNkVLelUtSW5Ya2tRemhKaGJOQ25rZ2VIMU0xbkNrZFBWbU5CSlF2UQ?oc=5"
+      },
+      {
+        "title": "트럼프 \"韓 역사적 투자 덕에 알래스카 LNG 사업 승인\" > 시애틀 뉴스/핫이슈",
+        "source": "SeattleN",
+        "date": "2026-11-28",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSU5IMzhkUklwNFFjQzY5V2ZwejI4WTRFTmRFY3AyV0Yyc1ZmalI2TnpVRlZhcE5KcEQ4Q1R5b3I0YnI1WlktdkVn?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "reignite",
+    "reason": "잠잠했던 AI 밸류에이션 경고와 버블 논쟁에 관한 언론 보도가 최근 다시 집중되고 있습니다.",
+    "status": "applied",
+    "changes": {
+      "status": [
+        "dormant",
+        "active"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "AI 버블 공포 속 엇갈린 베팅…추가 하락이냐, 저가 매수냐 [송현주의 재.밌.돈]",
+        "source": "이코노미스트",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBndmtUM2tqZHJCYnZ5eVhNMlJrWlF4THZEaWhDOUFxVE45V2tXb3pCTXRwNGpTMkY3NGR5bHM0S0hVbk5xX1RzcGtCeC1OQS1tNTAzSXFuNzJQS0RGYjU2eE9R?oc=5"
+      },
+      {
+        "title": "코스피 4000선도 깨질까…AI 버블 붕괴 우려에 커지는 증시 불안 By 인포스탁데일리",
+        "source": "Investing.com 한국어",
+        "date": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96TmVDUjhaTl83SWhfTWN4MmRaVkFHdjcwLWkyQWh3Rk1obnRzeTJfbXVha1RmMi13NzdHS2paUXZjTEtQUEFtVHFlY0V3Z050NGF1Mzl6QWlSRmo1VkN3Zy1HSFY2MDJ5TDJtUDhtTEg?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "nvidia-huang-hearing-2026",
+    "kind": "new",
+    "name": "젠슨 황 미 의회 청문회 및 AI 칩 유출 논란",
+    "reason": "엔비디아 젠슨 황 CEO가 중국으로의 AI 칩 우회 유출 의혹과 관련해 미국 의회 청문회 출석을 앞두면서 시장의 주목을 받고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-11-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "알래스카 LNG 사업과 AI 밸류에이션 버블 논쟁 내러티브가 최근 관련 보도 증가로 재점화되었습니다. 엔비디아 젠슨 황 CEO의 미 의회 청문회 출석 이슈를 신규 내러티브로 반영하고, 미국 중소형 은행 파산 건을 모니터링 후보에 포함했습니다.",
+    "reviews": {
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "재점화",
+      "us-inflation-shock-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "재점화",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기",
+      "금융권 및 인프라 사이버 해킹",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "글로벌 사이버 공격 및 정보 유출",
+      "마이크로소프트 글로벌 서비스 장애"
+    ],
+    "at": "2026-11-30T11:59+09:00",
+    "trigger": "schedule"
   }
 ]

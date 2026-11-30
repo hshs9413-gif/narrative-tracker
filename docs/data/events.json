@@ -28,16 +28,16 @@
     "added_on": "2026-11-11",
     "candidate_since": "2026-10-28",
     "headline": {
-      "title": "앤트로픽, AI株 저가 매수 열기에 10% 급등…공모가 넘겨",
-      "source": "연합인포맥스",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vQU1zeFhRaXVNY3hWN1JlTEZETUozU1czd1ZrR2ExNzVYeHNkU1BnLXhVWWxaa213cXF2SXZhd2huZFVBRllNNVNhTDllSl9VUHhkdldNYmp3M2RsVGVoZlZaeXV0LVp5ZXpaYVhVVHI?oc=5"
+      "title": "[머니네버슬립] 앤트로픽, 상장 나흘 만에 공모가 83달러 하회",
+      "source": "딜사이트",
+      "date": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0Q0xVeXV5d0RiUjVzQjhGWTZNUW82Z0ZaQjhCRldMbmVISjRIQk8xM04xdkNncW0yMFRDa3c0UTVYWE1ncDFGam1EcTVaZzg?oc=5"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "앤트로픽 주가가 저가 매수세 유입에 힘입어 10% 급등하며 공모가를 다시 넘어섰습니다."
+      "reason": "앤트로픽 상장 후 주가가 공모가를 하회하는 등 변동성이 지속되고 있으나 관련 보도가 이어지고 있습니다."
     }
   },
   {
@@ -73,10 +73,10 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yOTNiVkhBR3I3cDhna0Z1SnhkVi1ZajRHaHFNa3RZd1RKWVF4Sl9zUENBZjJXZFBEQjNwRWtXeW5ESWtxNnZ2TUdldXNKZlVaeGlhMDJIdWlCNWwwQmZ2TEt3V2dTaW9PbGQ1ZVZpalhOaUN0ZktZ?oc=5"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "소프트뱅크의 CDS 스프레드가 4년 만에 최고치를 기록하며 AI 투자 부담에 따른 신용 위험 우려가 이어졌습니다."
+      "reason": "소프트뱅크의 CDS 스프레드가 4년래 최고치를 기록하는 등 AI 투자 관련 신용 위험 우려가 이어지고 있습니다."
     }
   },
   {
@@ -85,11 +85,11 @@
     "layer": "political",
     "layer_secondary": null,
     "phase": "shock",
-    "status": "dormant",
+    "status": "active",
     "intensity": "low",
     "trigger_date": "2026-10-16",
     "peak_date": null,
-    "half_life_date": "2026-11-25",
+    "half_life_date": null,
     "assets": [
       "power_infra",
       "krw"
@@ -106,18 +106,17 @@
     "added_on": "2026-10-20",
     "candidate_since": "2026-10-17",
     "headline": {
-      "title": "트럼프 \"韓 역사적 투자 덕에 알래스카 LNG 사업 승인\" > 시애틀 뉴스/핫이슈",
-      "source": "SeattleN",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSU5IMzhkUklwNFFjQzY5V2ZwejI4WTRFTmRFY3AyV0Yyc1ZmalI2TnpVRlZhcE5KcEQ4Q1R5b3I0YnI1WlktdkVn?oc=5"
+      "title": "\"인허가 끝, 삽만 뜨면 돼\" 알래스카 LNG 러브콜",
+      "source": "조선일보",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk5IV2ZOYUQ3dnBwTVhQWUJZZlJGVHpwMlZQVlRkSTYzT3BjSHp5bGFTdHRtamkwZjdWcWxDYkF5bGlldU9lUC1Ra2xoQmNEQm4tWDJqcHlnLUk1dnFxelc4WE1uc3N2UW56SXFPMzlKdkt1OEVoNkVLelUtSW5Ya2tRemhKaGJOQ25rZ2VIMU0xbkNrZFBWbU5CSlF2UQ?oc=5"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
-      "verdict": "유지",
-      "reason": "트럼프 대통령이 한국의 투자를 언급하며 알래스카 LNG 사업 승인을 밝히는 등 잠잠하던 논의가 재조명되었습니다."
-    },
-    "dormant_since": "2026-11-25"
+      "verdict": "재점화",
+      "reason": "잠잠하던 알래스카 LNG 사업 인허가 승인 및 한국 투자 관련 보도가 최근 다시 이어지고 있습니다."
+    }
   },
   {
     "id": "us-inflation-shock-2026",
@@ -147,16 +146,16 @@
     "added_by": "gemini",
     "added_on": "2026-10-16",
     "headline": {
-      "title": "10월 생산자 물가 0.1% 하락…전년 동월 대비 7.2% 상승",
-      "source": "한국공공정책신문",
-      "date": "2026-11-22",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9GNmwzTG9RYkVWNkcyNkxPSzZ3Q180SnBlX2xMMFVKWDFDdzdRMlMtRlVNMGRzb1VBZkp6MEtXLVZ1MGM?oc=5"
+      "title": "USD/JPY, 미 PCE 발표 앞두고 일본은행 금리 인상 기대가 달러 강세 상쇄하며 좁은 범위서 보합세",
+      "source": "www.tmgm.com",
+      "date": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS1Nid2RmN0NiQW1XQmlWOU9pYU52SlVFUmdvZmd3elVBXzNILTFmV3BBMUpHU204bVdkb1FVU3d4Q3dGa2t6NndPbEtrZzBXS3pSbk85TTBva1EtTVY2Q1ZWcEtKWUlrQlo4OWw5TUliN3RoQk84WW5pa2s3ZnE3UmxHeDZNWXZMVWxRVmZDN0tDd2Z1LUtRRW4tcDFkMGd0VmpwOUpFOVZWamVQNnJkNTBBMXZtQU1mNUJacXg0Zng1VTNWcGVza3Q3cmNfel9YVUJsVmMwQVJEelVVQzJVQW5SbXRWRTQz?oc=5"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 인플레이션 지표 관련 기사 및 논의가 급감하며 잠잠한 상태를 유지하고 있습니다."
+      "reason": "미국 물가 지표 관련 파급력이 진정된 상태에서 잠잠한 흐름이 계속되고 있습니다."
     },
     "dormant_since": "2026-11-20"
   },
@@ -193,10 +192,10 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVl9Zd2U4eG54Q1FKM0dTWHhJcnYwQ1p2WU9EeUlQcWg0SEZwRVRDMTNvWGpNeVRoajNQMDluUFZlaVlQQ0pFdVFBbnBhalVnM1R5QzJDcjg1V2NLcUtKQUQ4QjQwNng2dlE4RUJtUGQzMnNm0gF0QVVfeXFMTlhDbVpjS2xrdEF3NGxNTHhxNjk1V3lmc1BGTnhYbEI1cUx1YWY3Y3VQdUVxWm50LW5DVjVDeWJKZDMzSnl5cjUxUDBkSGJ6M0xRa3FhNWllZkFvU0E3WlpwaTBHZUU1QWlFQUlfOUJKQUE3Zzc?oc=5"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "인터넷우체국과 저축은행 등 주요 기관 및 금융권의 개인정보 유출 피해 보도가 계속되고 있습니다."
+      "reason": "인터넷우체국과 저축은행 등 주요 기관 및 금융권의 개인정보 유출 해킹 피해가 잇따라 발생하고 있습니다."
     }
   },
   {
@@ -308,16 +307,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "S&P의 프랑스 신용등급 전망 하향과 미 국채 금리 상승으로 글로벌 국채 시장 불안이 지속되고 있습니다."
+      "reason": "S&P의 프랑스 신용등급 전망 하향 조정 등 주요국 재정적자 확대 우려가 채권 시장 불안 요소로 작용하고 있습니다."
     },
     "headline": {
-      "title": "S&P, 프랑스 신용 등급 전망 ‘부정적’…재정 적자·정치 갈등 우려",
-      "source": "조선일보",
-      "date": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnNvWlI1dWpHcGRqSkxSSlEtVFpBTTBlWUJFd2dySnFTRjNvZndUQzd1Q0NTelp6SUJQeDBscEw4cXBwMmdzMll0LVFacVlXcDQ5MWljSG1reENKeXRRZGhjZGUtcFhkNW1MMldxZS04aWRXaHJ5eG1SZGlVcUZLTncwcmk0QmNDdW80eUlOSE8zNnJRYXVEWWhBajNlZw?oc=5"
+      "title": "S&P, 프랑스 신용등급전망 '부정적'…재정적자·정치혼란 경고",
+      "source": "연합뉴스",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yZXhZSzlhcVp5NE01aGxkTmM1VnFjUTFJeDM2RXhpNlRsd2RDTVJFQktUaVZhN3BGSGNzR1ZOUlgtdktDaGtCMDY2U2VBazlBMzJFWEFkLU5sVDDSAWBBVV95cUxPQ1RaXzRLSXE4bnFkMUowQTY0U2NMcHhqX290Rk9iVS03d0EwVmFOVnhBMkRsX3p3bDNtOXA0UzNVM2VoUElVRFMzSTZTNDh1enluRm1UOWpYRWJ6U1FOS3Q?oc=5"
     }
   },
   {
@@ -350,16 +349,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "코스피 하락장에 신용 잔고가 13개월 만에 최저치로 떨어지는 등 빚투 연체 및 반대매매 우려가 팽팽합니다."
+      "reason": "증시 하락장에 신용 잔고가 13개월 만에 최저치로 감소하는 등 빚투 레버리지 투자 여파가 지속되고 있습니다."
     },
     "headline": {
-      "title": "[머니플로우] 하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저",
-      "source": "연합뉴스",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNNWpHaUd2ODhFVkRlTzZIdXNQanBDaWZxSFhpa1NXMXVlT21lNk9GUl8tVkp4ekpEaE9saHZmUHc4UmNJaVRKczQzUHU3X2REVFJBb25JRlV0c0c2UWtaWtIBYEFVX3lxTFBNNWpHaUd2ODhFVkRlTzZIdXNQanBDaWZxSFhpa1NXMXVlT21lNk9GUl8tVkp4ekpEaE9saHZmUHc4UmNJaVRKczQzUHU3X2REVFJBb25JRlV0c0c2UWtaWg?oc=5"
+      "title": "하락장에 ‘빚투’ 급감...신용 잔고 13개월 만에 최저",
+      "source": "Chosunbiz",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZG4tTjBCeTNNRTZJRUN6U2FDdVl6ZExadTZ6eHh4Q2JVRDY5RDNhcGo0U1BiVmNEWEFvbExOS3NoVVktTUF5ZXdOcnBJNFR6RjVtQnpWajNQWE9laVYyWW9UcFZJcnFEeHVQeUlOcjEyU3JKXzdQX0Nzb084MWFGcWUyVHpMLTE40gGcAUFVX3lxTE1HM0ZFSFp0WXJ1UWJqb2xvZ29taVQyWmlpNFRDelZGNDJxWS1wVkdRTnRFUjQtdW5BWllvS2piYkZKR0dBWGlUaEIyRVNfYkh6N294RVhwUGt3cVlNWU12UGMxazdLOG0ycWx2SndHNWtpZDZJMTVLNmc4aWxqcTREVC1aa08tMVF6Z1R4dmstRFB1UEUxdjl4NW94Mw?oc=5"
     }
   },
   {
@@ -391,10 +390,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "도쿄 소비자물가 상승 폭이 확대되면서 일본은행의 12월 추가 금리 인상론이 강화되고 있습니다."
+      "reason": "일본은행의 12월 추가 금리 인상 가능성이 제기되면서 엔화 및 국채 시장의 관심이 계속되고 있습니다."
     },
     "headline": {
       "title": "일본은행, 금리 인상 속도 빨라지나…12월 추가 인상론 부상",
@@ -433,16 +432,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "향후 발표될 미국 고용보고서 결과가 증시 방향과 금리 정책 경로의 핵심 변수로 떠올랐습니다."
+      "reason": "미국 고용 보고서 발표를 앞두고 고용 냉각 여부와 금리 결정에 미칠 영향에 관심이 쏠려 있습니다."
     },
     "headline": {
-      "title": "[증시 전망] 코스피 반등 가를 젠슨 황 청문회·미국 고용지표",
-      "source": "세이프머니",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aFFDU3JQZ2g0N1dFNzNQX0VqQ3NzOHplYWNyakpiay1KR01BTkJzRDVtMDQ1NVZ5em9MbnJuSDA2R1BKRTZVQk1ZTEpUanlLcERMTDg2Zk5MaFQ4X25BNk5RWVBZalFYMGRrU0RR?oc=5"
+      "title": "[뉴욕채권-주간] 美 고용, 인플레 압력으로 가세할까…임금 '다크호스' |",
+      "source": "연합인포맥스",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94dkMwSkllM0pKNzJHTE94TU9QOVhxU2dReVFTb0RVTFotQWRTMV9ZcjB2eTByS1FEdGdLbkxNLVFaWWRienRrTWc0UUpWWktvTGdlYnFPdU9JeFYtTFlwYWlXS21IVFpWOU1YTVhCWmVfcU91?oc=5"
     }
   },
   {
@@ -517,16 +516,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "호르무즈 해협 내 유조선 공격과 중동 지역 긴장 고조로 국제유가가 반등세를 보였습니다."
+      "reason": "호르무즈 해협 내 유조선 공격과 중동발 공급 불안으로 국제유가 변동성이 유지되고 있습니다."
     },
     "headline": {
-      "title": "국제유가 하락세 멈추나…중동 긴장 고조에 상승",
-      "source": "KBS 뉴스",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocEVVWlViZTlJbGNTcDVYbGZocU1PYldObEsxNkM4aG5HeExCcGsyRkZUUlJpT19odE1NVV9PdnYzWDRsZWl5bjZaQVY0dUlYaFJBb1JoXzhBVVU?oc=5"
+      "title": "호르무즈 기뢰 피격 소식에 유가 94달러대…중동 공급 불안 재부각",
+      "source": "글로벌이코노믹",
+      "date": "2026-11-26",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQckZtclFiLVdRV3hCZVpQaXNDQVo0SGZxeGdPckNyYjNNUWJzWk5YUndVN2xiYmVBN0ZDSnk1d3R1UEtScFBvMldvTi0tRFE4TmtkUVR1WkFSbEhzOHo0aHkyam1pQnVtNm8wODEwNGRNMk9hOFc3ZXpnSVdoUjBac1dKdUJCYi1O?oc=5"
     }
   },
   {
@@ -536,8 +535,8 @@
     "phase": "shock",
     "trigger_date": "2024-01-01",
     "peak_date": null,
-    "half_life_date": "2026-11-25",
-    "status": "dormant",
+    "half_life_date": null,
+    "status": "active",
     "intensity": "high",
     "assets": [
       "equity_bigtech",
@@ -554,18 +553,17 @@
     ],
     "notes": "구조테마 층. 수년 주기로 잘 안 뒤집히나 실적 시즌마다 변동성 확대.\n[10-11 검증] 빅테크 4사 2026 설비투자 전망 약 7,250억 달러, 엔비디아 10월 첫 주 사상 최고가 후 조정, 버블 경고 확산. 7/28 코스피 반도체 레버리지 붕괴(-10.84%). 키워드는 언급량이 66일 중 57일 100건 포화라 더 좁힘.",
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
-      "verdict": "유지",
-      "reason": "AI 버블 논쟁과 데이터센터 밸류에이션 부담에 관한 시장 매체들의 경고 및 저가 매수 공방이 지속되고 있습니다."
+      "verdict": "재점화",
+      "reason": "잠잠했던 AI 밸류에이션 경고와 버블 논쟁에 관한 언론 보도가 최근 다시 집중되고 있습니다."
     },
     "headline": {
       "title": "AI 버블 공포 속 엇갈린 베팅…추가 하락이냐, 저가 매수냐 [송현주의 재.밌.돈]",
       "source": "이코노미스트",
       "date": "2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBndmtUM2tqZHJCYnZ5eVhNMlJrWlF4THZEaWhDOUFxVE45V2tXb3pCTXRwNGpTMkY3NGR5bHM0S0hVbk5xX1RzcGtCeC1OQS1tNTAzSXFuNzJQS0RGYjU2eE9R?oc=5"
-    },
-    "dormant_since": "2026-11-25"
+    }
   },
   {
     "id": "tariff-shock-2025",
@@ -596,16 +594,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국의 새 관세 정책이 시행될 경우 평균 관세율이 상호관세 무효화 이전 수준으로 되돌아갈 위험이 지적되고 있습니다."
+      "reason": "미국의 관세율 재인상 추진으로 평균관세율이 상승할 것이라는 분석 속에 여파가 이어지고 있습니다."
     },
     "headline": {
-      "title": "美 새 관세 시행땐 평균관세율 13.9%…상호관세 무효화 전으로",
-      "source": "연합뉴스",
+      "title": "\"美 새 관세 시행시 평균관세율 13.9%\"…상호관세 부활 수준",
+      "source": "연합뉴스TV",
       "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VUHdDOGdWaF9HSFpqM202VTZoX3JjVkYxb1NpTVEtRmZRaEFjUU11QS1iN3IxamNMZ1hLUEZGUmdvRWV3aEUxNXBqNFpaLXNLeU1jYmxCdGxEbkRlRHRzMdIBYEFVX3lxTE1VUHdDOGdWaF9HSFpqM202VTZoX3JjVkYxb1NpTVEtRmZRaEFjUU11QS1iN3IxamNMZ1hLUEZGUmdvRWV3aEUxNXBqNFpaLXNLeU1jYmxCdGxEbkRlRHRzMQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTkVGNC1IejFyck0zNFdEMXBoRmdESlFYQVlCcl9rcmwwZ2x1TjNmQmNsaExzYkkzV2VqODJZZl9yeDBoUXNoamJranp3NkJ6RjVibzFvaVA5YmtLVE51QVYzX2dLb3M?oc=5"
     }
   },
   {

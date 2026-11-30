@@ -3,15 +3,15 @@
     "key": "한국은행기준금리인상및경제전망상향",
     "name": "한국은행 기준금리 인상 및 경제 전망 상향",
     "first_seen": "2026-11-26",
-    "days_seen": 4,
-    "last_seen": "2026-11-29",
-    "why": "한은의 기준금리 인상 결정 이후 금융시장 여파와 가계대출·금리 사이클 향방에 대한 논의가 이어지고 있습니다.",
+    "days_seen": 5,
+    "last_seen": "2026-11-30",
+    "why": "한은의 기준금리 인상 결정 이후 채권 시장 반응과 시중 금리 추이를 계속 관찰합니다.",
     "evidence": [
       {
-        "title": "\"빚 줄이고 현금 늘려라\"…기준금리 3.25% 시대, 재파가 조언한 대응 전략",
-        "source": "뉴스1",
-        "date": "2026-11-28",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15S1hMVmhaV2ZYdnFrN0VzQlh5ZUNrRkJqWlpsRExVOFpSdldBeUFBLVNLZVgwMHRyV1ZrSDBnVGEyS2RDd1NLcnZzWTcxSEJBR1F4QjBKNERXcXNHam95dUhn?oc=5"
+        "title": "[채권금리 POLL] 금통위 소화 속 제한적 반등 시도…3년 3.68%·10년 3.90%",
+        "source": "연합인포맥스",
+        "date": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pNDg1aDFRazVYX3owLVZHaVcxRG5tVTN5YmVRelctM2EzNXJId3JEQ1BMOVZZa19QZlE1aG1yR2p4VmhhYjNTUkwyTHhwNnFoNnlyZ0xTN2tUYkhybWJOSlMtcWg3MDY2MXBNdUEyYWI?oc=5"
       }
     ]
   },
@@ -19,15 +19,37 @@
     "key": "미국중소형은행파산및금융불안",
     "name": "미국 중소형 은행 파산 및 금융 불안",
     "first_seen": "2026-11-29",
-    "days_seen": 1,
-    "last_seen": "2026-11-29",
-    "why": "유나이티드 피델리티 은행의 자산 압류로 2024년 이후 최대 규모의 미국 은행 파산 사건이 발생해 금융권 여파를 주시합니다.",
+    "days_seen": 2,
+    "last_seen": "2026-11-30",
+    "why": "유나이티드 피델리티 은행 폐쇄로 2024년 이후 최대 규모의 미국 은행 파산이 발생해 금융권 여파를 지켜봅니다.",
     "evidence": [
       {
-        "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
-        "source": "CNBC",
-        "date": "2026-11-28",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFNMakFiaWlRTE51Q1Juc2RsNE1wOGhhckg0dlkwcTdZc0NHREpiZU92LXRGWkNram90Yi13SEhDVjVHVS1tMXdzMWcxdmFnLUFFOVFLb0JNOEhfYkNlaWh2SGVMWDBMZ1VpRGdERmtDcjF6ZVRmZktYU3B1RkRKeDJGTDRPWjlJM1pneGtkLTJKUW1Ic1N5c0JNTHB4NUhYVDhmddIBqgFBVV95cUxPZEVSbVlaemZRMFlWNVliVV9fZXBDLUVhMEdLbGhoZFNQaFN1Wldsd3prQ01ZRmhzdXAwZm9ONWJ4QnoxRGJIcFFjS1NRaUp0QkFjZGI2VThORk9pUzUxekg2UGJ6MFlqMUJxaFc1bGZLSERxakM2RU9ZNXBlQWVNTXAzb1JWQ0FyVUdBclFHUXJFcEJfbEhSWEl4RkRNaWdqQ1dpeFByRXAtZw?oc=5"
+        "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
+        "source": "The Washington Post",
+        "date": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "opec생산목표합의연기",
+    "name": "OPEC+ 생산 목표 합의 연기",
+    "first_seen": "2026-11-30",
+    "days_seen": 1,
+    "last_seen": "2026-11-30",
+    "why": "OPEC+가 생산 목표 재조정을 내년 6월로 연기함에 따라 회원국 간 갈등과 유가 영향을 주시합니다.",
+    "evidence": [
+      {
+        "title": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보)",
+        "source": "연합인포맥스",
+        "date": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xenJPQ0xMeUh6X2xJTFdCRXpscDJHcFR2ci1lNDE2bDhLWHRVQXJQS3ZVNV96dm1SaVJzX1puLTdQc2wzSEhTcEgxRUxjSlk1c3VMelV6bENad01IVGk1NUpsWGY0ZGd5LWRDeVJJNmg?oc=5"
+      },
+      {
+        "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "date": "2026-11-29",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk90YkQweXRqZTJsaTV0NGdLMkVraUlmajM1anZwZGYyaU5kUTZiLWRZaExxUk4xNDZlNEV6LTBuWTMxVWw2SVZTemJoeEdfajNnSV9zYlhOMUo4bUZvTUswSFNPcUx3clFOVDltd0U1V1BUMHJyY0w5UjQ0R2pXbEtJTi1GakdXYUtWRy1wRXEwVThJRWQzQ3Y3MjI4aGtWWWRSaGRpWU11Zw?oc=5"
       }
     ]
   },
@@ -120,22 +142,6 @@
         "source": "Ars Technica",
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3N2cjRYc2MyZTh4cGdIbjB4a2dac0h2VG5TN21RdllmQjdhNHg2UWNsRVNpaGUyUmFibjkwT1JEOWx2WE5QTmtXYUk2SXR3Y2VsQ3NBRFYzOUlIOXp3cHZYV0pabktqQlBnaUttQlFZcVlMMU90SGphZjJuREVsSnBLZEJBd0tuY0VFY0lKRU1feUVpMm5pa2FrcnRrMTZrYjlpbjA1aldzRDg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국faa전국항공기운항전면중단",
-    "name": "미국 FAA 전국 항공기 운항 전면 중단",
-    "first_seen": "2026-11-14",
-    "days_seen": 5,
-    "last_seen": "2026-11-25",
-    "why": "시카고 오헤어 공항 등 전산 장비 장애로 인한 항공기 지연 보도가 이어져 추이를 주시합니다.",
-    "evidence": [
-      {
-        "title": "Equipment outage delays several flight at O’Hare",
-        "source": "WGN-TV",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFTeU11blUxRkktRS1VSXpQelBvUDhHak9oNkdRVEg3bVdmMU00RnNqaHAxY2kwMEdaZDhfYWtETTRBMHVRN0wwVVJJSEMzUGY4YjZ5S1Jac29UcmJOYVJYUHBhYnR2a284OXdMNW13bFNQY0dUZVMwSlc5eF8zcm9TamdFMXZ0cWZQSUk1MNIBlAFBVV95cUxNaDk0c185aVZxTnhSenIyY2k5SWpyRHlqblppSzF5WkdvczBFLWowQlZXT1g0WlR6dXNYQi1aUmw1QnhhcUc2UFhEQnpHNFFRQTJTdkdJRXlDbHZwdEpITE9wS01CQ0NQQXpaUFVEa05XLXFnS1NJLUhzT3FEc3pFRzV5WjNiN05weXlyOU1RSHNNZ2VT?oc=5"
       }
     ]
   }

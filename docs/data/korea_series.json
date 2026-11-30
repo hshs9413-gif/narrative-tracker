@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T03:45:18+00:00",
+  "fetched_at": "2026-11-30T02:57:33+00:00",
   "source": "한국은행 ECOS Open API",
   "series": [
     {
@@ -12,8 +12,8 @@
       "cycle": "D",
       "unit": "연%",
       "first": "2023-01-01",
-      "last": "2026-11-26",
-      "count": 1426
+      "last": "2026-11-27",
+      "count": 1427
     },
     {
       "column": "ktb3y",
