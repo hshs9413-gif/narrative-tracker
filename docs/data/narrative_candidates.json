@@ -3,15 +3,15 @@
     "key": "한국은행기준금리인상및경제전망상향",
     "name": "한국은행 기준금리 인상 및 경제 전망 상향",
     "first_seen": "2026-11-26",
-    "days_seen": 5,
-    "last_seen": "2026-11-30",
-    "why": "한은의 기준금리 인상 결정 이후 채권 시장 반응과 시중 금리 추이를 계속 관찰합니다.",
+    "days_seen": 6,
+    "last_seen": "2026-12-01",
+    "why": "금리 인상 결정 이후 시중 금리 반응과 주담대 영향 등을 계속 지켜봅니다.",
     "evidence": [
       {
-        "title": "[채권금리 POLL] 금통위 소화 속 제한적 반등 시도…3년 3.68%·10년 3.90%",
-        "source": "연합인포맥스",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pNDg1aDFRazVYX3owLVZHaVcxRG5tVTN5YmVRelctM2EzNXJId3JEQ1BMOVZZa19QZlE1aG1yR2p4VmhhYjNTUkwyTHhwNnFoNnlyZ0xTN2tUYkhybWJOSlMtcWg3MDY2MXBNdUEyYWI?oc=5"
+        "title": "[사설]기준금리 인상, 주담대는 15년 만에 최고… ‘빚투 시대’ 저문다",
+        "source": "동아일보",
+        "date": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdHR3MXZoSElJN2I1QjlKZVhDMjc5Z0IzdzdCekJXd2lZTWRHd2xqYi1iSUdQYW9fdGNaQmZUZC1zT011aUdKNlk4VGpKWk9FWFk0UWxiSFBBOGt2bUt2Uy03Y1B4azlfYnVzMUpLSGNqN2FIU1HSAWZBVV95cUxQMzhKZUdaQmVyeTR2MGpLUnJSOUtVZWVfWFpCWDFNcUpoVnJVb2YxSjZMY1ljcTRpODNqcUZVUlptdVFMT0tLNm9nVnZUQTdaZEFjeXFMWVVianJRallGMkJObEVaS3c?oc=5"
       }
     ]
   },
@@ -19,15 +19,15 @@
     "key": "미국중소형은행파산및금융불안",
     "name": "미국 중소형 은행 파산 및 금융 불안",
     "first_seen": "2026-11-29",
-    "days_seen": 2,
-    "last_seen": "2026-11-30",
-    "why": "유나이티드 피델리티 은행 폐쇄로 2024년 이후 최대 규모의 미국 은행 파산이 발생해 금융권 여파를 지켜봅니다.",
+    "days_seen": 3,
+    "last_seen": "2026-12-01",
+    "why": "유나이티드 피델리티 은행 폐쇄 여파와 퍼스트 시티즌스의 자산 인수 등 금융권 영향을 계속 추적합니다.",
     "evidence": [
       {
-        "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
-        "source": "The Washington Post",
-        "date": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWgxZS11dXZ1VEt5dXlIQXRyWnZ1NWJTVmI5TS16eFV2V2ZPbkxlZHQwaDN6TmY4RU5uZ3V0VGdLQ1M4OTVYcXROM2lfVXNVaHc3UV9uMF9kdFRBcTBROVhZdjZ4SFdVVmh5QjRoc0hXMFpwNFhxZ21Vb3dRdlU2TzVmSDlKVUU3RGRoaUJwcDEzWEhlcFpCeUZBXzRWdmM2YnJpSExDUDZnWjRxTmNNMWs5U01DaUhpN183QWw3QzRydw?oc=5"
+        "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
+        "source": "Yahoo Finance",
+        "date": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTl93Mzhkb1VPcWE3NXhKU0RBcUVVNjZaY0RQNDhFdVc0a19pWUtrR1RkdjNSTGNWX2M2RVRaU0s5djhndXc0eUt4TU8xMGpOMGt2X1MwU3ZOR0FGM0s3eDNCREdTclAxRjF1S3hXTEdBbmNCZGw2ODNpZG02aDdKZzVSdE1wa3RaMmVEU01nalJhVFpDQU5RVWJxN1FwcDlPSk0wWTBaV0R0ZjdyRjNEWDVOZnhBeFpXeEN3cTZNMEJqdlNmYzdlTF9wMmwxRjVHeFk3aU5CdldWeEJnQVE?oc=5"
       }
     ]
   },
@@ -35,21 +35,15 @@
     "key": "opec생산목표합의연기",
     "name": "OPEC+ 생산 목표 합의 연기",
     "first_seen": "2026-11-30",
-    "days_seen": 1,
-    "last_seen": "2026-11-30",
-    "why": "OPEC+가 생산 목표 재조정을 내년 6월로 연기함에 따라 회원국 간 갈등과 유가 영향을 주시합니다.",
+    "days_seen": 2,
+    "last_seen": "2026-12-01",
+    "why": "생산 목표 재조정이 내년으로 연기됨에 따른 산유국 간 갈등과 유가 영향을 관찰합니다.",
     "evidence": [
       {
-        "title": "OPEC+, 생산 목표 재조정 내년 6월로 연기…회원국 간 이견(종합2보)",
+        "title": "[뉴욕유가] 공급 과잉 우려·이라크 탈퇴설 여진에 강세 후 반락",
         "source": "연합인포맥스",
-        "date": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xenJPQ0xMeUh6X2xJTFdCRXpscDJHcFR2ci1lNDE2bDhLWHRVQXJQS3ZVNV96dm1SaVJzX1puLTdQc2wzSEhTcEgxRUxjSlk1c3VMelV6bENad01IVGk1NUpsWGY0ZGd5LWRDeVJJNmg?oc=5"
-      },
-      {
-        "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "date": "2026-11-29",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk90YkQweXRqZTJsaTV0NGdLMkVraUlmajM1anZwZGYyaU5kUTZiLWRZaExxUk4xNDZlNEV6LTBuWTMxVWw2SVZTemJoeEdfajNnSV9zYlhOMUo4bUZvTUswSFNPcUx3clFOVDltd0U1V1BUMHJyY0w5UjQ0R2pXbEtJTi1GakdXYUtWRy1wRXEwVThJRWQzQ3Y3MjI4aGtWWWRSaGRpWU11Zw?oc=5"
+        "date": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaaDJZTzJFSkFZS1RseVZmVU5LY3kzcWl5NnZlY2w5NXpXbzZ5NDBoZnpmcXRwb1I3NUUtaG5kaF9wSGxuRnp6NFlYZE0yZGllTF93YUxmeGtfTUdLaDlfTXdXQzAxTHpGUnBFd3Azc1TSAXRBVV95cUxONV9oTzRHdTdyckgtRXV6cUM1SWNrdjduSF8zRDFZT0hRZXc4WjRFcnBCNVVyM3dOMkM3ckVPUnBkLXBGZ1RtZGFLT292UktRSlhXbE9OUEItcTh5U1RERkZTTzJQamlqbnZyVWtIanhXWEV0VA?oc=5"
       }
     ]
   },
