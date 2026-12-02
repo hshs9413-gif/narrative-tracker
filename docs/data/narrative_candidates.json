@@ -3,15 +3,15 @@
     "key": "한국은행기준금리인상및경제전망상향",
     "name": "한국은행 기준금리 인상 및 경제 전망 상향",
     "first_seen": "2026-11-26",
-    "days_seen": 6,
-    "last_seen": "2026-12-01",
-    "why": "금리 인상 결정 이후 시중 금리 반응과 주담대 영향 등을 계속 지켜봅니다.",
+    "days_seen": 7,
+    "last_seen": "2026-12-03",
+    "why": "금리 인상 이후 시중 금리 반응과 주담대 등 금융권 영향 추이를 지켜봅니다.",
     "evidence": [
       {
-        "title": "[사설]기준금리 인상, 주담대는 15년 만에 최고… ‘빚투 시대’ 저문다",
-        "source": "동아일보",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdHR3MXZoSElJN2I1QjlKZVhDMjc5Z0IzdzdCekJXd2lZTWRHd2xqYi1iSUdQYW9fdGNaQmZUZC1zT011aUdKNlk4VGpKWk9FWFk0UWxiSFBBOGt2bUt2Uy03Y1B4azlfYnVzMUpLSGNqN2FIU1HSAWZBVV95cUxQMzhKZUdaQmVyeTR2MGpLUnJSOUtVZWVfWFpCWDFNcUpoVnJVb2YxSjZMY1ljcTRpODNqcUZVUlptdVFMT0tLNm9nVnZUQTdaZEFjeXFMWVVianJRallGMkJObEVaS3c?oc=5"
+        "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
+        "source": "머니투데이",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USFpsWTllWWVwc0J5cnpEQ2llUF9yZU84YTMwTlptZXdfakhncjYzNE1sdFVyVjd4QWI5Ni1XakJwMnhady1XQzlsRnFOZWFXZ2M2cDA1WmtlaXdkM2NlY0xKeUFFWnZy0gFuQVVfeXFMTm1WclVtNDNxWEpkeUhzUURlTk9wQ0ZybGdvOXduemVDMHVDLXhzM2RzU29GZHhEb3lTQ2lvTmhMMnhkNWdtNDhOZzBvaDBQYW1sQWRLUTdrcnEyM2tpdjhXRmxrT2pzakdmNzVXNnc?oc=5"
       }
     ]
   },
@@ -19,15 +19,15 @@
     "key": "미국중소형은행파산및금융불안",
     "name": "미국 중소형 은행 파산 및 금융 불안",
     "first_seen": "2026-11-29",
-    "days_seen": 3,
-    "last_seen": "2026-12-01",
-    "why": "유나이티드 피델리티 은행 폐쇄 여파와 퍼스트 시티즌스의 자산 인수 등 금융권 영향을 계속 추적합니다.",
+    "days_seen": 4,
+    "last_seen": "2026-12-03",
+    "why": "은행 폐쇄 여파와 자산 인수 관련 금융권 파급력을 계속 추적합니다.",
     "evidence": [
       {
-        "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
-        "source": "Yahoo Finance",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTl93Mzhkb1VPcWE3NXhKU0RBcUVVNjZaY0RQNDhFdVc0a19pWUtrR1RkdjNSTGNWX2M2RVRaU0s5djhndXc0eUt4TU8xMGpOMGt2X1MwU3ZOR0FGM0s3eDNCREdTclAxRjF1S3hXTEdBbmNCZGw2ODNpZG02aDdKZzVSdE1wa3RaMmVEU01nalJhVFpDQU5RVWJxN1FwcDlPSk0wWTBaV0R0ZjdyRjNEWDVOZnhBeFpXeEN3cTZNMEJqdlNmYzdlTF9wMmwxRjVHeFk3aU5CdldWeEJnQVE?oc=5"
+        "title": "Fleeing Stocks at 63, She Parks $700,000 of Her 401(k) in a Corporate Bond Fund for Safety. As Banks Dump Data Center Loans, a 5% Slide in Her \"Safe\" Fund Would Cost Her $35,000",
+        "source": "24/7 Wall St.",
+        "date": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQWjRveUUwd1pmcTloUU1WRXd4UjRHVnZ1RDYzcVZGeU5xTmYybGxza3FUQVdKNTZqYWM4ZDdvU2NRdDlNNGp1Nzg4ZjA0S2phX3U1d0d1M255WFJkWmRVM3FObnM1cU1uWmVyaW11amEybXlaYnZDNW9EUXgzYlR2dDdaVnp2ald6Z1d3eDFXRXVGRmhYQkJPNTVwLXVNX3FFZGNQa2JLZkMxMEZRSjFpeHpZcXY5SEtLckZmVEFNNDR0VkhnTlFKNGU1VXZENFVxdHJLQml3Ql9YTThvRjhoYnFFRzMwbUJ5aTQxVV9GX20tVk1EVV9SeGZ0OGNYZk5SSG1tZklSaHQtalc0cElYNldTQ04wQVFrZzZSU1NGM19HcU9zM2JJRkFJenFpVUw3SHktdE1ON3F0Z1ZZ?oc=5"
       }
     ]
   },
@@ -35,15 +35,15 @@
     "key": "opec생산목표합의연기",
     "name": "OPEC+ 생산 목표 합의 연기",
     "first_seen": "2026-11-30",
-    "days_seen": 2,
-    "last_seen": "2026-12-01",
-    "why": "생산 목표 재조정이 내년으로 연기됨에 따른 산유국 간 갈등과 유가 영향을 관찰합니다.",
+    "days_seen": 3,
+    "last_seen": "2026-12-03",
+    "why": "생산 목표 연기에 따른 산유국 갈등과 국제 유가 영향성을 관찰합니다.",
     "evidence": [
       {
-        "title": "[뉴욕유가] 공급 과잉 우려·이라크 탈퇴설 여진에 강세 후 반락",
-        "source": "연합인포맥스",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaaDJZTzJFSkFZS1RseVZmVU5LY3kzcWl5NnZlY2w5NXpXbzZ5NDBoZnpmcXRwb1I3NUUtaG5kaF9wSGxuRnp6NFlYZE0yZGllTF93YUxmeGtfTUdLaDlfTXdXQzAxTHpGUnBFd3Azc1TSAXRBVV95cUxONV9oTzRHdTdyckgtRXV6cUM1SWNrdjduSF8zRDFZT0hRZXc4WjRFcnBCNVVyM3dOMkM3ckVPUnBkLXBGZ1RtZGFLT292UktRSlhXbE9OUEItcTh5U1RERkZTTzJQamlqbnZyVWtIanhXWEV0VA?oc=5"
+        "title": "석유협회 “최고가격제는 최후수단…안정시 시장 기능 회복해야”",
+        "source": "KBS 뉴스",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42TTA0OHhEN3F4bUtXd3NxN2VFU29jRmQ3RkZEOXc0UXFoakVZeHBIaUFlVnpBLWxVQkh6ZEFLV0NwNWNDcExnVldEXzJPWGRfTi1tSDRWdHpfTUU?oc=5"
       }
     ]
   },

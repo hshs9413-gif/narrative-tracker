@@ -1,11 +1,11 @@
 {
   "ism_pmi": {
-    "value": 55.5,
-    "as_of": "2026-10-01",
-    "source": "ISM Manufacturing PMI — PR Newswire 'Manufacturing PMI® at 55.5%; October 2026 ISM® Manufacturing PMI® Report' (2026-11-02), Gemini 추출·제목 일치 확인",
+    "value": 55.4,
+    "as_of": "2026-11-01",
+    "source": "ISM Manufacturing PMI — PR Newswire 'Manufacturing PMI® at 55.4%; November 2026 ISM® Manufacturing PMI® Report' (2026-12-01), Gemini 추출·제목 일치 확인",
     "note": "ISM PMI는 무료 시계열이 없어 보도자료 헤드라인 숫자를 쓴다. 매달 2일 이후 Gemini가 기사 제목에서 수치를 확인해 자동 갱신(scripts/gemini_manage.py) — 제목에 숫자가 그대로 있을 때만 반영.",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeXZFdHl4Z1dCVlg3UnRpOXZQMDJlU0dGbkJGXzZDMEN3RzAxZ1hXd2VtTDc4bE5zQzdzMXZQTTlmRWNmYlRoMHVWVUNBR0NiYkw3NEVrNWhWYjRoc0pOUF9YWlRuMmxkRzlrckUtZ1Npc3l5WjBFYURtRldsaDQtN3JKZk1LWlB1ZHY1VEFpYXh1RWtNamlyWjdXLUpMMW04bHBfajJicVRDSjA3X3c2MG5sSEk5dWd6YnM0MzIxTEg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3diYkx0QkhYbDlVYXFMUHc5aXZMUHFsdUxyTzZZZXhKMWRvQzNEcVg2NFRlR1NhRC1kMzVjTU5NQk5pX3ZveGEwbmhkWnJ6WFpOVjc4RXgxTmctNmFZS2VaWE9aRnM4SjRoSDRBSTZud0tzMmdvU1NzRlFWaXM2cURuY3dxQlRPcThpNi1YMk14Y2gwWEdMY2dpMEQyMTNqazRpbHNST1R0cG1TZkZTcExOYjF5OEhheXBOSGpfR3NUQQ?oc=5",
     "updated_by": "gemini",
-    "updated_on": "2026-11-03"
+    "updated_on": "2026-12-03"
   }
 }
