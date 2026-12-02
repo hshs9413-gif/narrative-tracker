@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:41:25.753357+00:00",
+  "generated_at": "2026-12-02T14:28:24.280505+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -50,7 +50,7 @@
   },
   "cross_check": {
     "nfci": {
-      "value": -0.44,
+      "value": -0.41,
       "as_of": "2026-12-01",
       "interpretation": "평균보다 완화적"
     },
