@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:52:17.039804+00:00",
+  "generated_at": "2026-12-02T12:41:25.753357+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -18,17 +18,17 @@
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.68,
-        "as_of": "2026-11-27",
+        "value": 3.6,
+        "as_of": "2026-11-30",
         "band": "경계"
       },
       "vix_level": {
-        "value": 23.81,
-        "as_of": "2026-11-27",
+        "value": 21.96,
+        "as_of": "2026-11-30",
         "band": "경계"
       },
       "curve_2s10y": {
-        "value": 0.25,
+        "value": 0.19,
         "inverted": false
       }
     }
@@ -36,27 +36,27 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.0,
-    "current_date": "2026-11-30",
+    "current_date": "2026-12-01",
     "lookback_days": 90,
     "lookback_value": 3.75,
-    "lookback_date": "2026-09-01"
+    "lookback_date": "2026-09-02"
   },
   "kospi_vol": {
     "label": "극단",
     "level_index": 3,
-    "rv20": 61.6,
-    "as_of": "2026-11-30",
-    "value": 5221.17
+    "rv20": 60.8,
+    "as_of": "2026-12-01",
+    "value": 5284.58
   },
   "cross_check": {
     "nfci": {
       "value": -0.44,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.07,
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "interpretation": "평균보다 낮음"
     }
   },
@@ -71,13 +71,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 82.4,
-      "as_of": "2026-11-30",
-      "base_value": 96.46,
-      "base_date": "2026-11-02",
+      "value": 86.41,
+      "as_of": "2026-12-01",
+      "base_value": 96.09,
+      "base_date": "2026-11-03",
       "lookback_days": 28,
-      "change": -14.06,
-      "change_pct": -14.58
+      "change": -9.68,
+      "change_pct": -10.07
     },
     "breakeven_3m": {
       "value": 2.15,
