@@ -1,47 +1,53 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": {
     "anthropic-ipo-valuation-2026": [
+      {
+        "title": "기업 자체 서버서 앤트로픽 클로드 이용 가능해져",
+        "source": "디일렉",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQM09OVC1wbW9nUjUwM3BRS2FDa1JXaUFVNVQyQzI2TkY2NHgwUndJMnhJbi1wZ3dEM3pMcVgxOGZrRFZiT29uMHpLV05FMm10T0JqWkZ0U1AxYW5NMG9FaFhQdGFaZw?oc=5"
+      },
+      {
+        "title": "\"AI 안전 명분으로 개발 경쟁 가속\"...앤트로픽에 잇따르는 비판",
+        "source": "AI타임스",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02ZzczOWl1X2p5ZjBwem40OFZQWnlpNm50eTFxVURlSndDV0pVUFF0b09vS2xranQ0cFlIVnRjWS1LU3RLODgxc3J1eGtUUnF5RzRQVDdURTRoWGVyaHVMMDRYMi1uT1lfcVE?oc=5"
+      },
       {
         "title": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서",
         "source": "AI타임스",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxTG1CTEF1Y1poa1hXb3ZFM29qaWExWWNOQUk5Qi1JRkQ0Z1N4VkwxbEYzSUttbmE5NlJ0ZDlwZUNTQjQwRTg5QkJXUHBKUEJNTllJY3lxaGZ3M2RkNDFuQWpScVlqUTJDelE?oc=5"
-      },
-      {
-        "title": "크레이머 \"앤트로픽 반등이 모든 것 바꿔…엔비디아 대신 증시 핵심 부상\"",
-        "source": "연합인포맥스",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Rd2dtaENlQlpIU1I5UmktQlEyZ0hEajFsQi1aWjQwRThKcW1KcFJZTWQ4bVR2N25qN3NYUXBBUUNqbHpSVF9hLWJjb3FlalZBdzZHanJBb3gtVEdSekxOZEdBU2NpclJvR3FzNXU1YVI?oc=5"
-      },
-      {
-        "title": "“통제밖 AI 개발 않겠다”…앤트로픽·오픈AI, 나란히 속도조절론",
-        "source": "한겨레",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEZhR3lieTJiTVFoYk9RRGF3aGdDR3hBeUZCLWk5UDdJUVZwaVhDRDVVRXI5amJKOGR0eUV2NjBkdjJJWXJxcHpKa2dSZ2l0cjdqRUEybVNCUXZZZk8wR3U2OTJ0czZZWTloTDFmc3FSTmFoYWVjNUZFYzczQXFNVGJB?oc=5"
       }
     ],
     "corporate-credit-stress-2026": [
       {
-        "title": "\"내년 기업 디폴트 가능성 커져…글로벌 회사채 시장 험난할 듯\"",
-        "source": "연합뉴스",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40LVl5Ni12TVkzYTV6VWZ3NW4wSDJfNHVEeHpWMm15aXZxUi1yRmVQRUdmSElDbnVJczRkc3VSeW03eVpZUmV3elNQX1pmNy0xWVVjdVpWbmpjdjZadUF2N9IBYEFVX3lxTE40LVl5Ni12TVkzYTV6VWZ3NW4wSDJfNHVEeHpWMm15aXZxUi1yRmVQRUdmSElDbnVJczRkc3VSeW03eVpZUmV3elNQX1pmNy0xWVVjdVpWbmpjdjZadUF2Nw?oc=5"
+        "title": "한화생명, 퇴직연금 저위험 디폴트옵션 1년 수익률 1위",
+        "source": "보험신보",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ySWdHcEtKdzhGWnNlR1VzcEF4YXI2VUktWS05WjRER3lQdGVMU3VLaVprZzBTY3RIRDNJUGlhMGwtc2FnelNOZWlhVWtvbnJDYVZWU1FoYi0xMHBkUjFOQktqVjktMEJZTVZJ?oc=5"
       },
       {
-        "title": "NH투자증권, 중위험 디폴트옵션 3년 누적 수익률 50.78%",
-        "source": "시사캐스트",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wSjFpTTNrTExhSi1OMGViWi1OMlFKUDJYcUtmYVNIRWNBTDJJNi1FaXFod3Fma2FjV3d0R3lwVmlZVFJBc0hHT1VHSVlVMk9SWmpwd3YwY3lOblpEdVM5cUhsekxNOVds?oc=5"
+        "title": "한화생명, 퇴직연금 디폴트옵션 안정투자형 1년 수익률 ‘전체 사업자 1위’",
+        "source": "한국보험신문",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLSG5LVG9za0w1VHAxeVVBSl9zX2tUOUNoaVpNeE11NUltTHEtZnRRbGVHUzdfMWJfOURyQkZTNFRGMTJrMkdSaHFWYVdjcnU4N3I1MHVTaUZWYXFBV2NQRUlsWjZiSV9YNkw40gFvQVVfeXFMTXZtUGJvWng3UVk4Y0RGVFNOaFpQXzhmSkNXYllpX3VzM29ZWkdzci1WZ0MxT1JRVE40QUlNTTRKcUVhY2xjOTJGaDFGU1p4QWF2eWJfc2gtaXhsOFJrYjl2NlY5Y2FmNzNYYmFpTS1N?oc=5"
       },
       {
-        "title": "디폴트옵션 적립금 12조원 돌파!! 상품 수익률도 쑥쑥!!",
-        "source": "서울Pn",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlJjUnB5SnpoRzczaFJ2OTRZdUY5OWRJWnZsYk1MdFdYcHJCMHB4Nm1TR21aT05RM0x0cXZ2SjRwNG5sTFV5NHh1VzI3TE9aTk5zLXpRbkU3eHpqeFA2bVRFMTRvWkdoVjhMYUFCcVFKZGdpcmp0YVhkb0hlMjlVdWtvVG84NVRidElKaQ?oc=5"
+        "title": "한화생명, 퇴직연금 디폴트옵션 저위험 상품 수익률 1위",
+        "source": "뉴스핌",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EdDc4SkdyaXM0MXNIalJraTlMc0Nwbk1ac1o1TzZtdkJzNXhOWkpadVlzakRfM2NCQlBicUxuQ3hfX3FzSmVEOGFfRk1kWExlSVpKNzJkMXd3N3VC?oc=5"
       }
     ],
     "alaska-lng-trade-2026": [
+      {
+        "title": "\"인허가 끝, 삽만 뜨면 돼\" 알래스카 LNG 러브콜",
+        "source": "조선일보",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk5IV2ZOYUQ3dnBwTVhQWUJZZlJGVHpwMlZQVlRkSTYzT3BjSHp5bGFTdHRtamkwZjdWcWxDYkF5bGlldU9lUC1Ra2xoQmNEQm4tWDJqcHlnLUk1dnFxelc4WE1uc3N2UW56SXFPMzlKdkt1OEVoNkVLelUtSW5Ya2tRemhKaGJOQ25rZ2VIMU0xbkNrZFBWbU5CSlF2UQ?oc=5"
+      },
       {
         "title": "[기고] 알래스카 LNG 사업, 한국이 알아야 할 것들",
         "source": "미주중앙일보",
@@ -53,12 +59,6 @@
         "source": "SeattleN",
         "date": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2WjFuRVFmbVBFN0FMSzNLUVVLUU1Hd1dHOXFKQ1o1SjAzSW5Ka1Z4cXpTcFVZNlhVRU1HNmxYbmZYQUtURUJ1Zm5TbTRKYVJCd1ZIUDIwMm1sNERHOERsN2pTaVBZRGpMNEw2SE8zdF8?oc=5"
-      },
-      {
-        "title": "루이지애나 주지사와 경제 통상 협력 강화방안 논의",
-        "source": "서울Pn",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGR6VE1GYnk3cXZENDExRzNNeEp6OXVyTnZDbjMyUkVPbDJQSlVEQjdQY1pKdXlZelRGazhKbmJ4eFpVdTJaOWxsY3NQWjhXRlB3UzBnVUx6RENHUHc0bHppY1NkSDFwRUw1NTd3ZXVBN3B5U3NwalhqMER3MV9ZMVJhMWw?oc=5"
       }
     ],
     "us-inflation-shock-2026": [
@@ -67,40 +67,34 @@
         "source": "IndexBox",
         "date": "2026-11-30",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUdvZjdQa2RmYWxtUm54R3pzb1I2U3hkR1I5aGtkTDBlX1JFVlVVYjhYN3BQUU1qZnBvZks5VFVQcGNjS2MwWnV0cHBvS24zaUJzbHpGdjdvYk81MEVVLXBjeHgzZHZJNkx0UHdJNlFFcE1hanR6R1M4cTlIUkVxUmE1VGEyeGszNk5CdVJNNWhPeEpv?oc=5"
-      },
-      {
-        "title": "에콰도르 2026년 10월 생산자물가지수 110.07…전월 대비 0.94% 상승 - 뉴스 및 통계",
-        "source": "IndexBox",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYU8wX2U5S3BpbXhBSHdqWXRDNHp0UlY5RDZEd2hWOXBreEYzMktXckVnN3QxdjY2SmxfTFVQOU14TTNoV2w5bVJTN1JJYll0RzFyQjJLUnNVQWhuNzFFQndCaGI5TmxhRHdob3VnUEJla0JFb2E4dXNOWk1aQ3Vfd1RQZ2p2QTNhSnVDa1NTWTM?oc=5"
       }
     ],
     "financial-ai-security-2026": [
       {
-        "title": "한국 최고의 AI 보안 인재는? 2026 AI 해킹방어대회(ACDC) 안랩 ‘Dropper’ 우승",
-        "source": "보안뉴스",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44cUJWYkRna212Y0wzbVVPbVk1bDIzQnhEeEk4MWt0SFdCSjRLcXc0OGRERlJEeUljcU9PbFpYanE0NkVucmdjUm1nTDhydERxd2xUa0RWT3V2TFZJNm1TcWpxd0M2bjlMMER3?oc=5"
+        "title": "중기부, '모두의 창업' 개인정보 유출 업체 선정 취소…1년간 참여 제한",
+        "source": "전자신문",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFQU43Tmh6a1U3T05xV2t6bEJtMEN2bkFrM0NsQldPZHZLSTNBeWRINnZuVHhleUg2dnpiZnp2NkdIMlhCVHBDd2p4eGcxQQ?oc=5"
       },
       {
-        "title": "‘73만 명’ 개인정보 유출…인터넷우체국 보안 취약점 조치 완료",
-        "source": "KBS 뉴스",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbVkyd19UTU8xSkRTWUFlSVBvSkxBRzFtbmdMamVLdmI0Qldqak53aFhFdVJOWGp6MGo5V21HWUQ0MlREZHVHVnNLa0w4QjB5Q3ZKVTlFV0NpVEU?oc=5"
-      },
-      {
-        "title": "금융권 해킹 확산에…금감원, 긴급점검반 꾸리고 보안인력 확충",
+        "title": "소비자단체협의회 \"개인정보 유출 피해 복합·장기화 우려\"",
         "source": "연합뉴스",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WV21kVnV4U0lhNW95MjViYlBkUm9zSHBVdnNaRGp3SDMxSkxHMzNjSTBIS0VjdjV2MElVOWRYVndmOE9aM1BFSDlWMVk4bUhnQUdvZFdCOEx0Sy1vbVM3R9IBYEFVX3lxTE1WV21kVnV4U0lhNW95MjViYlBkUm9zSHBVdnNaRGp3SDMxSkxHMzNjSTBIS0VjdjV2MElVOWRYVndmOE9aM1BFSDlWMVk4bUhnQUdvZFdCOEx0Sy1vbVM3Rw?oc=5"
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxaF91MmJ2ejRjWlRxMDQyTEhtV2VwVUJGcmttYzY4djFpRUNnMDdqWTMzRV93eU52ZXZFNjIyRjJOVFRfV1pWWlVJV0QzQXlKQzM0YjE1YUNoS0xKVC1DM9IBYEFVX3lxTFAxaF91MmJ2ejRjWlRxMDQyTEhtV2VwVUJGcmttYzY4djFpRUNnMDdqWTMzRV93eU52ZXZFNjIyRjJOVFRfV1pWWlVJV0QzQXlKQzM0YjE1YUNoS0xKVC1DMw?oc=5"
+      },
+      {
+        "title": "레진엔터테인먼트 324만명 개인정보 유출... 고객 문의 내역도 털려",
+        "source": "보안뉴스",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NjRtSm1HVE1wZlZRZTBBeEZoRHBPbUt3MGh6X3FpUHdwTU4zT3dFdDFaUHpzQ0J4SVg2T3FNaFgtWFI2YW94N0NMajRSbVZZX0FLOHNUQnY1eFF6dWF0UnpFN25ueHVxeXNz?oc=5"
       }
     ],
     "global-bond-selloff-2026": [
       {
-        "title": "버핏 \"재정적자 5분내 해결하려면 국회의원들을…\"",
-        "source": "조선일보",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHBIaFBRVi1MbFZwczZJUEthQ3RwQy1iNFJhSXc3RFA1dkRQS1ZZMlYwTlpGNE5NdlJWSzg2OVpJcE9PUTBuVTlacFRHc1FKZm02WHpyMVZndkMxT2FhTWJtX0NPM201YjFhYXNDMUp1aHpEQ1pNRHVRUDJTZ044eTBZV3RGd21xaG5YMy1n?oc=5"
+        "title": "미 국채 금리, 기술주 상승세 둔화에 안전자산 수요 유입되며 2주 만의 고점서 하락",
+        "source": "Investing.com 한국어",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92dFp3LXpuM0RmZE40Zi0ybGhleC1NNmZMdG1LclkzY1FJVmhDOTljbVpfanZ3SWllRTVDaVhCdFdsdG1GMElGVnZNaGpJRERMM2dZOUNYaVExT0RJS0ptRXVEcmpicjg?oc=5"
       },
       {
         "title": "미 국채 금리, 3주 만의 최대 상승 후 5% 위에서 숨 고르기",
@@ -109,30 +103,30 @@
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tSHBUd1NvTHlJZXZmbkcycklRRU82M3k0a21RcTdETm1IZG1CcFFRblNOUVV3OEs4d0lhZWZCbVFWOE5nb3EzSzFkM3Qydzk2X0k4MXVtY0tvbzZael8taEZPY2w4ZVE?oc=5"
       },
       {
-        "title": "[채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고",
-        "source": "뉴스핌",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJMWZvczhNTk1Ta3VrU2pPMGlHXzBTdG50Q3BhUTlMNExwRWZDWWU0YVpBTDhETENnWWl0SU5zWEtSY2tRNmc2VFNHMWRYeTZhS1hua1diTFNqOFdx?oc=5"
+        "title": "[뉴욕증시(종합)] 엔비디아 3% 하락·미 국채금리 5% 재돌파",
+        "source": "파이낸셜포스트",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BR1lKcjhxbXdnVmlxUkFLX1hTRmJZNVNnQVNDMFJsQjJZRHlhdkJYek0tUTZ6UnNFTW9SVnlSMkx5T0xpYnhsdGxhOElhSV8zVWp1bUlXQWNwalg0ZjR3YnQycUZoaDIzSkQ0czkwN2VZRHVa?oc=5"
       }
     ],
     "kospi-semis-leverage-2026": [
+      {
+        "title": "빚투 줄어도 부담은 1.7배…거래 위축에 '신용 경고등'",
+        "source": "머니투데이",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ER0JpWWNlbjVDYXVuYzFXRGU0ckFqZ3prOUFlVUVrUENUUUdyZTBXczdEcUEtMFp4NXRmdkpnS2FnZGFUNjlzWWh2VlRMcGtSaTRuWE92aHo4UENwRzJibHdiTzZ3RFFW0gFuQVVfeXFMTjJFRHRMQlJyMUhSbVdoRUZvTnFSMmVPQ2NRZnk4TnRuaWpFTldjeG1la25LemdaOFFsLUxFZVJWWVRiUFVUZnFJUlVsWngwcnVpVm5LaUhweHJoMVJWUXJqaGl2dGhWY1hta21ub2c?oc=5"
+      },
+      {
+        "title": "\"나만 못 벌라\" 9000피 빚투 개미에 경종…韓 가치투자자들이 본 버핏",
+        "source": "머니투데이",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4VE5ldmF2SVNKS3BNMlJMUjE4SU8xUUlzX2tPb1lkazlGdWxIY25uQmE5Z0pwVVFQRXdaTGZTMTF5ZGpITVdiMWJBWHd0TlJKSVUtRktUNXpiX3o5TkNCc3dsWmNUWmZK0gFuQVVfeXFMTzJSVGdfb2ptRm9DNjVDZUhISTNoLWsxUEZsU2o3Z2dQc0Z4YnlvU0VSMjVEdjVmUjhPenJfeUVvOWhUMW9SU2x5Z3BWV2xGVFgyaGVUVXJ4eWw5bkkyekRidXRsN1dqYmlJbHlodlE?oc=5"
+      },
       {
         "title": "증시 상승세에 예탁금 90조 육박…'빚투'는 감소세 지속",
         "source": "매일경제 마켓",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kRmU5UWVPVjV4bDVtME13N3A3bldINDdieGlIOUwwYzJMTUhWM184dkVzYUNmdmlFdkVzX2FhUk0zS2dKc21QdVZyTEpyckNPbFE?oc=5"
-      },
-      {
-        "title": "'빚투 개미' 늘자…10대 증권사 이자 작년보다 더 벌었다",
-        "source": "한국경제",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WM3hYaUVrVnV1YzVnRjYwWEVNa1Z1YUJXRDZXZDREdjFmZDNuUkk1a0pLNTdjRXNjVnBrQWZETGUzeXJGcllueFYxemRFSlZVeF8ydHlMZmgwQQ?oc=5"
-      },
-      {
-        "title": "롤러코스피에 ‘빚투’ 줄고, 증시 대기자금 늘고",
-        "source": "국제신문",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXptNDBRamE1dUt3M3BfTUFReVpXTy1nUGJwYnVzTTFEcHAyMDJQZ1B2bDJOellKc3M1LUhYZHBJN0ltVEZISk9tak0xZ183ajBpUnhuZWJjR2RVeWlFLXhGVzE2RVkyRzRwdzVadmpkTkI1SkZ3Y09SWnpOUnFiNTlsZzZPUnpJMHlDUGpB?oc=5"
       }
     ],
     "boj-normalization-2026": [
@@ -143,76 +137,76 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJenNsU2JGaGt2YUpMbC1GQWFFX2hfMGVnekQtTzZRRnllX0VkdV9mOGZEOUJ1NHVkOS02VmZucnNfd0ZqcW1GR3RwNzI3REsyZWxFUmhFem91RWsxLW84Mk1kRHJ4MHpVYmo1MHZXSWY?oc=5"
       },
       {
-        "title": "일본은행, 중앙은행 화폐 토큰화 본격 실험…국채·국경 간 결제 혁신 나선다",
-        "source": "비온미디어",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QX1JEenNycHlqcUJCVl9GeEJDbFVTMkNtb1J2U20wcWlsWlFHcTVkekQ0QjBnQndidjNJRGZoWHcyYTJQMk1rNXFqbkJKaXZUQjd0VVdKOFpnUXppalZpSy1DRDlQcE3SAWtBVV95cUxOUy0yTzJ0eUdXOEVnUVJ3VGhndWhIbU05WUViM2RpX2ZxSXZWRnJYbkhCNWJpWjdTVlhNSC1MM3RHN0d1dXlMVmpaV3ZTMkNCVURSYTYwUEFwR3hkWmpyaExzZmlBS2NHalBpTQ?oc=5"
+        "title": "엔화 약세 속 일본은행, 금리 인상 메시지 강화 압력 - 뉴스 및 통계",
+        "source": "IndexBox",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGp0TEhSQzhUVTY3VXF0RkVzaktWaTdDRjRhSXFoeU1VRzQ1dnROd2xQVHhlV3pTSU5NbXZWQkhDRURLTlR1bDlFelBjTFBFcUtDNXM4UlZhSE9uMDA5eF9Kem80Q3ZvN0ZwX3lfajduNW93dTVXQkttNXNURzQwMl9IalBGTEd6ZW9kVzVEMWJHOVh4WFRIcl9QeTJzdw?oc=5"
       },
       {
-        "title": "미국 달러/일본 엔화, 강세 모멘텀 지속과 금리 인상 기대 확대로 상승세 유지",
-        "source": "Traders Union",
+        "title": "일본 엔화, 강세 달러 대비 160.00 부근 유지…일본은행에 대한 의구심이 시장 개입 위험 상쇄",
+        "source": "www.tmgm.com",
         "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS05fc0c0T0Y3Tk90eHU1OTRZdFVxWGlzOVN6YWZPdFVNQV9MQU1wb0owZ2NxNEtjZTdpeENrcktUQzJjb2pncUctZVZLV2cyNGdGbTJ6WXU2em1mTVFwWW5nc3lWNHFYVnN3SUVhaXEwNV93RDB0MzZWZGZqYUJWVWFJeTNHS1U?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ2ZpUy12OVk2VDhUdk1uQkJBdU1haDluS2hUS1MwV3ZlR0FGNFliTkpqRG5NNnpiU0FGQlluaTdVa0J2aG4xRnNFUGlDeEI1cVV2ZFdIQ25lN3h0alg4cXFhRlloeTFNZF9BSERodmdra0U0TzBmOXBaMVBUQmJ2cTdMb3ZBY2RObFVhS09ZU1hHQVRiUlJfM3BXc3RZXzNGU2NZYnZGaVMyc1RjUkYwd0hXcnVzdURzbUZXNElxa1lqaTVYYnpfODhJUm5JUW1rUG5zaGRMSUpmVndkYUtGVXlFX0M1dw?oc=5"
       }
     ],
     "us-labor-cooling-2026": [
       {
-        "title": "금값, 미국 고용보고서 앞두고 상승세 이어가",
-        "source": "Investing.com 한국어",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nam5BN1ZJVkZlQkhGT2pZS1RFbHRBa1owRGloTlVvNFRZV1VCczlsQkNmaUJQdWJhQlF3MW9oV2FXUzFyamduYjcxQjVESk81SFZfV3NGQm45OVZPMVY0X25UejJTem9MUnJobDlNUQ?oc=5"
+        "title": "미국 고용지표 부진에 금값 강세 유지",
+        "source": "IDNFinancials",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTVkyZVl6cU9Lc0xFWS15Nmcxa0pjZGpSbUtTaHJYOThNTTlNMk1xODVUQnJVbUJVRy1ZWVBackhRd3hVcVZrY2R0MzZES0dkcHpwbzhsdHlQb1l6Y1hiZ0NjYy1jNmRjbzk2YVM3bjVzZjlpS0NCUnpOOGE2eHgyQmxaNmRPWEExWjhCcEY2cjUyM0NQZmFxMTdyM1F6WG1IR19MdnRBOGxvTHZTMjZCUWxfWE9QRDZiWnJveVQ0ZjRmTzlFNlNjLUdPbTJ5ek10UG9RRlFic0liTUdELUc5YnFMU1BEanVkdUh0c25JWFVNMXgxWXdjMGI5YnJsV19neTVCNGRRWXlyUUFlekVTNGxR?oc=5"
       },
       {
-        "title": "美 11월 ADP 비농업고용 7만6000건 증가…예상치 하회",
-        "source": "블루밍비트",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Oc0V5QUJUc1JwY3FyVkhBN2p1eXNqbVRhVERSaGhfTUJjMFdUTExFeTI1MlNOY3NWb0xwM2VZZ0hmNC1ONjd4aDRsM19hRjFu?oc=5"
+        "title": "EUR/USD, 미국 비농업 고용지표 발표 앞두고 1.08선 향해 하락",
+        "source": "www.tmgm.com",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR281Y2E4dVRtYnZNcmpuanFMSkppd2Z6LWczTC1hZDc0dS1MTkVUWU5sT0R6blJQTUF6Q3hJa3NOTDZQM0JHOHUwUVFvYmx0dmhfRC0wclEyNUtKWDVTN3JYd1M4RVdsMDBwQWE2SkhyUTg0dDR1clBLQXZPbmhhWkJhcnF5ZTVZQlBGSU1BOWNuVUpXWWc?oc=5"
       },
       {
-        "title": "미국 고용 지표 발표를 앞두고 달러, 20개월 만에 최고치에서 후퇴",
-        "source": "TradingView",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91emc0UVdqUmZEYUpISXA4UFpzUU12UnlYbHMzd1M1Qmx1aFV2R1hfczRYbnFUNWxPbnN4cXhYR2dWLUpNc0F6eUVJUndSYTgzZ3o2Z295SWljOVJldllHOE4wNzlEQlk4QjgxTVQ1V2xrMWRvUWhJ?oc=5"
+        "title": "미국 고용지표 11월분 내일 밤 발표, 연준 인상 직전 마지막 숫자… 저는 일자리보다 임금 상승률을 먼저 봅니다",
+        "source": "네이버 프리미엄콘텐츠",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0VuRFJlY2tYM1h0WlY0WlFPb2RURWdzbEdFTG1wNlpEc2o3cWpQNEFEZ1BHQW9jeTg4aExGcHlMYTh3MWx5cFVTeUJjQW0xSVFScTdUWHBBT2JMeFY2bTcydC1KNXh0MmlnZWpUOFRZMklscUpob3dULUg2aWcwaEtWRm9lcUE1d2pMVjV1MzBBNlBp?oc=5"
       }
     ],
     "iran-war-2026": [
       {
-        "title": "국제유가, 호르무즈 기뢰 사고 추가 발표에 95달러대로 상승",
-        "source": "글로벌이코노믹",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkl0V3dzTUcycV9pWnRiUmktM3czRFVwc2xRSlkxQ2RMbUJGVWRPWVhHeG42azNtMWlnVENPMnZoemx1YlRjQVNuVW1mLXdMNzZzUE1fNFNMX1R3SlFlaU5NaHRQRmVic1VxQWxIZjJlZXRZcjZhZnJnblU4dDJpWkt1T0hhWGJF?oc=5"
-      },
-      {
-        "title": "호르무즈 해협 수송 불안 등에 12월1일 국제유가 상승",
+        "title": "호르무즈 해협 유조선 피격 등에 12월2일 국제유가 상승",
         "source": "에너지신문",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fR2Roa2NPLS04N3NzUGU1RTZOVzVLazhhMXRhdUY0NHo3dlhoOElhVnpQMXh0YnVVTTlWZEU3X2lRMWUxUHYxZXRsRkVQa0JWa2lGYldZb05CTld5Ti1XQzJGUTVCMXludS1RTlhxaXlsUQ?oc=5"
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05LTVIUnRIVkgtVThFemc0X2Y2MGhnZ2VkdWROUjFVV2xhZFZ0ZXUzcDJRdEtGLThWbmxWRlRIbFJHdmFnNEhidW9lTy04aFNaZ2xWZnJBNjVyRW9IQVp4Um1LSlQtZkNCSUJqU0hkd3QzQQ?oc=5"
       },
       {
-        "title": "유가 게시된 주유소",
+        "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승…WTI 0.7%↑",
         "source": "연합뉴스",
         "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hR3VHVTA3T0d2dUh1cFdHNWFHSmdOeFRtU3JaWDgyY1ZDZW5KZkNFSS10R1hNSjBZRTZVWGtheGs0WnVYV3haRkFPeEJEQTBGMkpEeTd6ZVBnQ2xsS3doSdIBYEFVX3lxTE1hR3VHVTA3T0d2dUh1cFdHNWFHSmdOeFRtU3JaWDgyY1ZDZW5KZkNFSS10R1hNSjBZRTZVWGtheGs0WnVYV3haRkFPeEJEQTBGMkpEeTd6ZVBnQ2xsS3doSQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4taThTZDl5R21mVlo5QnlUb19ua3RXREhXZVl1Q0dpLXc2NnY5MWZpYUpvcHA3dC1XbkxzQlpxcFFGRGVHZFN4UzltYXVFOEhwbUpzUkpBRHJEd2fSAWBBVV95cUxNVGcyU2dDWkxNTG90VEZoakVHLXhxcE51czFIbU1ENEZkc0Yybm9KbkRtN3NtNGZUT1dvQURfQ1c4b2lZck5JTW1HVXpMalNRX1doQVNycWx3S0NicVJfVFM?oc=5"
+      },
+      {
+        "title": "국제유가, 호르무즈 유조선 피격에 이틀째 상승…WTI 0.7%↑",
+        "source": "연합뉴스TV",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzR1YyQ2FKNWRVMWZicDh1eHM2YjQ3RUczeFNJNVNWSUNpa2VQV0RXcDhNV29SZXNKUGt2M2VxNjB0N2tReWZYa05hTVF4SzJmdmFOcjNTekwwcVROYkxOcmRGVG5TMjA?oc=5"
       }
     ],
     "ai-valuation-2024": [
       {
-        "title": "AI 버블 | 빅테크는 왜 투자를 멈추지 못하나",
-        "source": "브런치",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FOTFDVlY0NXZBYjVpZUtqVTZwNzdVZXF3UmRTV3hyRHpxRFVpYkVNVFJpVEV1YmNlUXZqdy1IWUZwSjNGckdUNlRCMkFqRDBG?oc=5"
+        "title": "아서 헤이즈 \"AI 버블 붕괴 뒤 구제책이 비트코인 상승 부를 것\"",
+        "source": "디지털투데이",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80QmJvX2h4ejF0Y0NnbHFOOUJ5ZDJzamEyVHRGSHBNM3UtTkF2b3dmQ0l6WGQ1UkhuenVpOXcwWTlJS3lmUy11WktjQUJPdExGSEZLWkdPNnVOWWFaY1B3N193WEJiNlNjWUFnLUNaWlczUWs?oc=5"
       },
       {
-        "title": "삼성전자와 SK하이닉스, AI 버블론의 피해자인가 수혜자인가",
-        "source": "금융소비자뉴스",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mSERsMlF4d043WndDQnU4N3FEb0dnTWpCcDBvcGJ2U3htRUdVQU9sMUo2eExneHFjQ2ZzRHVIbF9JUkZtN0hJZk52R0xOQmF2RnNZcV8yb0dPUWRWaURqaTBZcjdwMERTRGc?oc=5"
+        "title": "아서 헤이즈 최신 장문의 글: AI 버블 붕괴가 미연준의 통화 발행을 강요할 것이다, 암호화폐는 언제 저가에 매수해야 하는가?",
+        "source": "深潮TechFlow",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTnlVb1pTZFY0QTBYUzNjVXVqYkx0U1pRRXdfYkVhZXlid0VDZF9pWUFSNjUyal9mNW1jblpTRzhHZWRzWmgzUmJUbnV0THFWMXVLNVJrbkxpSHZacF9ZYmdhYVFkLVB6T2drR1V5SFc5X29OWmhKN0U1TFhiR3NxNkhxbXQ?oc=5"
       },
       {
-        "title": "[김국현의 과학기술 유행어 도감] [24] AI 버블?",
-        "source": "조선일보",
-        "date": "2026-11-30",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdTJFU3BHYXVUU2d6VG9FeFd2MzlEZ2pkSjVyYmhZanR6OW9xMUdDcXBIVzV4SFJvZ3ZJN1luZXkxNFZmeGdYODV1T2F0VnhDS2FUTVF5Z2tpSXNPYTFkRVlRY1pIdUx6UVRodFd6UnpNQTNQaE54UHR4MkxhYmtFVWMzZGtvOXpZTzZsMkl3TU4?oc=5"
+        "title": "“AI 버블 하루빨리 터져야 좋다” 스티븐 로치 폭탄 발언",
+        "source": "중앙일보",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04RkNnd1k3SHRWM281dlBlYUZteE5kUkxoMnZia3dWY19PbzBLM21vQ3UzWEhwb0lJUTRRcGRpbU8za1VpYVI4QTJ5Tkw3RTkyaFVTM0Jn?oc=5"
       }
     ],
     "tariff-shock-2025": [
@@ -223,16 +217,16 @@
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakExYUxiZWt5c21DYlVWeUhDb0N5VTM3Q3E5cDJVOWdkTVVZcjI3OC1XUVVfQ0gwakZGaDVOLXBYanNqVHFfcElXcVdianJ4aW5kVmhiMWV2R2ZuclItd2w3enhOaEJNSUE?oc=5"
       },
       {
-        "title": "“대통령이 경제적 자해를 했다”…저축까지 관세인상 핑계삼은 트럼프",
-        "source": "매일경제",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Wb1dnZjBTN0lzM1pnZWFBQXJEWkwzY200VWJGakpITEx0cXpuZi15WTNHREpycnBhNm9FUElJSlhXUFc4VUN3aGtSbE10S0tEc1E?oc=5"
+        "title": "(참고자료)미국 상호관세 유예 시한을 앞두고 미측과 고위급 관세 협상 추진",
+        "source": "서울Pn",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYmlvQjdvS0FabGtDLVJqUUJqTWhYb0VibDF5V2RsUFZ1Ql9CX0p2cllBdVNQaUc2MllwZWFhLW5tTkpKdldnc3Bod1pTd1FoazlkM2RuOUZRRWtnNlB5dldIdFdObEd2MUlEX3FsbE5aWDMtckhtWHZ4dXhZYVZ6ZnFDa1VaYUxPbi1TRw?oc=5"
       },
       {
-        "title": "'보험' 넘보는 美 예측시장…관세인상에 돈 걸고 위험 헤지 - 머니투데이",
-        "source": "머니투데이",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1famQyc0tJV2NVQl83SXlDVy04SVVKa0lnc3g4WE5BaUdLSFBxVTZYUXVidlJWMVBzUU9YLUFrcU1QZEM3cEZsZ0c2NUZfU3lCbTFmdzZoWlVwRjAzcDlVZHA5dzUyUnl60gFuQVVfeXFMTzVIUW0xbDd0dFlVZzVJYkM1OV9Ecjg4UGtEVjU3UFFudGhyLUpSSmRORVhRVXBsWkYtSjdSYU1rUTgwVDJlcWR1bWcySTdNU08tRnZNNWNnem9DQ25ibC1FemFWN3dkV3JnOXlLWWc?oc=5"
+        "title": "[NNA] 미국 관세 인상, 인도 보석·장신구 수출에 타격 우려",
+        "source": "아주경제",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PdTdJUUFCZmxZdHFzT2JndXBlZkRjQ3liUzhxNGEwSUlSTU9vMGRWWXJ2ZktGMFlHcEJCQVpjUTYwVnF2T2E3a3JyVWswc3dTdUtkWkc1bnJzUdIBWEFVX3lxTE14VmVoRUduRjJTM29uTndkTG51OUhleWpJV3FxTmRVSGhSNm50TDR6dC1OMzhUbThiSjg0VzFHRU5ua2cwdmo1Nk5uaklwUmVRekt1RmNYbDE?oc=5"
       }
     ]
   }

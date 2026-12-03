@@ -4434,5 +4434,80 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3diYkx0QkhYbDlVYXFMUHc5aXZMUHFsdUxyTzZZZXhKMWRvQzNEcVg2NFRlR1NhRC1kMzVjTU5NQk5pX3ZveGEwbmhkWnJ6WFpOVjc4RXgxTmctNmFZS2VaWE9aRnM4SjRoSDRBSTZud0tzMmdvU1NzRlFWaXM2cURuY3dxQlRPcThpNi1YMk14Y2gwWEdMY2dpMEQyMTNqazRpbHNST1R0cG1TZkZTcExOYjF5OEhheXBOSGpfR3NUQQ?oc=5"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "us-inflation-shock-2026",
+    "kind": "update",
+    "verdict": "end",
+    "reason": "잠잠_일수가 14일을 넘었고, 최근 기사들이 인플레이션 쇼크보다는 증시 반등에 집중하고 있어 종료합니다.",
+    "status": "applied",
+    "changes": {
+      "status": [
+        "dormant",
+        "ended"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "코스피, 5개월 반 만에 6일 연속 상승…외국인 5일간 6.8조 '사자'",
+        "source": "이데일리",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaGtCZlFkN3dUSDFPR1dkZk93VC0zbzd2MktLR1hTZkVRVENQTzUwT0NtajRtTGNDcW9reDEwWDJDdFJVRTNNQUVMLW44Uzd3TWIzT0oxVHBGSUdVend4VW9IVGJYX0pNSEdZa0Q2MFNscjVySjMxWmZxbW1Rd05nMw?oc=5"
+      },
+      {
+        "title": "노동절 연휴로 휴장…이번주 PPI·CPI 촉각 [뉴욕증시 브리핑]",
+        "source": "TradingView",
+        "date": "2026-11-30",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uWWZOM0JfXy1DUE9KVjhhcThob1RoUzBPMWUwWEtHRHl2aG5ybkNQZ2tISXJCXzBkTU4xMktQdHRWRGZWUmtYYlg2QXh2QlN3U0hTcWZPWFgxRXZORzhCdENYWnFIMnct?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "ai-cryptography-risk-2026",
+    "kind": "new",
+    "name": "AI 보안 및 암호체계 개편 리스크",
+    "reason": "오픈AI와 앤트로픽 등 주요 AI 기업의 기술 공개로 인해 기존 암호체계의 취약성이 드러나며 보안 개편 필요성이 제기되었습니다.",
+    "status": "rejected",
+    "reject_reason": "'금융권 AI 해킹 및 보안 리스크'와 검색어가 겹침 — 새로 만들지 말고 그 내러티브를 갱신"
+  },
+  {
+    "date": "2026-12-04",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "미국 고용 지표 부진과 중동 지정학적 리스크가 시장 변동성을 키우는 가운데, AI 기술 발전에 따른 암호체계 보안 리스크가 새로운 구조적 이슈로 부상했습니다.",
+    "reviews": {
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "us-inflation-shock-2026": "종료",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기",
+      "금융권 및 인프라 사이버 해킹",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "글로벌 사이버 공격 및 정보 유출"
+    ],
+    "at": "2026-12-04T06:17+09:00",
+    "trigger": "schedule"
   }
 ]

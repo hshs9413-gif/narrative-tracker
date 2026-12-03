@@ -1,5 +1,21 @@
 [
   {
+    "key": "테슬라스페이스x합병설",
+    "name": "테슬라-스페이스X 합병설",
+    "first_seen": "2026-12-04",
+    "days_seen": 1,
+    "last_seen": "2026-12-04",
+    "why": "주요 외신에서 합병 가능성을 보도하며 시장의 주목을 받고 있어 추이를 지켜봅니다.",
+    "evidence": [
+      {
+        "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+        "source": "CNBC",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STUItM3BGWlRpNVhBZ1hpdUlfOGtIN1ViVm14Q1RWZ0dWWHFZSF96MDVqOUh0SGxuUVlGN0JYc0pDSVJmZm1DUV9FXy0tcHhGQ2FJTUI3MW5LSFRvSkhNSFFIeFFfalRBMW5UXzFR0gFzQVVfeXFMTl9tOTRLcmZGLWdiOGotZVBEWWljd1c3ZEkwOGZBcHhDaklJcXZQR3ZoNXo1d2tyM0NEQWwybVZpdWhPQ1ZHTHJ4MWdvdVpKbmhHclV2ZVV5Sjdhc2RGOWhKZnFhZ0syZ1I3T0ZUNmFQWDlRTQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "한국은행기준금리인상및경제전망상향",
     "name": "한국은행 기준금리 인상 및 경제 전망 상향",
     "first_seen": "2026-11-26",
@@ -120,22 +136,6 @@
         "source": "연합인포맥스",
         "date": "2026-11-25",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TZnNDVzV1OTNYWkYxZWVxcXBJcnd2Ump2bm5SWlRBY3QtN2drMFp2MGJmMkNPRzg3MlZLSVdCU3hYZjJ0U1RWYkwybW1SR2J1NG9rRFJ2Nk1yU0ZMejVpSF9XX29kWmhja2k4OEdjeW8?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "마이크로소프트글로벌서비스장애",
-    "name": "마이크로소프트 글로벌 서비스 장애",
-    "first_seen": "2026-11-15",
-    "days_seen": 6,
-    "last_seen": "2026-11-25",
-    "why": "클라우드 장애 후속 영향과 엔지니어링 문제 보도가 나와 경과를 관찰합니다.",
-    "evidence": [
-      {
-        "title": "Microsoft’s historic cloud outage exposed an engineering “fog of war”",
-        "source": "Ars Technica",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3N2cjRYc2MyZTh4cGdIbjB4a2dac0h2VG5TN21RdllmQjdhNHg2UWNsRVNpaGUyUmFibjkwT1JEOWx2WE5QTmtXYUk2SXR3Y2VsQ3NBRFYzOUlIOXp3cHZYV0pabktqQlBnaUttQlFZcVlMMU90SGphZjJuREVsSnBLZEJBd0tuY0VFY0lKRU1feUVpMm5pa2FrcnRrMTZrYjlpbjA1aldzRDg?oc=5"
       }
     ]
   }

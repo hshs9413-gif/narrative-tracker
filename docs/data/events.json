@@ -28,16 +28,16 @@
     "added_on": "2026-11-11",
     "candidate_since": "2026-10-28",
     "headline": {
-      "title": "크레이머 \"앤트로픽 반등이 모든 것 바꿔…엔비디아 대신 증시 핵심 부상\"",
-      "source": "연합인포맥스",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Rd2dtaENlQlpIU1I5UmktQlEyZ0hEajFsQi1aWjQwRThKcW1KcFJZTWQ4bVR2N25qN3NYUXBBUUNqbHpSVF9hLWJjb3FlalZBdzZHanJBb3gtVEdSekxOZEdBU2NpclJvR3FzNXU1YVI?oc=5"
+      "title": "뉴욕증시, AI주 강세에 상승 마감…앤트로픽 상장 후 최고치 기록",
+      "source": "경향신문",
+      "date": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPd0kzWWFfbTFsSEU4NGRpaFd0V3RBLWpzbnloUktyd0s2cndlNHdMZ2VJVm96Y1BNS2l2X1ZOYjJ0NEdVcFNGeG4zTXpQbzhZSTM5VlFWdXU1UdIBX0FVX3lxTE0xTWtYSWF4LVNseURlbXFRRzlHU0FWbWswVW9JUDRpV25mM25UaThxNlE1a2NsdUxZTFF4SU5JaEJmb0ZZbjlUUFd0cnRicXM0RlRvV1U3eWZSbGpNcDJz?oc=5"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "앤트로픽 반등과 상장 추진에 따라 주요 빅테크 간 자금 조달 및 투자 지형 변화 논의가 계속되고 있습니다."
+      "reason": "앤트로픽의 기업가치 상승과 AI 모델 개발 속도 조절론이 시장의 주요 관심사로 지속되고 있습니다."
     }
   },
   {
@@ -73,10 +73,10 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40LVl5Ni12TVkzYTV6VWZ3NW4wSDJfNHVEeHpWMm15aXZxUi1yRmVQRUdmSElDbnVJczRkc3VSeW03eVpZUmV3elNQX1pmNy0xWVVjdVpWbmpjdjZadUF2N9IBYEFVX3lxTE40LVl5Ni12TVkzYTV6VWZ3NW4wSDJfNHVEeHpWMm15aXZxUi1yRmVQRUdmSElDbnVJczRkc3VSeW03eVpZUmV3elNQX1pmNy0xWVVjdVpWbmpjdjZadUF2Nw?oc=5"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "내년 기업 디폴트 가능성 확대와 CDS 스프레드 상승 경고가 잇따르며 기업 신용 우려가 이어지고 있습니다."
+      "reason": "글로벌 회사채 시장의 디폴트 가능성에 대한 우려가 지속적으로 제기되고 있습니다."
     }
   },
   {
@@ -106,16 +106,16 @@
     "added_on": "2026-10-20",
     "candidate_since": "2026-10-17",
     "headline": {
-      "title": "“알래스카 LNG 개발에 제동 걸리나” 美 민주당 의회 장악에 글로벌 LNG 공급망 재편 가능성, 캐나다는 증산·카타르는 복구 총력",
-      "source": "The Economy Korea",
-      "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YU3VKYjFwZlE5ejV1Q3NaLVAyYlBpQjBtVDVmVHdvb3pieDlYN0p3MDczd2p5aS1BT2FkR0lEQXFiaU5nNnVpbVBSU2w0X2p2NjQ2bml3UmI3YWs?oc=5"
+      "title": "\"인허가 끝, 삽만 뜨면 돼\" 알래스카 LNG 러브콜",
+      "source": "조선일보",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk5IV2ZOYUQ3dnBwTVhQWUJZZlJGVHpwMlZQVlRkSTYzT3BjSHp5bGFTdHRtamkwZjdWcWxDYkF5bGlldU9lUC1Ra2xoQmNEQm4tWDJqcHlnLUk1dnFxelc4WE1uc3N2UW56SXFPMzlKdkt1OEVoNkVLelUtSW5Ya2tRemhKaGJOQ25rZ2VIMU0xbkNrZFBWbU5CSlF2UQ?oc=5"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 의회 지형 변화 및 통상 협력 변수에 따라 알래스카 LNG 개발 사업 전망을 둘러싼 논의가 지속 중입니다."
+      "reason": "알래스카 LNG 사업 승인과 관련한 통상 협력 논의가 활발히 진행 중입니다."
     }
   },
   {
@@ -124,7 +124,7 @@
     "layer": "cyclical",
     "layer_secondary": null,
     "phase": "shock",
-    "status": "dormant",
+    "status": "ended",
     "intensity": "high",
     "trigger_date": "2026-10-14",
     "peak_date": null,
@@ -146,18 +146,18 @@
     "added_by": "gemini",
     "added_on": "2026-10-16",
     "headline": {
-      "title": "소비자물가 2.7% 올라…상승폭 석 달째 둔화",
-      "source": "파이낸셜포스트",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PbVM1UVBzNjJYOUp2OVhJTjZTbVd3Z2JEWDdaWXRDM1A4dWdibTBaZ09HeWk5amFUdzBSTTFaVG1icWpDUkRGM1FDLXFPOGRaRkJ5T3J0VDZlckd6LURQTDJ6aXg5cnVVZTdOa25tRHVxNkQx?oc=5"
+      "title": "코스피, 5개월 반 만에 6일 연속 상승…외국인 5일간 6.8조 '사자'",
+      "source": "이데일리",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaGtCZlFkN3dUSDFPR1dkZk93VC0zbzd2MktLR1hTZkVRVENQTzUwT0NtajRtTGNDcW9reDEwWDJDdFJVRTNNQUVMLW44Uzd3TWIzT0oxVHBGSUdVend4VW9IVGJYX0pNSEdZa0Q2MFNscjVySjMxWmZxbW1Rd05nMw?oc=5"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
-      "verdict": "유지",
-      "reason": "소비자물가 상승폭이 둔화세를 보이며 잠잠한 상태를 유지하고 있습니다."
+      "verdict": "종료",
+      "reason": "잠잠_일수가 14일을 넘었고, 최근 기사들이 인플레이션 쇼크보다는 증시 반등에 집중하고 있어 종료합니다."
     },
-    "dormant_since": "2026-11-20"
+    "ended_on": "2026-12-04"
   },
   {
     "id": "financial-ai-security-2026",
@@ -192,10 +192,10 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WV21kVnV4U0lhNW95MjViYlBkUm9zSHBVdnNaRGp3SDMxSkxHMzNjSTBIS0VjdjV2MElVOWRYVndmOE9aM1BFSDlWMVk4bUhnQUdvZFdCOEx0Sy1vbVM3R9IBYEFVX3lxTE1WV21kVnV4U0lhNW95MjViYlBkUm9zSHBVdnNaRGp3SDMxSkxHMzNjSTBIS0VjdjV2MElVOWRYVndmOE9aM1BFSDlWMVk4bUhnQUdvZFdCOEx0Sy1vbVM3Rw?oc=5"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "인터넷우체국 등 기관과 금융권 전반으로 해킹 및 개인정보 유출 피해가 확산하면서 당국의 점검이 강화되고 있습니다."
+      "reason": "금융권 해킹 피해가 잇따르며 금감원의 긴급 점검 등 보안 리스크가 시장의 주요 이슈로 남아있습니다."
     }
   },
   {
@@ -307,10 +307,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 10년물 국채 금리가 5%를 돌파하고 달러가 강세를 보이는 등 채권 시장의 불안이 계속되고 있습니다."
+      "reason": "미 국채 10년물 금리가 5%를 상회하며 글로벌 채권 시장의 변동성이 지속되고 있습니다."
     },
     "headline": {
       "title": "[채권/외환] 美 국채 금리 급등…10년물 5% 돌파, 달러 21개월 만에 최고",
@@ -349,16 +349,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "코스피 변동성 속에서 빚투 신용잔고가 감소하고 대기자금이 늘어나는 등 레버리지 조정 양상이 이어지고 있습니다."
+      "reason": "증시 불확실성으로 인해 개인 투자자의 빚투 잔고가 감소하는 등 레버리지 조정이 이어지고 있습니다."
     },
     "headline": {
-      "title": "롤러코스피에 ‘빚투’ 줄고, 증시 대기자금 늘고",
-      "source": "국제신문",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaXptNDBRamE1dUt3M3BfTUFReVpXTy1nUGJwYnVzTTFEcHAyMDJQZ1B2bDJOellKc3M1LUhYZHBJN0ltVEZISk9tak0xZ183ajBpUnhuZWJjR2RVeWlFLXhGVzE2RVkyRzRwdzVadmpkTkI1SkZ3Y09SWnpOUnFiNTlsZzZPUnpJMHlDUGpB?oc=5"
+      "title": "하락장에 ‘빚투’ 급감...신용 잔고 13개월 만에 최저",
+      "source": "Chosunbiz",
+      "date": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZG4tTjBCeTNNRTZJRUN6U2FDdVl6ZExadTZ6eHh4Q2JVRDY5RDNhcGo0U1BiVmNEWEFvbExOS3NoVVktTUF5ZXdOcnBJNFR6RjVtQnpWajNQWE9laVYyWW9UcFZJcnFEeHVQeUlOcjEyU3JKXzdQX0Nzb084MWFGcWUyVHpMLTE40gGcAUFVX3lxTE1HM0ZFSFp0WXJ1UWJqb2xvZ29taVQyWmlpNFRDelZGNDJxWS1wVkdRTnRFUjQtdW5BWllvS2piYkZKR0dBWGlUaEIyRVNfYkh6N294RVhwUGt3cVlNWU12UGMxazdLOG0ycWx2SndHNWtpZDZJMTVLNmc4aWxqcTREVC1aa08tMVF6Z1R4dmstRFB1UEUxdjl4NW94Mw?oc=5"
     }
   },
   {
@@ -390,16 +390,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "일본 10년물 국채금리가 상승하고 추가 금리 인상 가능성이 시사되면서 정상화 기대가 유지되고 있습니다."
+      "reason": "일본은행의 12월 추가 금리 인상 가능성이 부상하며 엔화와 국채 시장에 영향을 주고 있습니다."
     },
     "headline": {
-      "title": "日 국채금리, 전 구간 상승…10년물 5bp 넘게 올라 2.72%(상보) |",
-      "source": "연합인포맥스",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kYTNKMFNfb0NLdFR0SFNFXzNuOUhHTUlPcmhCNllkQnNXOXFRU0o5QlF5RUlLRjMzeTVvZDdpWXVBYW1IVmdWaTlkUWpNZm94N0xhUTFYRGVNOXJRWWRxWE1oMVN2UmlhMUo1bVNrVUZpbEln?oc=5"
+      "title": "일본은행, 금리 인상 속도 빨라지나…12월 추가 인상론 부상",
+      "source": "뉴시스",
+      "date": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xQklmYzR5ZEFKWFdzRjNuQlVTWDlkaHZtR3pvb3JUNlF3VU05b3QxQTliZ3pYYmhFY3VoMDJBSkVUcHhiVlp0d2p3aHdyU28ydEs4cFF1ZmhWQnBpNmJTU9IBeEFVX3lxTE9jQmxsQTJPamxsdUQ1LUppQXAtV21HZzdsWGtmQlplWFRFcUR4WkgxUXA4LTRmQm5YODlpTjRIY0lWUHlXenZRNXBad3RIVHZ6UTBNRElrU1hFWlA3WlBZVzJnRU1FbmRadkFBbjdJSzgyMWF1cFdRTQ?oc=5"
     }
   },
   {
@@ -432,10 +432,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "11월 ADP 민간 고용이 예상치를 하회하는 등 고용 시장의 둔화 신호와 발표 전 관망세가 나타나고 있습니다."
+      "reason": "미국 고용 지표가 예상치를 하회하며 고용 급랭에 대한 시장의 경계감이 유지되고 있습니다."
     },
     "headline": {
       "title": "美 11월 ADP 비농업고용 7만6000건 증가…예상치 하회",
@@ -516,16 +516,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "호르무즈 해협 유조선 기뢰 피격 소식에 국제유가가 급등하며 중동 지정학 리스크가 재부각되고 있습니다."
+      "reason": "호르무즈 해협 유조선 피격 사건으로 중동 전운이 고조되며 유가 변동성이 확대되었습니다."
     },
     "headline": {
-      "title": "호르무즈 유조선 잇단 기뢰 피격에 국제유가 5% 가까이 급등",
+      "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승…WTI 0.7%↑",
       "source": "연합뉴스",
-      "date": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VLS1LU0t6Smp3LTlrdjhWdWo0OEQyb3BadWVLT2Q2MW00Z2Z5Uk1RaVM1Um5NM0xTalNsVkhzN2lkaC1iWFRzREtITjhqM2loWTB0a1g2YlVtSE3SAWBBVV95cUxOVGRmSGdHOTlRd01HWTJIVTFjZ0NwY1pwM2RTdlpaWWJudjgwbkJaZFR5MUZhZkEwVWd4VUI4MVVDZzltWVo5bzFUZFctMWNicGJvVE8ta3NhYU4ycnJnS3g?oc=5"
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4taThTZDl5R21mVlo5QnlUb19ua3RXREhXZVl1Q0dpLXc2NnY5MWZpYUpvcHA3dC1XbkxzQlpxcFFGRGVHZFN4UzltYXVFOEhwbUpzUkpBRHJEd2fSAWBBVV95cUxNVGcyU2dDWkxNTG90VEZoakVHLXhxcE51czFIbU1ENEZkc0Yybm9KbkRtN3NtNGZUT1dvQURfQ1c4b2lZck5JTW1HVXpMalNRX1doQVNycWx3S0NicVJfVFM?oc=5"
     }
   },
   {
@@ -553,16 +553,16 @@
     ],
     "notes": "구조테마 층. 수년 주기로 잘 안 뒤집히나 실적 시즌마다 변동성 확대.\n[10-11 검증] 빅테크 4사 2026 설비투자 전망 약 7,250억 달러, 엔비디아 10월 첫 주 사상 최고가 후 조정, 버블 경고 확산. 7/28 코스피 반도체 레버리지 붕괴(-10.84%). 키워드는 언급량이 66일 중 57일 100건 포화라 더 좁힘.",
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
-      "verdict": "잠잠",
-      "reason": "언급 지표상 식음 판정에 따라 제안을 수용하여 잠잠 상태로 전환합니다."
+      "verdict": "유지",
+      "reason": "AI 버블 붕괴 경고가 월가에서 지속적으로 제기되며 구조적 테마로서의 영향력이 유지되고 있습니다."
     },
     "headline": {
-      "title": "AI 버블은 사그라들고 있는 것일까, 아니면 터지고 있는 것일까?: 맥기버",
-      "source": "TradingView",
-      "date": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2aDJLZ1ZobGhBY2lLenF4eU5FbHJZWG9fcjdCVkEteHZBRlhZbkYwT1JacTYzRWFVOWVNWDAzcDFFY3g3NnlXaHE2em1MajQ5Z2RuenJRU184ZXd2X19iaXBIbGJlY2h1c0RDTmpDQ2RMcEplaDNvRw?oc=5"
+      "title": "“AI 버블 하루빨리 터져야 좋다” 스티븐 로치 폭탄 발언",
+      "source": "중앙일보",
+      "date": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04RkNnd1k3SHRWM281dlBlYUZteE5kUkxoMnZia3dWY19PbzBLM21vQ3UzWEhwb0lJUTRRcGRpbU8za1VpYVI4QTJ5Tkw3RTkyaFVTM0Jn?oc=5"
     },
     "dormant_since": "2026-12-03"
   },
@@ -595,16 +595,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "새 관세 시행에 따른 평균관세율 인상 여파와 비판 언론 보도가 이어지며 진정 국면이 유지되고 있습니다."
+      "reason": "상호관세 충격 이후 경제 심리가 최저 수준을 기록하며 여전히 시장의 하방 압력으로 작용하고 있습니다."
     },
     "headline": {
-      "title": "\"美 새 관세 시행시 평균관세율 13.9%\"…상호관세 부활 수준",
-      "source": "연합뉴스TV",
-      "date": "2026-11-26",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTkVGNC1IejFyck0zNFdEMXBoRmdESlFYQVlCcl9rcmwwZ2x1TjNmQmNsaExzYkkzV2VqODJZZl9yeDBoUXNoamJranp3NkJ6RjVibzFvaVA5YmtLVE51QVYzX2dLb3M?oc=5"
+      "title": "경제심리, 미국 상호관세 충격 이후 최저",
+      "source": "천지일보",
+      "date": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakExYUxiZWt5c21DYlVWeUhDb0N5VTM3Q3E5cDJVOWdkTVVZcjI3OC1XUVVfQ0gwakZGaDVOLXBYanNqVHFfcElXcVdianJ4aW5kVmhiMWV2R2ZuclItd2w3enhOaEJNSUE?oc=5"
     }
   },
   {
