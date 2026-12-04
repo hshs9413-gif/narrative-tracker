@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:07:31.238621+00:00",
+  "generated_at": "2026-12-04T10:49:40.600121+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -42,11 +42,11 @@
     "lookback_date": "2026-09-04"
   },
   "kospi_vol": {
-    "label": "극단",
-    "level_index": 3,
-    "rv20": 60.9,
-    "as_of": "2026-12-02",
-    "value": 5348.86
+    "label": "고변동",
+    "level_index": 2,
+    "rv20": 59.0,
+    "as_of": "2026-12-03",
+    "value": 5518.27
   },
   "cross_check": {
     "nfci": {
@@ -61,11 +61,11 @@
     }
   },
   "composite_score": {
-    "score": 70,
+    "score": 75,
     "deductions": [
       "신용경계",
       "정책 긴축기조",
-      "국내 변동성 극단"
+      "국내 변동성 고변동"
     ],
     "note": "이건 확률이 아니라 규정기반 감점 점수입니다."
   },
