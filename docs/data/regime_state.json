@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T11:33:12.831840+00:00",
+  "generated_at": "2026-12-04T22:11:44.510941+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
     "pmi": 55.4,
     "pmi_as_of": "2026-11-01",
-    "breakeven": 2.13,
-    "breakeven_date": "2026-12-03",
-    "breakeven_change": -0.128,
+    "breakeven": 2.11,
+    "breakeven_date": "2026-12-04",
+    "breakeven_change": -0.14,
     "breakeven_lookback_days": 91
   },
   "credit_stress": {
@@ -19,16 +19,16 @@
     "detail": {
       "hy_oas_pct": {
         "value": 3.48,
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "band": "평상"
       },
       "vix_level": {
-        "value": 18.38,
-        "as_of": "2026-12-02",
+        "value": 18.46,
+        "as_of": "2026-12-03",
         "band": "평상"
       },
       "curve_2s10y": {
-        "value": 0.21,
+        "value": 0.22,
         "inverted": false
       }
     }
@@ -36,7 +36,7 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.0,
-    "current_date": "2026-12-03",
+    "current_date": "2026-12-04",
     "lookback_days": 90,
     "lookback_value": 3.75,
     "lookback_date": "2026-09-04"
@@ -51,12 +51,12 @@
   "cross_check": {
     "nfci": {
       "value": -0.41,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.14,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "interpretation": "평균보다 낮음"
     }
   },
@@ -71,20 +71,20 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 84.36,
-      "as_of": "2026-12-03",
-      "base_value": 90.52,
-      "base_date": "2026-11-05",
+      "value": 83.07,
+      "as_of": "2026-12-04",
+      "base_value": 90.83,
+      "base_date": "2026-11-06",
       "lookback_days": 28,
-      "change": -6.16,
-      "change_pct": -6.81
+      "change": -7.76,
+      "change_pct": -8.54
     },
     "breakeven_3m": {
-      "value": 2.13,
-      "as_of": "2026-12-03",
+      "value": 2.11,
+      "as_of": "2026-12-04",
       "window_days": 28,
       "lookback_days": 91,
-      "change": -0.128
+      "change": -0.14
     }
   }
 }
