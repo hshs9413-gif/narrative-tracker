@@ -4509,5 +4509,93 @@
     ],
     "at": "2026-12-04T06:17+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-05",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "nvidia-probe-filing-delay-2026",
+    "kind": "new",
+    "name": "엔비디아 분기보고서 연기 및 젠슨 황 조사",
+    "reason": "엔비디아가 재무통제 결함과 수출통제 조사 여파로 분기보고서 제출을 연기하며 기술주와 국내 증시에 큰 충격을 주었습니다.",
+    "status": "applied",
+    "evidence": [
+      {
+        "title": "젠슨 황, 미 청문회서 \"기억나지 않는다\" 138회, \"모른다\" 122회",
+        "source": "조선일보",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU19HbjNPdGEyMlY2cWcyWXYwU1VPYWMyeVZHS3Z4aldWQVlwVUZpZ3dkV2t1TzRSZHk0M0g2b3RhZlR2WWJHdEhLRmtoVC1RaGdrVG96ZmhqbFFVNWFtV2MxVDhnUGsxSUU5NjdERkk5dzhZN3JROFZmR3J3UHNnRXpVM3FWcjktWjdqUVRrMVBnelZRSll5RU9jWnhFUQ?oc=5"
+      },
+      {
+        "title": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사",
+        "source": "연합인포맥스",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5"
+      },
+      {
+        "title": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
+        "source": "머니투데이",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5"
+      },
+      {
+        "title": "엔비디아, 분기보고서 제출 연기‥\"재무통제 중대결함\"",
+        "source": "MBC 뉴스",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzdGIxd3BvMEFpaElvUmZDQkh0a1pjTW8zWVhaMHlhMkp4M3VxYmNqdDJiUGVydktQMzlRcGk4QWdLU1ZYanZhZkhsQzlac0VzVDVMWW42Zl9pUGRzbjRqVTJRRGlhZ3FmSWVTbHl6Mzc1XzVQ0gF0QVVfeXFMTVgyNzBCMmY5cFQ3Qk56ZkNiX2Rqbzg0a1hmMDhzaWo2bTBjNG5tR1dqUUZZbWk2NVlSOVdvRFFHNDE4MzV6WWlfeTVPQW9vaGowWGp2T0ZvN2IyZU1IZm5oZnU1ZS1vZEZNSE5NbzJvYkVnRHg?oc=5"
+      },
+      {
+        "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang’s House testimony",
+        "source": "NBC News",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5"
+      },
+      {
+        "title": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+        "source": "Business Insider",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5"
+      },
+      {
+        "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+        "source": "Bloomberg.com",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZpOW0yNU9LRXFadHE0NDVJM0FfME1MZmU5NnFuRkw5SENkczN3UWgzSWQ0aVlBelVseUo4aVMwTXZfUGdVX2JMaDlYSXVaZGdfTWt2ZF8wTnNXRFdmRnI1RzgxVkYyYkhWa2oxbUYxTEFGcmdNU09fY1VZVmF0eFphdGRHWDkxUHh3cHcwQ2RyekQ5NGNrLWFhV1JiQVI4TGZsLTVOMFdEaGJ4N3B3dlFNVQ?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "미국 11월 고용 지표 감축 충격과 10년물 국채금리 5%대 재진입 속에서, 엔비디아의 SEC 보고서 제출 연기 및 회장 조사 악재가 새로 발생해 증시와 반도체 업종에 강력한 충격을 주고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "추가",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기",
+      "금융권 및 인프라 사이버 해킹",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "글로벌 사이버 공격 및 정보 유출"
+    ],
+    "at": "2026-12-05T12:07+09:00",
+    "trigger": "schedule"
   }
 ]

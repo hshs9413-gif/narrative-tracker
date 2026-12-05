@@ -1,5 +1,33 @@
 [
   {
+    "key": "미국의중국ai칩우회수출규제",
+    "name": "미국의 중국 AI 칩 우회 수출 규제",
+    "first_seen": "2026-11-13",
+    "days_seen": 10,
+    "last_seen": "2026-12-05",
+    "why": "미국의 AI 칩 제재 강화 조치가 반도체 공급망과 관련 기업 규제 리스크로 이어질지 계속 주시합니다.",
+    "evidence": [
+      {
+        "title": "Semiconductor Export Controls In 2026: Dual-Use Risk, Re-export, Sanctions Exposure, And Compliance Strategy",
+        "source": "Legal 500",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRnZWaHBQNURGQWozdndlODhwZGtWZkNLUXZaQm9vRUxKcHF0ZWdDMTR0ajhfM09kMExSYUNHblVhb0pxYkZVbTBqSk1iS2g3TXpKUzNIcndpcFp5aG9KOW8ydDZ6ZTNBWTNDNi00aUJmV2pFVkJHV2ZnUUc3QjRHdGVmc0UteEtmWmZsX2M0MFFOZC1wUEh6SWh1bFVyZ041VHBYNWVqdEZlSEVCODdxdUZ0RVluNmVlbHMzbERrR1hmcHdHMnNEam9qVGo1SjVsM28yOGkzTTNxeUoyTnlQSmdtMm9yVUZ0U2w0MERTcURCMW1ULUlDVkN0MHVFZ1R2Mm1jdQ?oc=5"
+      },
+      {
+        "title": "Feds Issue Warning on Doing Business with China",
+        "source": "Sandler, Travis & Rosenberg, P.A.",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1dMVzJWUG9NakV5VFQ2UEdyWUF3N0ZleTNGeUFzOHlCMUdlQTVKVVUyMF9xMmRhVThnSWJpTHEzcmxiTFdMbG1xWnU0R202NDllSnhIdUxuRldmNEZmNGVpS3g0SWdRd3UtZjl0cVljdHVVM09CQ09ocGxxeTlDNVU0bGM2aXpSOVdTRk1ZSU1TOTN2c1lvNDNUZmxlYUVLbHkwRzg5clhIcGVDcG1lTzFEVVM0TjNBMXBj?oc=5"
+      },
+      {
+        "title": "US China Business Advisory: Export Control Risks",
+        "source": "CASRAI",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0pVRnpZN2FkNTRhdXRWaTlTUlVJNmlkemRKSWNmRW9CX3pobGZ0ZUJDZTAxTlVOTTFXenhIbGMtUlVWTTEzc0ZreVNaNXlnNDhJbTVYODB4cHE0OEJFVlVTdWpfTjg4UEhOTnVnaWl1eUhsdDFNUVd1aFRCMjlFcHJPTUgwTTJRTk12YmtZdmFpbzYxN1RYM0VmNHk1QQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "테슬라스페이스x합병설",
     "name": "테슬라-스페이스X 합병설",
     "first_seen": "2026-12-04",
@@ -98,22 +126,6 @@
         "source": "The Washington Post",
         "date": "2026-11-26",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWRGMWR3bjFJZmlWaVE5Si0zTk56UnpEcDNYS0gxalgyV2Q5ZVBiNWRoMVAycmRvVUlfN1Mydm00dlpZdWZsTkVPMGtabEZsQ3FlNC1QbXFSZTF1MXhMQ2p0R3JtRUg1VlEyUFc2aVBGVkMwWHFrZl9UanJfQkg3VkNMejE1ZEs4TUdNVE1KdkZELURVd0NHNnZaOHJRZUhCMUxyckJqMmZGUEl2enh2MmRVd2V5VnpnaUNpakx5QnVUSXdWUmc?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국ai칩우회수출규제",
-    "name": "미국의 중국 AI 칩 우회 수출 규제",
-    "first_seen": "2026-11-13",
-    "days_seen": 9,
-    "last_seen": "2026-11-26",
-    "why": "미국의 AI 칩 규제로 수십억 달러 규모의 데이터센터 계약이 중단되었다는 보도가 나와 추이를 계속 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs",
-        "source": "Bloomberg",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZzNtOUdnTHJCQ2FCUGIyOXp4STRoQ2p4NTduYVNjYzF6eGFTUTE4LUFTRUZUUjlFZ0cyWVV0enBBNDNHazJIWTdiZUs3VHg3ckw3bjhhYndIN1g2Q21vcUh2RkFKcHp1TW1NQmpPS0VfQy1uMnBRZ1FTMzg1akN2UlVZUkVqRnh5OHFfWElYNWVnazFfSXV0WTlPclFNOUdEcU9Dbmg3c2xacldjNHpZZjFJYWM?oc=5"
       }
     ]
   },

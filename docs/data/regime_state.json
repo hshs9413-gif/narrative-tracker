@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:57:35.544423+00:00",
+  "generated_at": "2026-12-05T03:07:49.327885+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -44,9 +44,9 @@
   "kospi_vol": {
     "label": "고변동",
     "level_index": 2,
-    "rv20": 59.0,
-    "as_of": "2026-12-03",
-    "value": 5518.27
+    "rv20": 57.7,
+    "as_of": "2026-12-04",
+    "value": 5241.55
   },
   "cross_check": {
     "nfci": {
