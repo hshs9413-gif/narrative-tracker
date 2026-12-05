@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:22:40.999001+00:00",
+  "generated_at": "2026-12-05T22:01:28.934678+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -71,13 +71,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 83.07,
+      "value": 83.15,
       "as_of": "2026-12-04",
       "base_value": 90.83,
       "base_date": "2026-11-06",
       "lookback_days": 28,
-      "change": -7.76,
-      "change_pct": -8.54
+      "change": -7.68,
+      "change_pct": -8.46
     },
     "breakeven_3m": {
       "value": 2.11,
