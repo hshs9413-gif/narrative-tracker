@@ -1,5 +1,53 @@
 [
   {
+    "key": "미국중소형은행파산및금융불안",
+    "name": "미국 중소형 은행 파산 및 금융 불안",
+    "first_seen": "2026-11-29",
+    "days_seen": 5,
+    "last_seen": "2026-12-06",
+    "why": "은행 폐쇄 여파와 자산 인수 관련 금융권 파급력을 계속 추적합니다.",
+    "evidence": [
+      {
+        "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도",
+        "source": "MBC 뉴스",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "opec생산목표합의연기",
+    "name": "OPEC+ 생산 목표 합의 연기",
+    "first_seen": "2026-11-30",
+    "days_seen": 4,
+    "last_seen": "2026-12-06",
+    "why": "생산 목표 연기에 따른 산유국 갈등과 국제 유가 영향성을 관찰합니다.",
+    "evidence": [
+      {
+        "title": "[뉴욕유가] 중동 전운 고조에 변동성↑…美 전략비축유 사상 최저",
+        "source": "연합인포맥스",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BbEZsUzZqS1RCak9BVTBOWEdmaEdRVlBpVnZyaTRFd1dSME9MT3ZaNkhGSXVtV0ZtMlE5cDVOWjYwREc5VVVKbmtmbTJ6UTg1VzhZUGptc2hmTFJzYnBOT2xSRm0wRjUwbWxZNmhaS00?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 3,
+    "last_seen": "2026-12-06",
+    "why": "우주 데이터센터 승인 및 데이터센터 구축 관련 차질 이슈를 계속 지켜봅니다.",
+    "evidence": [
+      {
+        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+        "source": "The Motley Fool",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5"
+      }
+    ]
+  },
+  {
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
@@ -60,38 +108,6 @@
     ]
   },
   {
-    "key": "미국중소형은행파산및금융불안",
-    "name": "미국 중소형 은행 파산 및 금융 불안",
-    "first_seen": "2026-11-29",
-    "days_seen": 4,
-    "last_seen": "2026-12-03",
-    "why": "은행 폐쇄 여파와 자산 인수 관련 금융권 파급력을 계속 추적합니다.",
-    "evidence": [
-      {
-        "title": "Fleeing Stocks at 63, She Parks $700,000 of Her 401(k) in a Corporate Bond Fund for Safety. As Banks Dump Data Center Loans, a 5% Slide in Her \"Safe\" Fund Would Cost Her $35,000",
-        "source": "24/7 Wall St.",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQWjRveUUwd1pmcTloUU1WRXd4UjRHVnZ1RDYzcVZGeU5xTmYybGxza3FUQVdKNTZqYWM4ZDdvU2NRdDlNNGp1Nzg4ZjA0S2phX3U1d0d1M255WFJkWmRVM3FObnM1cU1uWmVyaW11amEybXlaYnZDNW9EUXgzYlR2dDdaVnp2ald6Z1d3eDFXRXVGRmhYQkJPNTVwLXVNX3FFZGNQa2JLZkMxMEZRSjFpeHpZcXY5SEtLckZmVEFNNDR0VkhnTlFKNGU1VXZENFVxdHJLQml3Ql9YTThvRjhoYnFFRzMwbUJ5aTQxVV9GX20tVk1EVV9SeGZ0OGNYZk5SSG1tZklSaHQtalc0cElYNldTQ04wQVFrZzZSU1NGM19HcU9zM2JJRkFJenFpVUw3SHktdE1ON3F0Z1ZZ?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "opec생산목표합의연기",
-    "name": "OPEC+ 생산 목표 합의 연기",
-    "first_seen": "2026-11-30",
-    "days_seen": 3,
-    "last_seen": "2026-12-03",
-    "why": "생산 목표 연기에 따른 산유국 갈등과 국제 유가 영향성을 관찰합니다.",
-    "evidence": [
-      {
-        "title": "석유협회 “최고가격제는 최후수단…안정시 시장 기능 회복해야”",
-        "source": "KBS 뉴스",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42TTA0OHhEN3F4bUtXd3NxN2VFU29jRmQ3RkZEOXc0UXFoakVZeHBIaUFlVnpBLWxVQkh6ZEFLV0NwNWNDcExnVldEXzJPWGRfTi1tSDRWdHpfTUU?oc=5"
-      }
-    ]
-  },
-  {
     "key": "금융권및인프라사이버해킹",
     "name": "금융권 및 인프라 사이버 해킹",
     "first_seen": "2026-11-28",
@@ -110,22 +126,6 @@
         "source": "MBC 뉴스",
         "date": "2026-11-28",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVl9Zd2U4eG54Q1FKM0dTWHhJcnYwQ1p2WU9EeUlQcWg0SEZwRVRDMTNvWGpNeVRoajNQMDluUFZlaVlQQ0pFdVFBbnBhalVnM1R5QzJDcjg1V2NLcUtKQUQ4QjQwNng2dlE4RUJtUGQzMnNm0gF0QVVfeXFMTlhDbVpjS2xrdEF3NGxNTHhxNjk1V3lmc1BGTnhYbEI1cUx1YWY3Y3VQdUVxWm50LW5DVjVDeWJKZDMzSnl5cjUxUDBkSGJ6M0xRa3FhNWllZkFvU0E3WlpwaTBHZUU1QWlFQUlfOUJKQUE3Zzc?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 2,
-    "last_seen": "2026-11-27",
-    "why": "우주 데이터센터 승인 및 데이터센터 구축 관련 차질 이슈를 계속 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "FCC approves 1 million SpaceX data centers in space. Astronomers are dismayed.",
-        "source": "The Washington Post",
-        "date": "2026-11-26",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWWRGMWR3bjFJZmlWaVE5Si0zTk56UnpEcDNYS0gxalgyV2Q5ZVBiNWRoMVAycmRvVUlfN1Mydm00dlpZdWZsTkVPMGtabEZsQ3FlNC1QbXFSZTF1MXhMQ2p0R3JtRUg1VlEyUFc2aVBGVkMwWHFrZl9UanJfQkg3VkNMejE1ZEs4TUdNVE1KdkZELURVd0NHNnZaOHJRZUhCMUxyckJqMmZGUEl2enh2MmRVd2V5VnpnaUNpakx5QnVUSXdWUmc?oc=5"
       }
     ]
   },

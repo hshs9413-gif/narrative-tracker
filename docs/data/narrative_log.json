@@ -4597,5 +4597,39 @@
     ],
     "at": "2026-12-05T12:07+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-06",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "엔비디아 보고서 제출 연기 우려, 미국 고용 지표 둔화, 호르무즈 해협 피격 등 주요 이슈의 시장 영향도를 반영하여 진행 중인 내러티브 12건의 상태를 유지 조치했습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "금융권 및 인프라 사이버 해킹",
+      "글로벌 사이버 공격 및 정보 유출"
+    ],
+    "at": "2026-12-06T12:57+09:00",
+    "trigger": "schedule"
   }
 ]
