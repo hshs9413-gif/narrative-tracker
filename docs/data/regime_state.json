@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:05:19.535116+00:00",
+  "generated_at": "2026-12-06T23:26:13.413838+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "골디락스",
@@ -36,10 +36,10 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.0,
-    "current_date": "2026-12-04",
+    "current_date": "2026-12-06",
     "lookback_days": 90,
     "lookback_value": 3.75,
-    "lookback_date": "2026-09-04"
+    "lookback_date": "2026-09-07"
   },
   "kospi_vol": {
     "label": "고변동",
@@ -51,12 +51,12 @@
   "cross_check": {
     "nfci": {
       "value": -0.41,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-06",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.14,
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-06",
       "interpretation": "평균보다 낮음"
     }
   },
@@ -71,13 +71,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 83.15,
-      "as_of": "2026-12-04",
+      "value": 82.88,
+      "as_of": "2026-12-06",
       "base_value": 90.83,
       "base_date": "2026-11-06",
       "lookback_days": 28,
-      "change": -7.68,
-      "change_pct": -8.46
+      "change": -7.95,
+      "change_pct": -8.75
     },
     "breakeven_3m": {
       "value": 2.11,
