@@ -4631,5 +4631,38 @@
     ],
     "at": "2026-12-06T12:57+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-07",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "진행 중인 12개 내러티브의 지위를 유지하며, 엔비디아 조사, 미 국채금리 5% 돌파, 고용 지표 둔화 등 기존 주요 테마의 변동성을 계속 추적합니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "OPEC+ 생산 목표 합의 연기",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향"
+    ],
+    "at": "2026-12-07T11:55+09:00",
+    "trigger": "schedule"
   }
 ]
