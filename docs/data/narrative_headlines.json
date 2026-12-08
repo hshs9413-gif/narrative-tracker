@@ -35,10 +35,10 @@
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BbVg0ZFIzV0VhOGFPcXpZeS1US2t0X0JVNzVxcXM5YzNKZS1tbzY0NE9vRGF3M2Z4a3VOZXNzZTJ3MWJ4UU9ZTVk1OVREd19VamFxU2dqTFc0enBSUXZjaXloYTNmTVk?oc=5"
       },
       {
-        "title": "'해리포터' 출판사 블룸스버리, 앤트로픽 저작권 소송 첫 합의금 120억 받아",
-        "source": "MBC 뉴스",
+        "title": "아모데이 앤트로픽 CEO \"중국 동참 없이 미국만 AI 개발 멈춰선 안 돼\"",
+        "source": "연합뉴스TV",
         "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIUzJoX1hkRjlibmhuNjJpOHBTSkwwVkhOZlhRQ1M4OTR3VmpQbFFBcE9TcVJpMHlUVHl1LTlUcWFYTzhRVW43Mzk3Nk5rLUlQejlJSlZtNFpTRmZVNHJwMElQZ09yaVhLYU9fT2hGNzdVVjZw0gF0QVVfeXFMTVYwWUQ3bDZ3MjRkSXFZUTFqRUpBelFpM0M4T0pqVDRBbkluVndPM1QtUjFMSXlGZXpHalo2R0pBTFpGZjluMlk5QllYelFBay1NNGE3Y2FQUXpVVS16RXhoVXpTeGd2ZmJmSWxKWjBHSUVmRzM?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yaVh2bUhHeVhDRFY4SlRzZEhfam9tSDhsWDlBZkhzNVJvRk12UVlfVWlpOXUwLWlkR2hrOGJfaUZLb2R3LVVOYk5RVDlNRnVfNGJxX21aVVpsNFNoVDFpZERGVTJmX00?oc=5"
       }
     ],
     "corporate-credit-stress-2026": [
@@ -83,16 +83,16 @@
     ],
     "financial-ai-security-2026": [
       {
-        "title": "[뉴스초점] 해킹에 멈춘 LG엔솔…AI 보안 위협 ’비상’",
-        "source": "연합뉴스TV",
+        "title": "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수 |",
+        "source": "연합인포맥스",
         "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Uc0N4Y2hJMExhZm91bkhLZkctanBVRWJBenF0STBFQkNENTFMSGZHRVJrb2MwY0xiZXp4c25tdXlCcDljeV9JSGVMVmZ1aEtxTEFya0xVb2RzeW96YTVZWHg3b1BLUTA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NSFpZQTU5T0FEVXFlLVdZNE9tNkdYbjZNOEFkVzJlS0JRZmhyOW53dXVTZ3kxaGM1bXJfeXh0OWRaQmZwbFhHTmFydHpxZVJzYm1ta253NXVxaEozVWF0VHUxdlZRSWRaNTItTE9lMGFkWThG?oc=5"
       },
       {
-        "title": "토큰이 해킹 대체할까… 화이트해커 멘토단이 답한 AI 보안 미래",
-        "source": "보안뉴스",
+        "title": "“2만1856명 개인정보 유출”…경찰, NH투자·삼성증권 해킹 내사 착수",
+        "source": "디지털데일리",
         "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zLV9sOUk3cTA5T29RUlFKeG04dmV6ZXdNRi16dW9CMzdscFY4Tkp2V2stdkFiVDJHLWZjdFFtVjdseGNuUDdtMTFFcUdwZXJnWjlpNk1GeGdBZFZmSmtBQXdMV3hTb2xZWXI0?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNk9lYVhBNHc5UkdBMzg4b21WLTIzZTJiWXFYY25jZGxuZWw3V0M2b0d6MmhxZWFPSjM4UUNtNlRCTk9nVm1xYm1hVkUxbDFrZTBtTUw2dzI0UFp3c2VZRE1nR3U?oc=5"
       },
       {
         "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
@@ -143,12 +143,6 @@
     ],
     "boj-normalization-2026": [
       {
-        "title": "일본 3분기 GDP 연율 0.8% 감소로 수정…일본은행 금리 인상 전망 유지 - 뉴스 및 통계",
-        "source": "IndexBox",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1RCRFFSWEdQVzlOVmM1X0NHdUFhZEtJYkZKSlY2TjNYUXRQQWd5emRtbWdpTmFURUVMZnJGXzNadzcxR1dYSHdhNTI4RGhkeUhyVTFKZmNQS1FUdXpETkJKaUVreDE5UXVEM01MUXYwRmhEaTFacDZxc2MwSzdPem1JX1dtM0llYWRJZGFRZHVoWmEtS3gzVg?oc=5"
-      },
-      {
         "title": "일본 엔화 약세…달러 수요 회복 속 엔화 강세론자들, 일본은행 금리 인상 신호에도 무덤덤",
         "source": "www.tmgm.com",
         "date": "2026-12-07",
@@ -159,6 +153,12 @@
         "source": "EBC Financial Group",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5enJPbmZRV1NFUm11RDRubnpSbHBDdVlzTXVwREJJNEwwOVdNenFNcXc5cFNqanRaY1Nsc3prMUZKb2Z5ZFMwcW91aFVPMWJINXc?oc=5"
+      },
+      {
+        "title": "12월 6일 저녁 팟캐스트 — 일본은행 금리 인상 계획 보도에 위험자산 흔들…비트코인 하락·청산 10.5억달러",
+        "source": "토큰포스트",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zZ2MwZXJqWjdNclB6MGl3U1dKcXFSQlJyWGZwVXJ6OXoyWUhMRnloYTFXamZ0UHpLYmpoVlBmckZrVE1Ic0Fla2JwZ1NLQ2dCMnNvVzVfdU1abEdCalHSAV5BVV95cUxOM2djMGVyalo3TXJQejBpd1NXSnFxUkJSclhmcFVyejl6MllITEZ5aGExV2pmdFB6S2JqaFZQZnJGa1RNSHNBZWticGdTS0NnQjJzb1c1X3VNWmxHQmpR?oc=5"
       }
     ],
     "us-labor-cooling-2026": [

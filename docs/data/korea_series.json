@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T07:17:29+00:00",
+  "fetched_at": "2026-12-08T08:12:39+00:00",
   "source": "한국은행 ECOS Open API",
   "series": [
     {
@@ -25,8 +25,8 @@
       "cycle": "D",
       "unit": "연%",
       "first": "2023-01-02",
-      "last": "2026-12-07",
-      "count": 962
+      "last": "2026-12-08",
+      "count": 963
     },
     {
       "column": "ktb10y",
@@ -38,8 +38,8 @@
       "cycle": "D",
       "unit": "연%",
       "first": "2023-01-02",
-      "last": "2026-12-07",
-      "count": 962
+      "last": "2026-12-08",
+      "count": 963
     },
     {
       "column": "foreign_net",
