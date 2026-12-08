@@ -1,5 +1,37 @@
 [
   {
+    "key": "한국은행기준금리인상및경제전망상향",
+    "name": "한국은행 기준금리 인상 및 경제 전망 상향",
+    "first_seen": "2026-11-26",
+    "days_seen": 8,
+    "last_seen": "2026-12-08",
+    "why": "금리 인상 이후 시중 금리 반응과 금융권 영향 추이를 지켜봅니다.",
+    "evidence": [
+      {
+        "title": "수출 100% 늘었는데 소비는 뒷걸음…KDI \"부문별 경기 격차 지속\"",
+        "source": "한국무역협회-KITA.NET",
+        "date": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSERVUW54eWs4NkJRakg4UDRJZldieDRhWGNqV0xzUVUzakZNNnQ5OWMzUjl5WTB0NkFPb2hlVmVYc1ZPN3pSRmJzeHRoUGYwQUU1ZUxiRG0tTERtZkhfdHFyY0pGTm9TMTRRQlRxbWlNODBjelVLLU9KQlVNUmFlUEVyRTFOTFo3TUJVVkI1RUk4VGhPc3VLWTFoUWNad0IzaFVLOHE3VGVfNGtiMDU1b3FsUVQ1dWIwcXdKZjJ2OUduN3B6SE1lckhzQ2FlbTFCZGNqTjdn?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 4,
+    "last_seen": "2026-12-08",
+    "why": "데이터센터 구축 관련 차질 이슈가 지속되고 있습니다.",
+    "evidence": [
+      {
+        "title": "[뉴스in뉴스] 비트코인부터 거대공장까지…모두 해킹의 먹잇감",
+        "source": "KBS 뉴스",
+        "date": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRRkhEMGltMVFSWWxfSFdwdHRXRXFhUE9xRGFERTZFSUw2SnB2QTVtZ2JUQ0E2cWljS2NMd2ZhS0pqdEpZa2dHTkdkTUgyRG5PZThldTdkck9ybGFBZWtTVGpQdFhIQQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
@@ -76,22 +108,6 @@
     ]
   },
   {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 3,
-    "last_seen": "2026-12-06",
-    "why": "우주 데이터센터 승인 및 데이터센터 구축 관련 차질 이슈를 계속 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
-        "source": "The Motley Fool",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5"
-      }
-    ]
-  },
-  {
     "key": "테슬라스페이스x합병설",
     "name": "테슬라-스페이스X 합병설",
     "first_seen": "2026-12-04",
@@ -104,22 +120,6 @@
         "source": "CNBC",
         "date": "2026-12-03",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STUItM3BGWlRpNVhBZ1hpdUlfOGtIN1ViVm14Q1RWZ0dWWHFZSF96MDVqOUh0SGxuUVlGN0JYc0pDSVJmZm1DUV9FXy0tcHhGQ2FJTUI3MW5LSFRvSkhNSFFIeFFfalRBMW5UXzFR0gFzQVVfeXFMTl9tOTRLcmZGLWdiOGotZVBEWWljd1c3ZEkwOGZBcHhDaklJcXZQR3ZoNXo1d2tyM0NEQWwybVZpdWhPQ1ZHTHJ4MWdvdVpKbmhHclV2ZVV5Sjdhc2RGOWhKZnFhZ0syZ1I3T0ZUNmFQWDlRTQ?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "한국은행기준금리인상및경제전망상향",
-    "name": "한국은행 기준금리 인상 및 경제 전망 상향",
-    "first_seen": "2026-11-26",
-    "days_seen": 7,
-    "last_seen": "2026-12-03",
-    "why": "금리 인상 이후 시중 금리 반응과 주담대 등 금융권 영향 추이를 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "\"외인 6조 폭풍매수\" 코스피 올라탈 때?...젠슨 황·美 고용 '변수'",
-        "source": "머니투데이",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USFpsWTllWWVwc0J5cnpEQ2llUF9yZU84YTMwTlptZXdfakhncjYzNE1sdFVyVjd4QWI5Ni1XakJwMnhady1XQzlsRnFOZWFXZ2M2cDA1WmtlaXdkM2NlY0xKeUFFWnZy0gFuQVVfeXFMTm1WclVtNDNxWEpkeUhzUURlTk9wQ0ZybGdvOXduemVDMHVDLXhzM2RzU29GZHhEb3lTQ2lvTmhMMnhkNWdtNDhOZzBvaDBQYW1sQWRLUTdrcnEyM2tpdjhXRmxrT2pzakdmNzVXNnc?oc=5"
       }
     ]
   }

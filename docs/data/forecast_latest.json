@@ -11,13 +11,13 @@
       "inputs": "어젯밤(12/4) 미국 장 S&P500 -1.48% · 필라델피아 반도체 -6.61%",
       "oos": 0.184,
       "dir_rate": 0.68,
-      "scored": false,
-      "actual": null,
+      "scored": true,
+      "actual": -0.337,
       "live": {
-        "n": 36,
-        "in_range": 32,
-        "dir_tried": 36,
-        "dir_hits": 21
+        "n": 37,
+        "in_range": 33,
+        "dir_tried": 37,
+        "dir_hits": 22
       },
       "model": "선형회귀",
       "board": [
@@ -45,43 +45,43 @@
     },
     {
       "name": "국고채 10년",
-      "base": "2026-12-04",
-      "target": "2026-12-07",
-      "pred": -2.194,
-      "lo": -10.143,
-      "hi": 5.755,
+      "base": "2026-12-07",
+      "target": "2026-12-08",
+      "pred": -0.724,
+      "lo": -8.676,
+      "hi": 7.227,
       "unit": "bp",
-      "inputs": "어젯밤(12/4) 미국 장 미 10년물 -5.4bp",
-      "oos": 0.132,
-      "dir_rate": 0.592,
+      "inputs": "어젯밤(12/7) 미국 장 미 10년물 -1.8bp",
+      "oos": 0.135,
+      "dir_rate": 0.596,
       "scored": false,
       "actual": null,
       "live": {
-        "n": 36,
-        "in_range": 35,
-        "dir_tried": 36,
-        "dir_hits": 21
+        "n": 37,
+        "in_range": 36,
+        "dir_tried": 37,
+        "dir_hits": 22
       },
       "model": "선형회귀",
       "board": [
         {
           "name": "선형회귀",
-          "oos": 0.132,
-          "dir": 0.592
+          "oos": 0.135,
+          "dir": 0.596
         },
         {
           "name": "릿지",
-          "oos": 0.132,
-          "dir": 0.592
+          "oos": 0.135,
+          "dir": 0.596
         },
         {
           "name": "랜덤포레스트",
-          "oos": 0.103,
+          "oos": 0.105,
           "dir": 0.616
         },
         {
           "name": "부스팅",
-          "oos": 0.093,
+          "oos": 0.094,
           "dir": 0.645
         }
       ]

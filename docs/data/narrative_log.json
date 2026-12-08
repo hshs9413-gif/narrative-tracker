@@ -4664,5 +4664,60 @@
     ],
     "at": "2026-12-07T11:55+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-08",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "tesla-spacex-merger-2026",
+    "kind": "new",
+    "name": "테슬라-스페이스X 합병설",
+    "reason": "주요 외신에서 합병 가능성을 보도하며 시장의 주목을 받고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "새 내러티브는 기사 4개 이상·매체 3곳 이상, 그중 최근 3일 기사 매체 2곳 이상 필요 — 못 미치면 후보로"
+  },
+  {
+    "date": "2026-12-08",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "us-regional-bank-stress-2026",
+    "kind": "new",
+    "name": "미국 중소형 은행 파산 및 금융 불안",
+    "reason": "은행 폐쇄 여파와 CDS 스프레드 급등으로 금융권 파급력이 커지고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "'기업 신용 위험 및 디폴트 우려'와 검색어가 겹침 — 새로 만들지 말고 그 내러티브를 갱신"
+  },
+  {
+    "date": "2026-12-08",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "엔비디아 분기보고서 연기와 AI 보안 리스크가 시장의 핵심으로 자리 잡은 가운데, 테슬라-스페이스X 합병설과 미국 중소형 은행 불안이 새로운 시장 변수로 부상했습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "OPEC+ 생산 목표 합의 연기",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "테슬라-스페이스X 합병설"
+    ],
+    "at": "2026-12-08T16:20+09:00",
+    "trigger": "schedule"
   }
 ]
