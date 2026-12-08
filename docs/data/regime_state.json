@@ -1,31 +1,26 @@
 {
-  "generated_at": "2026-12-07T04:17:03.411359+00:00",
+  "generated_at": "2026-12-08T03:48:50.611959+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
-    "label": "골디락스",
-    "pmi": 55.4,
-    "pmi_as_of": "2026-11-01",
-    "breakeven": 2.11,
-    "breakeven_date": "2026-12-04",
-    "breakeven_change": -0.14,
-    "breakeven_lookback_days": 91
+    "label": "미확인",
+    "reason": "BEI 91일 전 비교값이 없어 판정 불가"
   },
   "credit_stress": {
     "label": "경계",
     "level_index": 1,
-    "since": "2026-11-25",
-    "raw_label": "평상",
+    "since": "2026-11-24",
+    "raw_label": "경계",
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.48,
-        "as_of": "2026-12-03",
-        "band": "평상"
+        "value": 3.55,
+        "as_of": "2026-12-04",
+        "band": "경계"
       },
       "vix_level": {
-        "value": 18.46,
-        "as_of": "2026-12-03",
-        "band": "평상"
+        "value": 21.67,
+        "as_of": "2026-12-04",
+        "band": "경계"
       },
       "curve_2s10y": {
         "value": 0.22,
@@ -34,57 +29,48 @@
     }
   },
   "policy_stance": {
-    "label": "긴축",
+    "label": "중립",
     "current": 4.0,
-    "current_date": "2026-12-06",
+    "current_date": "2026-12-07",
     "lookback_days": 90,
-    "lookback_value": 3.75,
-    "lookback_date": "2026-09-07"
+    "lookback_value": 4.0,
+    "lookback_date": "2026-09-08"
   },
   "kospi_vol": {
-    "label": "고변동",
-    "level_index": 2,
-    "rv20": 57.7,
-    "as_of": "2026-12-04",
-    "value": 5241.55
+    "label": "미확인",
+    "reason": "코스피 관측 10일 — 21일 필요"
   },
   "cross_check": {
     "nfci": {
       "value": -0.41,
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-07",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.14,
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-07",
       "interpretation": "평균보다 낮음"
     }
   },
   "composite_score": {
-    "score": 75,
+    "score": 95,
     "deductions": [
-      "신용경계",
-      "정책 긴축기조",
-      "국내 변동성 고변동"
+      "신용경계"
     ],
     "note": "이건 확률이 아니라 규정기반 감점 점수입니다."
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 82.88,
-      "as_of": "2026-12-06",
-      "base_value": 90.83,
-      "base_date": "2026-11-06",
+      "value": 81.59,
+      "as_of": "2026-12-07",
+      "base_value": 102.38,
+      "base_date": "2026-10-25",
       "lookback_days": 28,
-      "change": -7.95,
-      "change_pct": -8.75
+      "change": -20.79,
+      "change_pct": -20.31
     },
     "breakeven_3m": {
-      "value": 2.11,
-      "as_of": "2026-12-04",
-      "window_days": 28,
-      "lookback_days": 91,
-      "change": -0.14
+      "status": "no_data"
     }
   }
 }
