@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:12:56.525648+00:00",
+  "generated_at": "2026-12-09T00:59:04.710462+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -13,13 +13,13 @@
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.55,
-        "as_of": "2026-12-04",
+        "value": 3.63,
+        "as_of": "2026-12-07",
         "band": "경계"
       },
       "vix_level": {
-        "value": 21.67,
-        "as_of": "2026-12-04",
+        "value": 23.26,
+        "as_of": "2026-12-07",
         "band": "경계"
       },
       "curve_2s10y": {
@@ -31,10 +31,10 @@
   "policy_stance": {
     "label": "중립",
     "current": 4.0,
-    "current_date": "2026-12-07",
+    "current_date": "2026-12-08",
     "lookback_days": 90,
     "lookback_value": 4.0,
-    "lookback_date": "2026-09-08"
+    "lookback_date": "2026-09-09"
   },
   "kospi_vol": {
     "label": "미확인",
@@ -43,12 +43,12 @@
   "cross_check": {
     "nfci": {
       "value": -0.41,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.14,
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "interpretation": "평균보다 낮음"
     }
   },
