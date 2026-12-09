@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:59:04.710462+00:00",
+  "generated_at": "2026-12-09T02:42:38.208640+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -38,7 +38,7 @@
   },
   "kospi_vol": {
     "label": "미확인",
-    "reason": "코스피 관측 10일 — 21일 필요"
+    "reason": "코스피 관측 11일 — 21일 필요"
   },
   "cross_check": {
     "nfci": {
@@ -61,13 +61,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 81.59,
-      "as_of": "2026-12-07",
+      "value": 82.29,
+      "as_of": "2026-12-08",
       "base_value": 102.38,
       "base_date": "2026-10-25",
       "lookback_days": 28,
-      "change": -20.79,
-      "change_pct": -20.31
+      "change": -20.09,
+      "change_pct": -19.62
     },
     "breakeven_3m": {
       "status": "no_data"
