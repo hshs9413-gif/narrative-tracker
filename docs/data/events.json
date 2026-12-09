@@ -28,16 +28,16 @@
     "added_by": "gemini",
     "added_on": "2026-12-05",
     "headline": {
-      "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
-      "source": "연합뉴스",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyWERIdENqQ2N1Wks0SEZFTUNkMmUzdnpwYnhjcS13bDVSNmhtemlyN3RLMXlaVDI4NkVrTUZhNEJlWWxYRm42Q2kzX3FLNHFrcG45QVhteFBhVnPSAWBBVV95cUxPcHV6OU85Q3NzOHpuTm9ZM3A1SGVLSGtXLTJkMzZ4a2xVVFpCbXpNTjZhbTktRHNqRW9kd3JZNWgyMDFTVXZFRGZMVm9VTmtwUjdmU2dERHNST25xTUczRFY?oc=5"
+      "title": "엔비디아, 분기보고서 제출 연기…“재무보고에 중대한 결함”",
+      "source": "한겨레",
+      "date": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xUW1oWnBpaDZSdEtzbGNlMzZrSFpkX3A3bm5hcGlRLV96cjU4S3NPUTZRME0zcm1JSWcwTHI4dTc4ZFQwa055TVcxS0E3dUhaWXJEelZDZm9wUWtCcHdrblhrV19rWUltMU5WU3I5SQ?oc=5"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "분기보고서 제출 연기와 재무통제 결함 문제가 지속되며 시장의 불확실성을 키우고 있습니다."
+      "reason": "엔비디아가 재무보고에 중대한 결함이 있음을 밝히며 분기보고서 제출을 연기했습니다."
     }
   },
   {
@@ -75,10 +75,10 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9udkI4WG1sZEFkcnpUU3V5anpSNU9teUFyajk4Nmt4cFVRek04ZndNV3NqVTZPWVF1MTl1YXZSQXJzZWdTdGhEbDRNT1NBWE16a3ItdnZ3VTI1X3d1ZXJmZDQwRi11eWF4LVpN?oc=5"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "AI 보안 이슈와 상장 관련 논의가 지속되며 기업가치에 대한 시장의 관심이 유지되고 있습니다."
+      "reason": "앤트로픽 상장 이슈 관련 신규 보도가 소강상태인 가운데 시장 추이를 관찰합니다."
     }
   },
   {
@@ -114,10 +114,10 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UczZvQjlRRmlleTVZbVdMRVl3QXJ6WTJ0eWRlVFhXOUZkNjVINnc4bzVVekFTclBlclFQRjdkU3VDOVRIc24zNG05N2tfTWhmelNnRnk0akRybFlCc1M4ZTJVVEdXM0hEWHlLTWNHVHk1NHZucGRB?oc=5"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "CDS 스프레드 확대 등 기업 신용 위험에 대한 경고가 이어지고 있습니다."
+      "reason": "빅테크 및 주요 기업의 신용위험 지표 악화 속에 기업 디폴트 우려를 계속 지켜봅니다."
     }
   },
   {
@@ -153,10 +153,10 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rbUN6N3h3N3haaVFYR0pSbTlHb3hIRG5EUnFtb1hIS3J1M1NocjFpRHEtVnZPeUgwcER4dzN6VEVhakNlWGhmSWNEWDE?oc=5"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "알래스카 LNG 사업의 난항 보도가 이어지며 통상 협력 관련 리스크가 지속되고 있습니다."
+      "reason": "트럼프가 발표했던 한국의 알래스카 LNG 투자 프로젝트가 난항을 겪고 있다는 보도가 나왔습니다."
     }
   },
   {
@@ -227,16 +227,16 @@
     "added_on": "2026-10-15",
     "candidate_since": "2026-10-11",
     "headline": {
-      "title": "NHN클라우드 데이터센터 해킹‥\"개인정보 유출은 미확인\"",
-      "source": "MBC 뉴스",
-      "date": "2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZSVdvX1FCWnNPd0tvU1JUR2p0WWJsN2Rrb25XODVFc1p5RXM5Nkl6djQ3U2NHX2c1aFU3NGx0ZG9LYVVCNUJxSlRwRVE3V1UxLUt3RkdTUlRyeUtQU1lNQkVWdVR4Wk9ZNjhGYnNjeVRXRmNn0gF0QVVfeXFMT29uU09fZGl5Z0JibENYakEtTGJ6YVN1MjU0MEktZWVvX3FRTUlWQVhBUlVCeHN3LVdlVFZiaW13WXdHSWRTc3p6WjJGblpFcEU0UVlUV0RiZGJoc2VoVk9CYXUtT3hMYnBQczMwaFU5NUcxbk0?oc=5"
+      "title": "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수 |",
+      "source": "연합인포맥스",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NSFpZQTU5T0FEVXFlLVdZNE9tNkdYbjZNOEFkVzJlS0JRZmhyOW53dXVTZ3kxaGM1bXJfeXh0OWRaQmZwbFhHTmFydHpxZVJzYm1ta253NXVxaEozVWF0VHUxdlZRSWRaNTItTE9lMGFkWThG?oc=5"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "데이터센터 및 금융권 해킹 사고가 잇따르며 보안 리스크가 시장의 주요 관심사로 자리 잡았습니다."
+      "reason": "경찰이 삼성증권과 NH투자증권의 개인정보 유출 정황에 대해 내사에 착수했습니다."
     }
   },
   {
@@ -348,16 +348,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미 국채 금리 상승과 재정적자 우려가 글로벌 채권 시장의 매도세를 지속시키고 있습니다."
+      "reason": "전 세계 부채가 사상 최대를 기록한 가운데 미 국채 금리와 재정적자 확대 우려가 계속되고 있습니다."
     },
     "headline": {
-      "title": "미 국채금리 일제히 상승...구인·제조업 지표 호조에 유가 급등",
+      "title": "전 세계 부채 사상 최대...정부 재정적자·AI 투자 경쟁에 빚 눈덩이",
       "source": "YTN",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LbHVpVXNBNV9QbzdNSzBQdVFQMWxoVV9Bc2JUN19aTlFBaUN4MU80Qnk0eWV2T2lPbFZhc2staERGNmFoLVc3cXpoTFRBTWF0VGV0UnBONjhFNnVmbVE?oc=5"
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NakcybnladFlBQmJ0MWpBNmVWaV9SUkM3Tl8wdmJ6SVRuclhmdlNiUDIxTkpleG5ZYnFoSDZHWXRaNHBjNnJNOTBZb1BPRWg0TUJfYjhqcUUtVjUwOXc?oc=5"
     }
   },
   {
@@ -390,16 +390,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "반도체 고점론과 함께 빚투 규모가 조정되며 코스피 변동성이 이어지고 있습니다."
+      "reason": "코스피 변동성이 지속되는 가운데 신용융자 잔고 등 증시 빚투 규모가 두 달 사이에 10조 원 줄었습니다."
     },
     "headline": {
-      "title": "코스피, 반도체 고점론 재점화에 1%대↓…5150선 후퇴",
-      "source": "서울경제TV",
+      "title": "롤러코스피 장에 ‘빚투’ 두달 사이 10조 줄었다",
+      "source": "매일일보",
       "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84SnR6R1laWi1nZDIwT0NFa1VUai1odmpqcEt6QmMtTEY0TDdfanJSR0NpYXJJamZuUlk3a0MyRjN5NnFTVFVLSHB5YWpYbTUwbnJFdE1SY3BNUDFxMVFsSEV6a1g?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXX2NjX21uWjVNdGVvZjlnV1F1TFA4SzFTYXBRQUREYUN6OWs4aFFIYkpMNERLbXNOZy1NMTlzb1BhbW54UXNBSUVoaUFKUHdlNmZhMHYtZHZPNFphdHByejgtdjQ?oc=5"
     }
   },
   {
@@ -431,10 +431,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "일본은행의 금리 인상 추진과 엔화 변동성이 시장의 주요 변수로 남아 있습니다."
+      "reason": "일본은행이 기준금리를 31년 만에 최고 수준인 1.5%로 인상하는 방안을 추진하며 엔캐리 트레이드 청산 우려가 이어지고 있습니다."
     },
     "headline": {
       "title": "日 기준금리 31년 만에 최고 1.5%로 인상 추진…엔캐리 트레이드 청산 우려, 일본 여행·직구족도 촉각",
@@ -450,7 +450,7 @@
     "layer_secondary": null,
     "phase": "correction",
     "status": "active",
-    "intensity": "mid",
+    "intensity": "high",
     "trigger_date": "2026-10-02",
     "peak_date": null,
     "half_life_date": null,
@@ -473,16 +473,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
-      "verdict": "유지",
-      "reason": "고용 지표의 예상치 하회로 인해 경기 둔화 우려가 지속되고 있습니다."
+      "verdict": "강화",
+      "reason": "미국 11월 비농업 고용이 6,000명 감소하며 시장 예상치를 크게 하회해 고용 급랭 우려가 다시 격화되었습니다."
     },
     "headline": {
-      "title": "[종합] 美 11월 비농업 고용 6000명 감소 '깜짝 쇼크'…실업률은 4.0%로 하락",
-      "source": "뉴스핌",
+      "title": "美 11월 고용 사실상 제자리…비농업 고용 6천명 줄어(상보)",
+      "source": "연합인포맥스",
       "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBYWNEdkhiLXdWdjFxVVN5WUZlQXRNSjk5WC1keU1PNV9LV1lrS2FBcVVfZzg0OFFLbHdRa3l5U0hQbVJ1NU45QUtnT0RqNTYtRklXdGg2c1E4S1Jp?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSEVFbDc1Z0JMUGZIZC1uYzlycDQ3cVczYU9aR1NoOGtiakhPMHBCNV9sYndzR2JBOU55QVZWZXE3LWpRWk1sOUdyMm1CN2cyTUtMZ3B2S2V5emUzXzRKWWF3R3lQRkNFY1hEdEVxQ3XSAXRBVV95cUxQaXc2RzZXaXIxbVFkQnRXRFpuTlBET052WmdjcERwOVVJV1dubktIZ09RTmUtbkRWMkt6aUpibjZtQl9obm1aQXcwekFNZzJ1QmJZZHN0SE94TURUYlgxY0tydmo5N1dmYXN6TmFuWHBCeTBCZA?oc=5"
     }
   },
   {
@@ -557,16 +557,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "호르무즈 해협 긴장 고조와 유가 변동성이 여전히 시장의 핵심 지정학적 리스크입니다."
+      "reason": "호르무즈 해협 봉쇄와 유조선 피습 악재에도 불구하고 세계적인 공급 과잉 전망으로 국제유가는 하락세를 보였습니다."
     },
     "headline": {
-      "title": "국제유가, 호르무즈 유조선 추가피격에 이틀째 상승‥WTI 0.7%↑",
-      "source": "MBC 뉴스",
-      "date": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZNFB6MzJ6bkFPRVN0Nmh5M3ZUSC01bGwyd2x3eVhpOVE5Y0dBZnpaOXFWRVR3SXBRT0YyX012Tl9ZU2RVX000SUdfZkk5SjFKVFhEcldWUENObElxT2VIWTRYYlpOc3dNdWFyakNDamdjeXBU0gF0QVVfeXFMUDZjTVA1Rm9YUEJWeElySmI0NmFkelJyRzVQWG45a0Z1WC1nTGx0NURCd01IbDRKLW0zaW94RS1McmlOYUdhTnMtVDFpb05kTmVDQVJKQW5PUUNpWmJnM3JFNlFaNUZZT2hCazhjLWpuZzNrV0g?oc=5"
+      "title": "호르무즈 해협 봉쇄 유지에도 국제유가 급락세 이유는",
+      "source": "연합인포맥스",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvbXJqemdRWEswTVFyakVOa1luUXhfR3BDR09oQ0RnaWhpRGJzaG9wNzNSY2xaNXlYVmhGYWxxQmd1U19oeUxXbDN3cGRKbXpHR2pWamJ6UjhtVHBFWUtfZ1pQaG1xaDR6TmJkYlotN1I?oc=5"
     }
   },
   {
@@ -594,10 +594,10 @@
     ],
     "notes": "구조테마 층. 수년 주기로 잘 안 뒤집히나 실적 시즌마다 변동성 확대.\n[10-11 검증] 빅테크 4사 2026 설비투자 전망 약 7,250억 달러, 엔비디아 10월 첫 주 사상 최고가 후 조정, 버블 경고 확산. 7/28 코스피 반도체 레버리지 붕괴(-10.84%). 키워드는 언급량이 66일 중 57일 100건 포화라 더 좁힘.",
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "AI 버블 경계론이 지속적으로 언급되고 있으나, 잠잠한 상태를 유지하고 있습니다."
+      "reason": "AI 밸류에이션 및 데이터센터 투자 과열 논란은 추가 이슈 없이 잠잠한 상태를 유지하고 있습니다."
     },
     "headline": {
       "title": "[미국주식 분석] 나스닥 1.49% 급락·엔비디아 고점대비 45%↓…AI 버블 경계론 다시 고개",
@@ -636,16 +636,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "관세 인상 여지와 통상 압박이 지속되며 정치적 리스크로 작용하고 있습니다."
+      "reason": "미국 정부의 관세 인상 대안 발표가 이어지며 한국 등 주요 수출국 거래 기업들의 관세 부담 우려가 계속되고 있습니다."
     },
     "headline": {
-      "title": "USTR, 25% 관세 인상 여지 남겼는데 … 통상본부장 \"손가락에 집착할 필요 없다\"",
-      "source": "뉴데일리 경제",
+      "title": "美, 한국산 관세 25% 대안 최종 공고…韓 수출업체 부담 더하나",
+      "source": "SPN 서울평양뉴스",
       "date": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1JPNDhoanRmQWJpSmNnWjlXekZmOTBsMGFmS1lGQ3cwTE9FR0drX0poejBfdVdmeERDNUlpNDd6X0ViZEUwbGJZenlqSFRRNlhnQWhyOHBmMVoyejNXYkJvc1hUcWJ6dlJVNEFJV1R5bDl3WGc3SUVGaW41VUJGQtIBgAFBVV95cUxQT1JPNDhoanRmQWJpSmNnWjlXekZmOTBsMGFmS1lGQ3cwTE9FR0drX0poejBfdVdmeERDNUlpNDd6X0ViZEUwbGJZenlqSFRRNlhnQWhyOHBmMVoyejNXYkJvc1hUcWJ6dlJVNEFJV1R5bDl3WGc3SUVGaW41VUJGQg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YeEFWalo2R3J6Z2Fib2lxLUFmX3FqLXBJYUNBM0xpVHVmOTdUeHhiX05hXzBWVmxhTVZXbjdQMzRST2tOVENsZ25ramFKb2FEYXhvdWZrVnRWb0tFVnhQMnRXVHJqVGRsdU5z?oc=5"
     }
   },
   {

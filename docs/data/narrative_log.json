@@ -4719,5 +4719,79 @@
     ],
     "at": "2026-12-08T16:20+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-09",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "us-labor-cooling-2026",
+    "kind": "update",
+    "verdict": "up",
+    "reason": "미국 11월 비농업 고용이 6,000명 감소하며 시장 예상치를 크게 하회해 고용 급랭 우려가 다시 격화되었습니다.",
+    "status": "applied",
+    "changes": {
+      "intensity": [
+        "mid",
+        "high"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "美 11월 고용 사실상 제자리…비농업 고용 6천명 줄어(상보)",
+        "source": "연합인포맥스",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSEVFbDc1Z0JMUGZIZC1uYzlycDQ3cVczYU9aR1NoOGtiakhPMHBCNV9sYndzR2JBOU55QVZWZXE3LWpRWk1sOUdyMm1CN2cyTUtMZ3B2S2V5emUzXzRKWWF3R3lQRkNFY1hEdEVxQ3XSAXRBVV95cUxQaXc2RzZXaXIxbVFkQnRXRFpuTlBET052WmdjcERwOVVJV1dubktIZ09RTmUtbkRWMkt6aUpibjZtQl9obm1aQXcwekFNZzJ1QmJZZHN0SE94TURUYlgxY0tydmo5N1dmYXN6TmFuWHBCeTBCZA?oc=5"
+      },
+      {
+        "title": "[종합] 美 11월 비농업 고용 6000명 감소 '깜짝 쇼크'…실업률은 4.0%로 하락",
+        "source": "뉴스핌",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBYWNEdkhiLXdWdjFxVVN5WUZlQXRNSjk5WC1keU1PNV9LV1lrS2FBcVVfZzg0OFFLbHdRa3l5U0hQbVJ1NU45QUtnT0RqNTYtRklXdGg2c1E4S1Jp?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "fed-rate-hike-trump-pressure-2026",
+    "kind": "new",
+    "name": "미 연준 금리 인상 결정을 둘러싼 트럼프의 인하 압박",
+    "reason": "미 연방준비제도의 추가 금리 인상 결정이 임박한 가운데 트럼프 대통령이 금리 인하를 직접 요구하며 갈등이 고조되고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-09",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "연준의 금리 인상 결정 임박과 트럼프 대통령의 강력한 인하 압박이 새로운 주요 변수로 등재되었으며, 미 고용지표 감소 폭로로 고용 냉각 우려 내러티브의 영향력이 상향 조정되었습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "강화",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "금융권 및 인프라 사이버 해킹",
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "OPEC+ 생산 목표 합의 연기",
+      "미국 중소형 은행 파산 및 금융 불안"
+    ],
+    "at": "2026-12-09T15:11+09:00",
+    "trigger": "schedule"
   }
 ]

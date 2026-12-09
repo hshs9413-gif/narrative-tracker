@@ -1,5 +1,59 @@
 [
   {
+    "key": "미국의중국ai칩우회수출규제",
+    "name": "미국의 중국 AI 칩 우회 수출 규제",
+    "first_seen": "2026-11-13",
+    "days_seen": 12,
+    "last_seen": "2026-12-09",
+    "why": "엔비디아 반도체의 중국 우회 반출 혐의와 미국 당국의 조사·제재 움직임이 반도체 공급망 리스크로 확대될지 추적합니다.",
+    "evidence": [
+      {
+        "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+        "source": "Reuters",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "금융권및인프라사이버해킹",
+    "name": "금융권 및 인프라 사이버 해킹",
+    "first_seen": "2026-11-28",
+    "days_seen": 3,
+    "last_seen": "2026-12-09",
+    "why": "공소청 및 광주 데이터센터 등 국가 인프라와 주요 기관의 해킹 피해 보도가 이어져 파급력을 관찰합니다.",
+    "evidence": [
+      {
+        "title": "공소청 복지사이트 해킹… 검사 등 직원 1.4만 명 개인정보 유출",
+        "source": "법률신문",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0a3JMWFFLQW0yd2xfbE5nSXRLemFfQjU3VFNuT01od21fNWlhSmZOSG9hMjNVU0xYYUtyTGh4RHA1dE9Fenc0MHh2a3pORWszcEJRMFJ6WGEzMURDQmRSRk5weW1HMVZraXZibXln0gFyQVVfeXFMUGNzV1JjRUkxYkNMcHVJa0s2em14VlQ3cGZYelVYZE1zOElHRDcxSkZXRk9OLTBqSzRnYWw4eHBZQUVzeDJ6b3JDTnAzTGtrMkNvYWVoLUtELVhzaHF3M0FlWUR6cndqWkIwS1llOWcyRmhB?oc=5"
+      },
+      {
+        "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
+        "source": "경향신문",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84d1RMOTNUTVY3cTR3REVneTZrZjVkN1J6YzF0bkVwN0JUVWEyWUVZNFItV3NXWS1nTU1JRjhtMkZSQXR0OGsya0EtaG1yYnJZR0xJZk5YbVozUdIBX0FVX3lxTFB1Y3RNcVZRYnNfUW4tQ0hNaEhTRVJfLXZOV29ZSWdLaVVUbUVsUHo3UExiNGJXbExLbUNIWDFXRGhXN3FiX1NFbkc4UUJvS0VIWlNiZ0FWNFpBOVdHT0RR?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "테슬라스페이스x합병설",
+    "name": "테슬라-스페이스X 합병설",
+    "first_seen": "2026-12-04",
+    "days_seen": 2,
+    "last_seen": "2026-12-09",
+    "why": "스페이스X 거래 무산 가능성 보도에 따른 테슬라 주가 영향과 관련 향방을 지속해서 주시합니다.",
+    "evidence": [
+      {
+        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+        "source": "Barron's",
+        "date": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "한국은행기준금리인상및경제전망상향",
     "name": "한국은행 기준금리 인상 및 경제 전망 상향",
     "first_seen": "2026-11-26",
@@ -32,28 +86,6 @@
     ]
   },
   {
-    "key": "미국의중국ai칩우회수출규제",
-    "name": "미국의 중국 AI 칩 우회 수출 규제",
-    "first_seen": "2026-11-13",
-    "days_seen": 11,
-    "last_seen": "2026-12-07",
-    "why": "엔비디아 칩의 중국 우회 반출 이슈와 미국 정부의 추가 규제 움직임이 반도체 공급망 리스크로 확대될지 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
-        "source": "AI타임스",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaDdvN0pleDQzRVdYdXJZeEpObTRSQWVmb2p4NnZCOENJN0VBSVcyendRZFVFS1NMVUp5eDFWTWNfRzdGUkdUc3dpNzVvTy1rejE2ZG40TEJlb3FIU01vc0hycnc3aC1sNHc?oc=5"
-      },
-      {
-        "title": "중국 훔쳐갈라‥\"미 AI기업들, 정부 요청에 암호학 연구 중단\"",
-        "source": "MBC 뉴스",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRMzJUejdDM1gxZVJkUXE5b3ZaOGo3R2pUcTZBSEtCV19nX2xVV01Tc2F4VEdENTZFbVRSLVJOT0FNZ0VzSGhOeFdNZnhuSHZhb3dqSDFuTUpTa2VpTmNZYjh5bHl6S2FNREZTeWtjYWYtQ2Vf0gF0QVVfeXFMTl93dTc3QXdPamhORHpKMG5SSVVJZXg0SkdCTklLM0RRSTVpUzN4OTVIRnMtUjdoZjViT3hoRHhjMWxkaGEyNXYwQlNzTUpWNzZjYUk5UzZHTEliWGFnaUV2bXI1VS15RjE5RGY0N2ctY3o3WEM?oc=5"
-      }
-    ]
-  },
-  {
     "key": "opec생산목표합의연기",
     "name": "OPEC+ 생산 목표 합의 연기",
     "first_seen": "2026-11-30",
@@ -70,28 +102,6 @@
     ]
   },
   {
-    "key": "금융권및인프라사이버해킹",
-    "name": "금융권 및 인프라 사이버 해킹",
-    "first_seen": "2026-11-28",
-    "days_seen": 2,
-    "last_seen": "2026-12-07",
-    "why": "LG에너지솔루션 생산 중단 및 주요 유통·공공기관의 해킹 피해 보도가 잇따라 발생하여 파급 영향을 계속 관찰합니다.",
-    "evidence": [
-      {
-        "title": "LG에너지솔루션 \"외부 사이버 공격으로 글로벌 생산활동 중단\"",
-        "source": "MBC 뉴스",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIU1ZySTUzU1BGWk14ZGxCc0JjSS1Qa1lNekVJN0tkOXBLZG9wbGxuRXJzNUpOUTFhQlpId3ZGYUZSZWZDVXZycTNFd3pLN3QwTVFKblU4RHc1cms5eDh2NkVLR2NTRldWWmNMUk5HT0VOUElW0gF0QVVfeXFMTlVVTXVZcGt6am5iekxwTUpseHpnVHh2QzZFQkt0bGFONEt1UHBONVBWNDZsZk5jWEtxeWxCOG5DSXJiMHpwWm9wd0ZKem1pbUdoY1ljMHNVYmxpemtsa2ZqWnVaNUR0QWQzQVdTV3hua2FveWU?oc=5"
-      },
-      {
-        "title": "“안 뚫린 곳 찾는 게 더 빠르다” 유통가 ‘개인정보 유출’ 비상",
-        "source": "중앙일보",
-        "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9peGx6N0dsRXU5U2NoUkV2UE9BRWRxdk9Uck1wR1FtZFhvcXF0MFEtSU1IaHpRcnYzdVc4WlBzQXVwbnFFcWE1bWRwdGlwMm5qMXNOeFpn?oc=5"
-      }
-    ]
-  },
-  {
     "key": "미국중소형은행파산및금융불안",
     "name": "미국 중소형 은행 파산 및 금융 불안",
     "first_seen": "2026-11-29",
@@ -104,22 +114,6 @@
         "source": "MBC 뉴스",
         "date": "2026-12-05",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "테슬라스페이스x합병설",
-    "name": "테슬라-스페이스X 합병설",
-    "first_seen": "2026-12-04",
-    "days_seen": 1,
-    "last_seen": "2026-12-04",
-    "why": "주요 외신에서 합병 가능성을 보도하며 시장의 주목을 받고 있어 추이를 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "source": "CNBC",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STUItM3BGWlRpNVhBZ1hpdUlfOGtIN1ViVm14Q1RWZ0dWWHFZSF96MDVqOUh0SGxuUVlGN0JYc0pDSVJmZm1DUV9FXy0tcHhGQ2FJTUI3MW5LSFRvSkhNSFFIeFFfalRBMW5UXzFR0gFzQVVfeXFMTl9tOTRLcmZGLWdiOGotZVBEWWljd1c3ZEkwOGZBcHhDaklJcXZQR3ZoNXo1d2tyM0NEQWwybVZpdWhPQ1ZHTHJ4MWdvdVpKbmhHclV2ZVV5Sjdhc2RGOWhKZnFhZ0syZ1I3T0ZUNmFQWDlRTQ?oc=5"
       }
     ]
   }
