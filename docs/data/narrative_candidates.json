@@ -3,15 +3,59 @@
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
-    "days_seen": 12,
-    "last_seen": "2026-12-09",
-    "why": "엔비디아 반도체의 중국 우회 반출 혐의와 미국 당국의 조사·제재 움직임이 반도체 공급망 리스크로 확대될지 추적합니다.",
+    "days_seen": 13,
+    "last_seen": "2026-12-10",
+    "why": "엔비디아의 우회 수출 관련 조사와 수출 통제 준수 여부가 반도체 공급망에 미치는 영향을 계속 관찰합니다.",
     "evidence": [
       {
-        "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-        "source": "Reuters",
+        "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+        "source": "AP News",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5"
+      },
+      {
+        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "source": "Ars Technica",
         "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzQzaERYSTM2amtaVGlUWmZnREk2SXBuU01FVDBKLXpWdmRTN0ZWMm12WF9wT19lZFcyMVNMNGpva2Q1bVVYVXNoU2h3c3Y3U3pRdnBUelNZMWlIbloxTjJwcTBtTE9zcldrbjhXcXhhVlFTYzg3RzdZemY4d3QzZ3o0NmxfdzNxVFJtU0F3Tm0yMG1lMjFSZ2xHemtjdTVsb2c4QU41QWZEN0M3b0dGd083ZDYybnpzTjVYZGdTcXhfOXc?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미국중소형은행파산및금융불안",
+    "name": "미국 중소형 은행 파산 및 금융 불안",
+    "first_seen": "2026-11-29",
+    "days_seen": 6,
+    "last_seen": "2026-12-10",
+    "why": "연준의 금리 인상 발표에 따라 취약기업 및 금융권 신용 위험 전이 가능성을 지속 추적합니다.",
+    "evidence": [
+      {
+        "title": "美 금리 인상에 취약기업 신용위험 점검...정부, 증안펀드 가동 준비",
+        "source": "뉴스핌",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 5,
+    "last_seen": "2026-12-10",
+    "why": "앤트로픽 데이터센터 건설 중단 및 미국 상원의 AI 기업 초강력 규제 예고 소식의 파급력을 주시합니다.",
+    "evidence": [
+      {
+        "title": "미 상원 차기 은행위원장, AI 기업에 ‘초강력 규제’ 예고",
+        "source": "KBS 뉴스",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DYm03dWJYcnM2bjZoRzVNS3ZITEpob0FLa19DQWRsUWtEa2JlaDdiZm5reTFjdGJ4QktoaWZLY2FuRnJndXljSEFGdXFyNWxneHBZa19BdC1pZ3c?oc=5"
+      },
+      {
+        "title": "Nscale halts construction of $45bn Anthropic data centre",
+        "source": "Financial Times",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnpEanFjVFhZZmRZb0V2Q0g2c0JSSzZNZnRTV3ZGbG9QVE50eUpsb2kzQU5yQjFWX09DVVJnYmNaZkhCanZDaFVpMDQwVW0wNmJIOXZhdkR0eVl6NFhEZlZaOXBqb0tJdnlvb1cwNkJUWjZ0MjJJVjBxY2g5c1k1Y2xFWUk?oc=5"
       }
     ]
   },
@@ -70,22 +114,6 @@
     ]
   },
   {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 4,
-    "last_seen": "2026-12-08",
-    "why": "데이터센터 구축 관련 차질 이슈가 지속되고 있습니다.",
-    "evidence": [
-      {
-        "title": "[뉴스in뉴스] 비트코인부터 거대공장까지…모두 해킹의 먹잇감",
-        "source": "KBS 뉴스",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRRkhEMGltMVFSWWxfSFdwdHRXRXFhUE9xRGFERTZFSUw2SnB2QTVtZ2JUQ0E2cWljS2NMd2ZhS0pqdEpZa2dHTkdkTUgyRG5PZThldTdkck9ybGFBZWtTVGpQdFhIQQ?oc=5"
-      }
-    ]
-  },
-  {
     "key": "opec생산목표합의연기",
     "name": "OPEC+ 생산 목표 합의 연기",
     "first_seen": "2026-11-30",
@@ -98,22 +126,6 @@
         "source": "Investing.com 한국어",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53S2FNVFY3Qnd3QXdiNGJ4R2dHRHRaNWpJSzhTazJ1d21BMWNkaV8xb1lWVVlNRnZzd0tDLTBkTDVuUHh0UU5leHFyZDBEbWpyY1pvQzZFWi1CcVpjMUlKcWVDZ0ZhZ0xya2N3aEJGdw?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국중소형은행파산및금융불안",
-    "name": "미국 중소형 은행 파산 및 금융 불안",
-    "first_seen": "2026-11-29",
-    "days_seen": 5,
-    "last_seen": "2026-12-06",
-    "why": "은행 폐쇄 여파와 자산 인수 관련 금융권 파급력을 계속 추적합니다.",
-    "evidence": [
-      {
-        "title": "미국 연준 추가 긴축 전망‥내년 3월까지 3차례 인상 관측도",
-        "source": "MBC 뉴스",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5"
       }
     ]
   }
