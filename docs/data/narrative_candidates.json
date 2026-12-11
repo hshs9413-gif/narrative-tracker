@@ -3,21 +3,65 @@
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
-    "days_seen": 13,
-    "last_seen": "2026-12-10",
-    "why": "엔비디아의 우회 수출 관련 조사와 수출 통제 준수 여부가 반도체 공급망에 미치는 영향을 계속 관찰합니다.",
+    "days_seen": 14,
+    "last_seen": "2026-12-11",
+    "why": "엔비디아의 우회 수출 차단책 발표 및 글로벌 규제 동향에 대한 관찰을 이어갑니다.",
     "evidence": [
       {
-        "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-        "source": "AP News",
+        "title": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
+        "source": "매일경제",
         "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
       },
       {
-        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-        "source": "Ars Technica",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzQzaERYSTM2amtaVGlUWmZnREk2SXBuU01FVDBKLXpWdmRTN0ZWMm12WF9wT19lZFcyMVNMNGpva2Q1bVVYVXNoU2h3c3Y3U3pRdnBUelNZMWlIbloxTjJwcTBtTE9zcldrbjhXcXhhVlFTYzg3RzdZemY4d3QzZ3o0NmxfdzNxVFJtU0F3Tm0yMG1lMjFSZ2xHemtjdTVsb2c4QU41QWZEN0M3b0dGd083ZDYybnpzTjVYZGdTcXhfOXc?oc=5"
+        "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+        "source": "Axios",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 6,
+    "last_seen": "2026-12-11",
+    "why": "AI 데이터센터 공사 중단 및 전력망 연결 지연으로 산업 전반의 자금난 우려가 확산되고 있습니다.",
+    "evidence": [
+      {
+        "title": "60조원 수주에도 공사 중단, 돈줄 마른 AI 데이터센터…산업 전반 ‘경고등’",
+        "source": "경향신문",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yc0dXcnlaTExQc18xT3V3REF3REJzWFlSRHgtNmJvaFBnY0hOS3VNVGFJT2tObFBKeTlPZkp0T0dqaVNYTmhacWZGOVNRVk5MWUlvSmg5ODdyQQ?oc=5"
+      },
+      {
+        "title": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns",
+        "source": "Bloomberg.com",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "금융권및인프라사이버해킹",
+    "name": "금융권 및 인프라 사이버 해킹",
+    "first_seen": "2026-11-28",
+    "days_seen": 4,
+    "last_seen": "2026-12-11",
+    "why": "LG 계열사 침해사고 조사 및 주요 인프라 대상 사이버 공격 보도가 지속되고 있습니다.",
+    "evidence": [
+      {
+        "title": "과기정통부, LG 계열사 3곳 사이버 침해사고 합동조사 착수",
+        "source": "연합인포맥스",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eGlCdjNrT3hXWm5DUVhydDg3ejJ6UC13VTNSRmVJX2dIZDhKcnhLWDU3cXhsN0N4NXZLcVR1RU5ieXBTM3U2d2F4U09ZN0hHbE9rSXpoSDFQbzhwcVV5bndCN2V2QWw2WnRUOGFFN28?oc=5"
+      },
+      {
+        "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+        "source": "AP News",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdUekc0UzNyZVVsTTEyY0VocFZUMGI3WlBDbVBvNUg0WU85bUlMU29odDJtdk80bFAzU2I4bjhBalFacWZsZVo2MDVydkVJR3U2SVdna0p0MFF5TDNBa094d2ZoTVkxUkFvYXE2TlZfRzlEb2U3TUhDTUg4WGU0dXpkZG1GVEI0YWJTUWFoRnNGeHpiQ09wemcySTVFc1YxeE0xZGNwT2VRelJJQzBfcQ?oc=5"
       }
     ]
   },
@@ -34,50 +78,6 @@
         "source": "뉴스핌",
         "date": "2026-12-10",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 5,
-    "last_seen": "2026-12-10",
-    "why": "앤트로픽 데이터센터 건설 중단 및 미국 상원의 AI 기업 초강력 규제 예고 소식의 파급력을 주시합니다.",
-    "evidence": [
-      {
-        "title": "미 상원 차기 은행위원장, AI 기업에 ‘초강력 규제’ 예고",
-        "source": "KBS 뉴스",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DYm03dWJYcnM2bjZoRzVNS3ZITEpob0FLa19DQWRsUWtEa2JlaDdiZm5reTFjdGJ4QktoaWZLY2FuRnJndXljSEFGdXFyNWxneHBZa19BdC1pZ3c?oc=5"
-      },
-      {
-        "title": "Nscale halts construction of $45bn Anthropic data centre",
-        "source": "Financial Times",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnpEanFjVFhZZmRZb0V2Q0g2c0JSSzZNZnRTV3ZGbG9QVE50eUpsb2kzQU5yQjFWX09DVVJnYmNaZkhCanZDaFVpMDQwVW0wNmJIOXZhdkR0eVl6NFhEZlZaOXBqb0tJdnlvb1cwNkJUWjZ0MjJJVjBxY2g5c1k1Y2xFWUk?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "금융권및인프라사이버해킹",
-    "name": "금융권 및 인프라 사이버 해킹",
-    "first_seen": "2026-11-28",
-    "days_seen": 3,
-    "last_seen": "2026-12-09",
-    "why": "공소청 및 광주 데이터센터 등 국가 인프라와 주요 기관의 해킹 피해 보도가 이어져 파급력을 관찰합니다.",
-    "evidence": [
-      {
-        "title": "공소청 복지사이트 해킹… 검사 등 직원 1.4만 명 개인정보 유출",
-        "source": "법률신문",
-        "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0a3JMWFFLQW0yd2xfbE5nSXRLemFfQjU3VFNuT01od21fNWlhSmZOSG9hMjNVU0xYYUtyTGh4RHA1dE9Fenc0MHh2a3pORWszcEJRMFJ6WGEzMURDQmRSRk5weW1HMVZraXZibXln0gFyQVVfeXFMUGNzV1JjRUkxYkNMcHVJa0s2em14VlQ3cGZYelVYZE1zOElHRDcxSkZXRk9OLTBqSzRnYWw4eHBZQUVzeDJ6b3JDTnAzTGtrMkNvYWVoLUtELVhzaHF3M0FlWUR6cndqWkIwS1llOWcyRmhB?oc=5"
-      },
-      {
-        "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
-        "source": "경향신문",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84d1RMOTNUTVY3cTR3REVneTZrZjVkN1J6YzF0bkVwN0JUVWEyWUVZNFItV3NXWS1nTU1JRjhtMkZSQXR0OGsya0EtaG1yYnJZR0xJZk5YbVozUdIBX0FVX3lxTFB1Y3RNcVZRYnNfUW4tQ0hNaEhTRVJfLXZOV29ZSWdLaVVUbUVsUHo3UExiNGJXbExLbUNIWDFXRGhXN3FiX1NFbkc4UUJvS0VIWlNiZ0FWNFpBOVdHT0RR?oc=5"
       }
     ]
   },

@@ -4855,5 +4855,79 @@
     "reason": "Gemini 호출 실패 — 모든 모델 실패 — gemini-3.5-flash(thinking 4096): HTTP 503 \"This model is currently experiencing high demand. Spikes in demand",
     "at": "2026-12-11T20:13+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-11",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "reignite",
+    "reason": "잠잠하던 AI 버블 우려와 데이터센터 자금난 경고 보도가 최근 여러 매체에서 다시 다루어졌습니다.",
+    "status": "applied",
+    "changes": {
+      "status": [
+        "dormant",
+        "active"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "[런던인사이트] 韓, ‘AI 버블’ 대비책은 갖췄나",
+        "source": "서울경제",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1RUFoWFA2Q3FrRExnc0VyTWFkQmVWczdqX1ExRVRxOXVMVHMzQzhEUnYxY0hGcjlIeEhQMWRlOVEyZEtiLWxqdU1IdW5vWTNXVXfSAVNBVV95cUxNYnBRa2lILW1hQVZ6cllrS3Jyc1o1TFlWdkkyVTUtMFFRT1RCeHFtWG1ZbGpEZ3dlTFFxN2Q5eVBPYjJFOW5kWmI5ZzNMV1FWOEFLWQ?oc=5"
+      },
+      {
+        "title": "\"AI 버블 터진 게 아니라 바람 빠지는 중\"…FOMC 이후 증시 전망은",
+        "source": "뉴시스",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzNWtZSWpZb1Q5MWIyN0FtdEVtWHA4NkVHU1ZzODR2X1FQYU11cTktdkxxbUpDS2N6N0ROeXdrUlh4c3hETURaUDRERzY1cUtvUHoxa0Z5RUhFazB3S0dSNdIBeEFVX3lxTE5KY0JBY081ZF8wY3BfX3N3T3NnQW1yRU5MWHhxTE5US3pJRlRONjVkZzh4TXNoMjhNVURiUnQxOHV5dkFsQWotcldySXdqcjN3T09CNGpNZzhYSHJqdDFTenJKMlNMQ1ZDUmxjSXA4Q2swVzhKYVNIcg?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "fed-rate-hike-2026",
+    "kind": "new",
+    "name": "미국 연준 전격 금리 인상 및 정치적 갈등",
+    "reason": "연준이 백악관의 인하 요구를 물리치고 기준금리를 4.25%로 0.25%p 인상하며 시장 불안이 확산되었습니다.",
+    "status": "rejected",
+    "reject_reason": "'연준 정치화 (트럼프 vs 연준 이사회)'와 검색어가 겹침 — 새로 만들지 말고 그 내러티브를 갱신"
+  },
+  {
+    "date": "2026-12-11",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "연준의 전격적인 기준금리 인상과 백악관의 비판이 겹치며 시장에 새로운 충격을 준 가운데, 잠잠했던 AI 버블 및 데이터센터 투자 우려 내러티브가 다시 재점화되었습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "재점화",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "테슬라-스페이스X 합병설",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-11T21:03+09:00",
+    "trigger": "schedule"
   }
 ]

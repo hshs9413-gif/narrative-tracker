@@ -34,10 +34,10 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQU1FUTh3ZDEtZERyZzFOWGJseERVTk43VEZibUZaV3pPTnVZTUlBOFFhY2tLaEthNURkZWp2M25PaWFrTmhRUHI2UHUyaWdCN05feXM0UkZMdjdrUXFxREtQLVhwLVJhSkViVzZLdmE?oc=5"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "엔비디아가 지연되었던 분기 보고서를 제출하며 내부통제 미비를 인정했습니다."
+      "reason": "엔비디아가 지연되었던 분기 보고서를 제출하며 내부통제 미비를 인정하였습니다."
     }
   },
   {
@@ -69,16 +69,16 @@
     "added_on": "2026-11-11",
     "candidate_since": "2026-10-28",
     "headline": {
-      "title": "앤트로픽, 클로드의 암호 해독 연구 제한…AI발 사이버 보안 위협 대응",
-      "source": "헬로티",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16aWNodkxfUUVlbFE1RkJ5MEtpbWR3ZzNYaHdZWnJUM2V4REhteU9XNjRHNjExc0JtLXJqLUM4WFE4MWtSeUpqOTFWdXBZaWRtWTFPS0ktbm9qMXlYdFNV?oc=5"
+      "title": "월가, 앤트로픽에 잇단 매수 추천…\"향후 수년간 상승 여력\"",
+      "source": "연합인포맥스",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BMnZDOER5R2tDOFZfZTRTQXc0YUl4OVJnX0NGWXhiek40NE5UNTVlejlNdTh0TlZVOVJvQUgtUUR5d2Z3UmJ0ZTVYR1NHdEV1SlhUVm1lNEJGejFyQ3FLazFJOGdtTE9WNGxIRGVQYUtjNkVH0gF0QVVfeXFMTUEydkM4RHlHa0M4Vl9lNFNBdzRhSXg5UmdfQ0ZZeGJ6TjQ0TlQ1NWV6OU11OHROVlU5Um9BSC1RRHl3ZndSYnRlNVhHU0d0RXVKWFRWbWU0QkZ6MXJDcUtrMUk4Z21MT1Y0bEhEZVBhS2M2RUc?oc=5"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "앤트로픽이 클로드의 암호 해독 연구를 제한하며 AI발 사이버 보안 위협 대응에 나섰습니다."
+      "reason": "월가에서 앤트로픽에 대한 매수 추천과 향후 상승 여력 전망이 잇따르고 있습니다."
     }
   },
   {
@@ -114,10 +114,10 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 금리 인상 속에서 정부가 취약기업 신용위험 점검 및 증안펀드 가동 준비에 나섰습니다."
+      "reason": "미국 금리 인상 여파에 따라 취약기업 신용위험 점검 및 대응책 마련 조치가 이어졌습니다."
     }
   },
   {
@@ -153,10 +153,10 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rbUN6N3h3N3haaVFYR0pSbTlHb3hIRG5EUnFtb1hIS3J1M1NocjFpRHEtVnZPeUgwcER4dzN6VEVhakNlWGhmSWNEWDE?oc=5"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 매체에서 트럼프가 발표한 한국의 알래스카 LNG 투자 난항 보도가 이어졌습니다."
+      "reason": "미국 매체를 통해 트럼프 대통령이 발표했던 한국의 알래스카 LNG 투자 난항 보도가 확인되었습니다."
     }
   },
   {
@@ -227,16 +227,16 @@
     "added_on": "2026-10-15",
     "candidate_since": "2026-10-11",
     "headline": {
-      "title": "배경훈 부총리 “AI 보안 예산 과감히 확대”",
-      "source": "정보통신신문",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53NUxYNWhLOTBocjlRRkVJRFdBV1JrXzJaNEpCelhFTFF3ZWhnWHpDYXA5LVlLWXpZN1haVUNiNnpVT0VpUU52ZnhZVlU0c2l4ZGIzQl9zRTBHSlZTMGNSSy12OVg5U2NN0gFsQVVfeXFMUGJId1ZFQWVyemF4MlN6dk5ud1Y2NHBsNTUzc29lUWRUZUNDZjl1MUhvVEs5SVE4MFB3eW9BeHc1QmZIMnN5RHBHYkpCaExCY3FDMHhCN1FxTk5ZYS1GNWVOUEVyZ3dfVE1WaWxU?oc=5"
+      "title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출",
+      "source": "연합뉴스",
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xa1hDc3E3MjBVT3dJMkE4QXE0ODI3NHJ5ZEhqUkFla1ZoUkNmSWdrZzNhckx0NTFtZkRyS2d2THFqczd3Rjg3ZTlDRnZUS1NrYUZYdV9RNUpKYjDSAWBBVV95cUxPN3AtNkNRbTl6cWJ6a2ZQMkZzNFdFOFczU1JCekNiRGZTei1TTlBBc09yY0tHSENvR3ZJUVlTcXdsNld0VE00c0g5anYzZDVqcFFBTHJjN2V1MWVaNjlab2s?oc=5"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "AI 보안 우려에 대응해 정부가 AI 보안 예산을 과감히 확대하겠다고 밝혔습니다."
+      "reason": "한국예탁결제원 해킹 피해로 일부 주주의 개인정보가 유출된 사실이 확인되었습니다."
     }
   },
   {
@@ -348,16 +348,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "정부 재정적자와 AI 투자 경쟁 등으로 전 세계 부채가 사상 최대를 기록했습니다."
+      "reason": "미국 재정적자가 두 달 만에 5,866억 달러에 달하며 국가부채 경고가 잇따랐습니다."
     },
     "headline": {
-      "title": "전 세계 부채 사상 최대...정부 재정적자·AI 투자 경쟁에 빚 눈덩이",
-      "source": "YTN",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkX0RnNWQyVk1Mb044M3QwTUVmTm1UaHpIN0MzVk5KNWo3cDFFX2lqTkI2RDBRN3hMTnZfX2dBNjRxTTdQQ2lROGx0Y1d5cFotNzMwd1NUOFhMUUJ0STZyUmlUc0tzV3N4cFVKMGZ3S0ViNVNpd2c?oc=5"
+      "title": "美 재정적자 두 달 만에 5866억달러…국가부채의 경고",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CcXg5OTUzYk5FRHV4Yi1meUR5ZjFNMTBPZW9Nd21YTkJpQ0YxbjlSTVNUam5RSS05VHRCbWpBTlkybEw4alM0Z2tnZE9IWVk4QVI1WlN2cVBXQQ?oc=5"
     }
   },
   {
@@ -390,16 +390,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "코스피가 반도체주 강세에 힘입어 1%대 상승 마감했습니다."
+      "reason": "증시 열기가 둔화되면서 신용거래 약화와 함께 주식형 펀드에서 자금이 유출되었습니다."
     },
     "headline": {
-      "title": "코스피, 반도체 강세에 1%대 상승…5350선 마감",
-      "source": "한국경제",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uQTZGYTd0UlJ5VUZxcjg2V24wdVFTVWh1YnJ1dGxaSDVRV09yVG5GUGthZ0R3b3c0SXRqTHZlS3FqcWZHTV9DbUw0Q2s3SmJkU2RKd3FicFhnZw?oc=5"
+      "title": "증시 주춤하자 '빚투' 열기 식었다···주식형 펀드 19조 원 썰물",
+      "source": "대구MBC",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tcjVodG43RFpmQkZQbGtON1h2amMwZjhTSm9ZV0JheFpjVi1yS1dqVmtoMHpQNnpIaFhkb0R3cmV5blZJSGV3OG9yX0I?oc=5"
     }
   },
   {
@@ -431,16 +431,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "일본 국채 5년물 입찰에서 응찰률이 직전치를 하회했습니다."
+      "reason": "미국의 추가 긴축 신호 속에 일본은행의 금리 인상 행보와 엔화 가치가 영향을 받고 있습니다."
     },
     "headline": {
-      "title": "日 국채 5년물 입찰서 응찰률 3.41배…직전치 3.67배 하회 |",
-      "source": "연합인포맥스",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nVXhfUUI2a2ROaXF3blpmME54ZVJUb3MwTjFUZjhjeVI2TVlSZWx5X3g1a093eVh0WnYwRFNhQm9HVGttWkZaNjB0UDZhTWNLdkg1eXhXVXZqM2dSYlkydGNSYkdxeFJzSFdiZkQ3R1AxU0tD?oc=5"
+      "title": "美 추가 긴축 신호에 엔화 가치 4개월 만에 최저…일본은행, 금리 인상 딜레마",
+      "source": "폴리뉴스 Polinews",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16QVZGQmlaLUZsRTBOR254c0M5QjVjQW10SW1XdnIyc0pFM3k2dVQwdFN0YWl0UVpkY0tYWEVwZEV3S08xZ3dxbkJIWFZMOE5JNmxmVXQwcm9QMGdic0lOOWZGUVdiOEpOckd6Z3pR?oc=5"
     }
   },
   {
@@ -473,10 +473,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "AI 확산으로 미국 고용시장에서 신입과 베테랑 간 양극화 현상이 나타나고 있습니다."
+      "reason": "미국 11월 비농업 고용 감소 발표 이후 고용시장 냉각 추이를 계속 지켜보고 있습니다."
     },
     "headline": {
       "title": "AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어",
@@ -557,16 +557,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "호르무즈 해협 유조선 피습 소식에 국제유가가 상승 전환을 나타냈습니다."
+      "reason": "중동 유조선 피격 우려와 공급 과잉 전망이 겹치며 국제유가가 혼조세를 나타냈습니다."
     },
     "headline": {
-      "title": "국제유가, 호르무즈 유조선 피습 뒤 상승 전환",
+      "title": "국제유가, 중동 유조선 피격 우려 속 공급과잉 부담…혼조 마감",
       "source": "연합뉴스",
-      "date": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sN2Q3RXBkcXlENzRfQzY4eEdwZ09mbENXY0VNQzVmR3JySTliZGI1MW5DaFkyTEJzSEVWMzBnSnRqaXZ4MW40b2lud2NhVDI5Tk1jQUdiRmdNX0HSAWBBVV95cUxOTDlfc3VnSkdNcVlQaWk0OVFPd2dSMmR0Snc3a1dCNTBQbHZJSV8wcnY3QU5LTmNsMGdoclRrRFowREFTRVRGdTZVbDRaSUxhVzMzLTNoMFZMa1hVc0JxelI?oc=5"
+      "date": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Bb0ZpRkpNLWhtc1dXVnpPUDNsVE9pRUZ0YmxuS2RrX25UVC1TQ2RvQ2VSb1JJdGZ3RGdvTHVhQU16bWh6d3plbk5JYU9zdHJuaV9MeHJNNGpXVnfSAWBBVV95cUxNS0tiTGZjYndMM0swRkFBZUpLZEp5dFRLV3RLMDVRd01GOHVUNHVRU2dLWnFvTUZGdEEycFNJdDlXUFZHMUxoc2NxWFRvbHJiVzlLcXhIUWxwSmp4YjZ1Z3Q?oc=5"
     }
   },
   {
@@ -576,8 +576,8 @@
     "phase": "shock",
     "trigger_date": "2024-01-01",
     "peak_date": null,
-    "half_life_date": "2026-12-03",
-    "status": "dormant",
+    "half_life_date": null,
+    "status": "active",
     "intensity": "high",
     "assets": [
       "equity_bigtech",
@@ -594,18 +594,17 @@
     ],
     "notes": "구조테마 층. 수년 주기로 잘 안 뒤집히나 실적 시즌마다 변동성 확대.\n[10-11 검증] 빅테크 4사 2026 설비투자 전망 약 7,250억 달러, 엔비디아 10월 첫 주 사상 최고가 후 조정, 버블 경고 확산. 7/28 코스피 반도체 레버리지 붕괴(-10.84%). 키워드는 언급량이 66일 중 57일 100건 포화라 더 좁힘.",
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
-      "verdict": "유지",
-      "reason": "AI 버블 논란과 관련해 닷컴버블과의 비교 분석이 계속되고 있습니다."
+      "verdict": "재점화",
+      "reason": "잠잠하던 AI 버블 우려와 데이터센터 자금난 경고 보도가 최근 여러 매체에서 다시 다루어졌습니다."
     },
     "headline": {
-      "title": "[경제와 삶] AI 버블, 닷컴버블과 비슷한 게 맞을까",
-      "source": "중부일보",
-      "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FbnRKaWd1YUlYZWxQNUJVVUNQSmFkb0kzbWFhZ0h5WGtiRnBCRk1uTFpTTkRnSkhoeC0tOVBpTXJFSHY1MEZ5dnpCaTdEbnFJNUdmU3Z1MG1SS0tBUUNHRFBOOV9Ub2xvRHVFTWNwQQ?oc=5"
-    },
-    "dormant_since": "2026-12-03"
+      "title": "\"AI 버블 터진 게 아니라 바람 빠지는 중\"…FOMC 이후 증시 전망은",
+      "source": "뉴시스",
+      "date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzNWtZSWpZb1Q5MWIyN0FtdEVtWHA4NkVHU1ZzODR2X1FQYU11cTktdkxxbUpDS2N6N0ROeXdrUlh4c3hETURaUDRERzY1cUtvUHoxa0Z5RUhFazB3S0dSNdIBeEFVX3lxTE5KY0JBY081ZF8wY3BfX3N3T3NnQW1yRU5MWHhxTE5US3pJRlRONjVkZzh4TXNoMjhNVURiUnQxOHV5dkFsQWotcldySXdqcjN3T09CNGpNZzhYSHJqdDFTenJKMlNMQ1ZDUmxjSXA4Q2swVzhKYVNIcg?oc=5"
+    }
   },
   {
     "id": "tariff-shock-2025",
@@ -636,16 +635,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "베트남 총리가 미국과의 무역협정 협상을 마치고 곧 결과를 발표한다고 밝혔습니다."
+      "reason": "트럼프 대통령의 무역휴전 연장 예고 속에서도 추가 관세 인상 가능성이 상존하고 있습니다."
     },
     "headline": {
-      "title": "베트남 총리 “미국과 무역협정 협상 마쳐…곧 결과 발표”",
-      "source": "인사이드비나",
+      "title": "트럼프, 中과 무역휴전 연장 예고…추가 관세 인상 가능성은 여전",
+      "source": "우리경제신문",
       "date": "2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tWHZlZHpPb1ZyQkptV1loUmxkQTRtV0g2TExpbW1saEhsUzdvUzBjQ1k3b1pWdWR6VkFyODZGVkthY2hLUmVXNnpNYUhGRDJPTDllM3Y0Mm9ieFd4WlR3aVJPQ0hoeWNmUzRsRQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DazFJb3I5bkl0THFzR0VXenliU25pYy1vVTkwTncwRjR6RldsWGJpYUxtUlNCenlPbkdXNjNFQUlFcmdZR3BRdDA3MmI2TXBMU1UxRjE0dy0?oc=5"
     }
   },
   {
