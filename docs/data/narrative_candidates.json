@@ -1,5 +1,49 @@
 [
   {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 7,
+    "last_seen": "2026-12-12",
+    "why": "채권 시장 자금줄 경색과 전력망 미계약 문제로 인한 AI 데이터센터 투자 차질 우려를 지켜봅니다.",
+    "evidence": [
+      {
+        "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+        "source": "WSJ",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5"
+      },
+      {
+        "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+        "source": "Utility Dive",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5"
+      },
+      {
+        "title": "The debt market is slamming the brakes on the AI trade",
+        "source": "Business Insider",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0h3dUpVakh2Qlp4OGVWQi1mSElqS1Uyc3cycVJ1WVJvV1I0ZkN5YmdUbE1EMGxtNThJY1ZOVF91aWNDaml1VTZCdjVhd3Jzb2tUTkZoVE93MDhJaXdzMEo4N1oxZFA5TWhwNkFCZm5DcW11Y1VqRTduazFxTnhfX0JTTWV3bmp2aFFN?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "테슬라스페이스x합병설",
+    "name": "테슬라-스페이스X 합병설",
+    "first_seen": "2026-12-04",
+    "days_seen": 3,
+    "last_seen": "2026-12-12",
+    "why": "스페이스X 거래 관련 이슈 및 합병 소문에 대한 일론 머스크의 반응과 주가 영향을 주시합니다.",
+    "evidence": [
+      {
+        "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+        "source": "The Motley Fool",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5"
+      }
+    ]
+  },
+  {
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
@@ -18,28 +62,6 @@
         "source": "Axios",
         "date": "2026-12-11",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 6,
-    "last_seen": "2026-12-11",
-    "why": "AI 데이터센터 공사 중단 및 전력망 연결 지연으로 산업 전반의 자금난 우려가 확산되고 있습니다.",
-    "evidence": [
-      {
-        "title": "60조원 수주에도 공사 중단, 돈줄 마른 AI 데이터센터…산업 전반 ‘경고등’",
-        "source": "경향신문",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yc0dXcnlaTExQc18xT3V3REF3REJzWFlSRHgtNmJvaFBnY0hOS3VNVGFJT2tObFBKeTlPZkp0T0dqaVNYTmhacWZGOVNRVk5MWUlvSmg5ODdyQQ?oc=5"
-      },
-      {
-        "title": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns",
-        "source": "Bloomberg.com",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5"
       }
     ]
   },
@@ -78,22 +100,6 @@
         "source": "뉴스핌",
         "date": "2026-12-10",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "테슬라스페이스x합병설",
-    "name": "테슬라-스페이스X 합병설",
-    "first_seen": "2026-12-04",
-    "days_seen": 2,
-    "last_seen": "2026-12-09",
-    "why": "스페이스X 거래 무산 가능성 보도에 따른 테슬라 주가 영향과 관련 향방을 지속해서 주시합니다.",
-    "evidence": [
-      {
-        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-        "source": "Barron's",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5"
       }
     ]
   },

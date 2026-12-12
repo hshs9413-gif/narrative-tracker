@@ -4929,5 +4929,59 @@
     ],
     "at": "2026-12-11T21:03+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-12",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "dormant",
+    "reason": "관련 기사와 시장 언급량이 감소함에 따라 내러티브가 잠잠 국면에 진입했습니다.",
+    "status": "rejected",
+    "reject_reason": "최근 3일 안에 이미 바꿈"
+  },
+  {
+    "date": "2026-12-12",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "fed-rate-hike-shock-2026",
+    "kind": "new",
+    "name": "미 연준 전격 금리 인상 충격",
+    "reason": "미 연준이 시장 예상을 깨고 올해 마지막 정례회의에서 기준금리 인상을 감행하며 글로벌 자산 시장에 충격을 주었습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-12",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "미 연준의 전격적인 기준금리 인상 소식으로 시장 충격 내러티브가 새로 추가되었습니다. 식음 지표가 확인된 AI 밸류에이션 내러티브는 잠잠 상태로 전환했으며, 이란 전쟁은 네타냐후 퇴진 변수로 유가가 큰 폭 조정받았습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "AI 데이터센터 자금난 및 규제 우려",
+      "테슬라-스페이스X 합병설",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-12T20:33+09:00",
+    "trigger": "schedule"
   }
 ]
