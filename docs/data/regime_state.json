@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:03:45.870706+00:00",
+  "generated_at": "2026-12-12T07:15:39.184934+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -13,61 +13,62 @@
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.65,
-        "as_of": "2026-12-09",
+        "value": 3.76,
+        "as_of": "2026-12-10",
         "band": "경계"
       },
       "vix_level": {
-        "value": 20.73,
-        "as_of": "2026-12-09",
+        "value": 26.23,
+        "as_of": "2026-12-10",
         "band": "경계"
       },
       "curve_2s10y": {
-        "value": 0.14,
+        "value": 0.15,
         "inverted": false
       }
     }
   },
   "policy_stance": {
-    "label": "중립",
-    "current": 4.0,
-    "current_date": "2026-12-10",
+    "label": "긴축",
+    "current": 4.25,
+    "current_date": "2026-12-11",
     "lookback_days": 90,
     "lookback_value": 4.0,
     "lookback_date": "2026-09-11"
   },
   "kospi_vol": {
     "label": "미확인",
-    "reason": "코스피 관측 13일 — 21일 필요"
+    "reason": "코스피 관측 14일 — 21일 필요"
   },
   "cross_check": {
     "nfci": {
       "value": -0.42,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.45,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "interpretation": "평균보다 낮음"
     }
   },
   "composite_score": {
-    "score": 95,
+    "score": 85,
     "deductions": [
-      "신용경계"
+      "신용경계",
+      "정책 긴축기조"
     ],
     "note": "이건 확률이 아니라 규정기반 감점 점수입니다."
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 81.91,
-      "as_of": "2026-12-10",
+      "value": 77.2,
+      "as_of": "2026-12-11",
       "base_value": 102.38,
       "base_date": "2026-10-25",
       "lookback_days": 28,
-      "change": -20.47,
-      "change_pct": -19.99
+      "change": -25.18,
+      "change_pct": -24.59
     },
     "breakeven_3m": {
       "status": "no_data"
