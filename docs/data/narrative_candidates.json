@@ -1,18 +1,28 @@
 [
   {
+    "key": "미국의중국ai칩우회수출규제",
+    "name": "미국의 중국 AI 칩 우회 수출 규제",
+    "first_seen": "2026-11-13",
+    "days_seen": 15,
+    "last_seen": "2026-12-13",
+    "why": "엔비디아의 우회 방지책 마련 및 글로벌 규제 동향에 대한 관찰을 이어갑니다.",
+    "evidence": [
+      {
+        "title": "엔비디아 “中밀반입 방지” AI서버 직접소유 선언…산업계 격변 예고",
+        "source": "매일경제",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "ai데이터센터자금난및규제우려",
     "name": "AI 데이터센터 자금난 및 규제 우려",
     "first_seen": "2026-11-24",
-    "days_seen": 7,
-    "last_seen": "2026-12-12",
-    "why": "채권 시장 자금줄 경색과 전력망 미계약 문제로 인한 AI 데이터센터 투자 차질 우려를 지켜봅니다.",
+    "days_seen": 8,
+    "last_seen": "2026-12-13",
+    "why": "채권 시장 자금 경색 및 전력망 미계약 문제로 AI 데이터센터 투자 차질 우려 보도가 지속되고 있습니다.",
     "evidence": [
-      {
-        "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-        "source": "WSJ",
-        "date": "2026-12-12",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejU0cTZidzZwQmswWnF6Mm5PV3NtenV2QmtVbzB3LVpyeXZDMmpFcVJzYlljeXBXWW9aT1o2M0hJYXNscnRUdnQ0TG5pa0twcHpBNnRvalJicGdLUWdJVG41bUo3MWpvZXhyX3NIdXJHZjlOaXVLYUFpakRNdHY2T3Q5YmZ0TG1vMGxFaEpJOGNOSWR4Y3JNZVpubUFfb2xlTG1IUWZXb29tamc?oc=5"
-      },
       {
         "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
         "source": "Utility Dive",
@@ -24,6 +34,34 @@
         "source": "Business Insider",
         "date": "2026-12-11",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0h3dUpVakh2Qlp4OGVWQi1mSElqS1Uyc3cycVJ1WVJvV1I0ZkN5YmdUbE1EMGxtNThJY1ZOVF91aWNDaml1VTZCdjVhd3Jzb2tUTkZoVE93MDhJaXdzMEo4N1oxZFA5TWhwNkFCZm5DcW11Y1VqRTduazFxTnhfX0JTTWV3bmp2aFFN?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미연준기준금리인상및정책갈등",
+    "name": "미 연준 기준금리 인상 및 정책 갈등",
+    "first_seen": "2026-12-13",
+    "days_seen": 1,
+    "last_seen": "2026-12-13",
+    "why": "트럼프 대통령의 인하 압박에도 연준이 금리 인상을 단행하면서 금융 시장 내 정책 불확실성이 증대되고 있습니다.",
+    "evidence": [
+      {
+        "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+        "source": "NBC News",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5"
+      },
+      {
+        "title": "US Federal Reserve raises interest rates in final meeting of the year",
+        "source": "Al Jazeera",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
+      },
+      {
+        "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+        "source": "CBS News",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5"
       }
     ]
   },
@@ -40,28 +78,6 @@
         "source": "The Motley Fool",
         "date": "2026-12-12",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국ai칩우회수출규제",
-    "name": "미국의 중국 AI 칩 우회 수출 규제",
-    "first_seen": "2026-11-13",
-    "days_seen": 14,
-    "last_seen": "2026-12-11",
-    "why": "엔비디아의 우회 수출 차단책 발표 및 글로벌 규제 동향에 대한 관찰을 이어갑니다.",
-    "evidence": [
-      {
-        "title": "中 밀수 막으려…엔비디아, AI 서버 소유권 끝까지 쥔다",
-        "source": "매일경제",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
-      },
-      {
-        "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-        "source": "Axios",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
       }
     ]
   },

@@ -4983,5 +4983,60 @@
     ],
     "at": "2026-12-12T20:33+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-13",
+    "by": "gemini",
+    "model": "gemini-3.5-flash",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "dormant",
+    "reason": "언급 지표 감소에 따른 코드 제안 판정에 따라 잠잠으로 전환합니다.",
+    "status": "rejected",
+    "reject_reason": "최근 3일 안에 이미 바꿈"
+  },
+  {
+    "date": "2026-12-13",
+    "by": "gemini",
+    "model": "gemini-3.5-flash",
+    "event_id": "cyber-attack-infrastructure-2026",
+    "kind": "new",
+    "name": "금융권 및 인프라 사이버 해킹",
+    "reason": "미국 정부기관과 제조업, 퇴직연금 시스템 등을 겨냥한 AI 사이버 공격 및 랜섬웨어 피해 보도가 계속되며 주요 이슈로 부상했습니다.",
+    "status": "rejected",
+    "reject_reason": "'금융권 AI 해킹 및 보안 리스크'와 검색어가 겹침 — 새로 만들지 말고 그 내러티브를 갱신"
+  },
+  {
+    "date": "2026-12-13",
+    "by": "gemini",
+    "model": "gemini-3.5-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "AI 밸류에이션 내러티브는 식음 지표에 따라 잠잠 상태로 전환되었습니다. 지켜보던 후보 중 글로벌 인프라 및 금융권을 겨냥한 사이버 해킹 리스크가 신규 진행 중 내러티브로 승격되었으며, 미 연준의 기준금리 인상 조치에 따른 영향이 주요 관찰 대상으로 새로 등록되었습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "테슬라-스페이스X 합병설",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-13T18:24+09:00",
+    "trigger": "schedule"
   }
 ]
