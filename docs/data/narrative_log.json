@@ -5038,5 +5038,81 @@
     ],
     "at": "2026-12-13T18:24+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-14",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "keep",
+    "reason": "버블 붕괴 우려와 이익의 질에 대한 논쟁이 지속되고 있어 시장 영향력이 여전히 높음.",
+    "status": "applied",
+    "changes": {
+      "keywords": [
+        [
+          "AI 버블",
+          "데이터센터 과열"
+        ],
+        [
+          "AI 버블",
+          "AI 거품",
+          "데이터센터 투자"
+        ]
+      ]
+    },
+    "evidence": [
+      {
+        "title": "[데스크] ‘AI 버블’ 착시가 가린 진짜 뇌관…미국은 이익의 질, 한국은 정점의 역설 By 알파경제 alphabiz",
+        "source": "Investing.com 한국어",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CeWZOVzNVRFhuT1dJVUUzWWsxTmVaU21FTUx5SDh2ckRDWm5WRldReWx0S0NzTlIwWlFCdmh0MGpLX0Zia3R5NTF6cUJvZTlEMDBnSF9DS0Z0LWlsNUNjMUlKNmE1c1Ewczg3Z2xhUkM?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "fed-rate-hike-2026",
+    "kind": "new",
+    "name": "연준 금리 인상 및 정책 갈등",
+    "reason": "연준이 금리 인상을 단행하고 추가 인상을 시사하면서 트럼프 대통령의 인하 압박과 정책 갈등이 심화됨.",
+    "status": "rejected",
+    "reject_reason": "새 내러티브는 기사 4개 이상·매체 3곳 이상, 그중 최근 3일 기사 매체 2곳 이상 필요 — 못 미치면 후보로"
+  },
+  {
+    "date": "2026-12-14",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "연준의 금리 인상 단행으로 통화정책 불확실성이 고조된 가운데, 엔비디아 이슈와 AI 버블 논쟁이 시장의 주요 테마로 지속되고 있습니다. 중동 리스크는 정치적 변수로 인해 진정 국면을 보이고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "테슬라-스페이스X 합병설",
+      "금융권 및 인프라 사이버 해킹",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-14T18:45+09:00",
+    "trigger": "schedule"
   }
 ]

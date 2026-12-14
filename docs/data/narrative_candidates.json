@@ -3,15 +3,15 @@
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
-    "days_seen": 15,
-    "last_seen": "2026-12-13",
-    "why": "엔비디아의 우회 방지책 마련 및 글로벌 규제 동향에 대한 관찰을 이어갑니다.",
+    "days_seen": 16,
+    "last_seen": "2026-12-14",
+    "why": "엔비디아의 우회 방지책 마련 및 글로벌 규제 동향이 지속적으로 논의됨.",
     "evidence": [
       {
-        "title": "엔비디아 “中밀반입 방지” AI서버 직접소유 선언…산업계 격변 예고",
-        "source": "매일경제",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
+        "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China",
+        "source": "Inc.com",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5"
       }
     ]
   },
@@ -19,21 +19,15 @@
     "key": "ai데이터센터자금난및규제우려",
     "name": "AI 데이터센터 자금난 및 규제 우려",
     "first_seen": "2026-11-24",
-    "days_seen": 8,
-    "last_seen": "2026-12-13",
-    "why": "채권 시장 자금 경색 및 전력망 미계약 문제로 AI 데이터센터 투자 차질 우려 보도가 지속되고 있습니다.",
+    "days_seen": 9,
+    "last_seen": "2026-12-14",
+    "why": "데이터센터 투자 차질과 전력망 문제에 대한 보도가 이어지고 있음.",
     "evidence": [
       {
-        "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
-        "source": "Utility Dive",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1VHREpadEF1U1B2Rnlwby1OMjJmVFRjV3d0UTJ0ZTlyaVJNbXAxS2d1SUI0SmNjRlpuNzQ5SkZGSkViOHBxN1c2RGtjUURpaFhEa0R4ZWhRdlA4bk9BTE9OX0oyTk4wVkVqM0NMQUlGV25mS3pDZ2tmSHZWS3dCOUd4Q3hrRUVsLXNIdV9tOFU5Wmk3XzRITzFhQ2hPTFhPZ3JTdUdjTTdFUVIzajZoak1XUQ?oc=5"
-      },
-      {
-        "title": "The debt market is slamming the brakes on the AI trade",
-        "source": "Business Insider",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0h3dUpVakh2Qlp4OGVWQi1mSElqS1Uyc3cycVJ1WVJvV1I0ZkN5YmdUbE1EMGxtNThJY1ZOVF91aWNDaml1VTZCdjVhd3Jzb2tUTkZoVE93MDhJaXdzMEo4N1oxZFA5TWhwNkFCZm5DcW11Y1VqRTduazFxTnhfX0JTTWV3bmp2aFFN?oc=5"
+        "title": "Data centers are eyesores. Better design could help more than just their looks",
+        "source": "NPR",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5"
       }
     ]
   },
