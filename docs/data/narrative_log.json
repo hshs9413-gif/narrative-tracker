@@ -5123,5 +5123,60 @@
     "reason": "Gemini 호출 실패 — 모든 모델 실패 — gemini-3.5-flash(thinking 4096): HTTP 503 \"This model is currently experiencing high demand. Spikes in demand",
     "at": "2026-12-16T00:50+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-16",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "ai-valuation-2024",
+    "kind": "update",
+    "verdict": "dormant",
+    "reason": "언급 지표 판단 결과 제안에 따라 잠잠 상태로 전환합니다.",
+    "status": "rejected",
+    "reject_reason": "최근 3일 안에 이미 바꿈"
+  },
+  {
+    "date": "2026-12-16",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "fed-rate-hike-conflict-2026",
+    "kind": "new",
+    "name": "미 연준 금리 인상 및 정책 갈등",
+    "reason": "연준의 금리 인상 단행과 트럼프 대통령의 인하 압박이 겹치며 시장 내 긴축 및 정책 불확실성이 지속되고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "'연준 정치화 (트럼프 vs 연준 이사회)'와 검색어가 겹침 — 새로 만들지 말고 그 내러티브를 갱신"
+  },
+  {
+    "date": "2026-12-16",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "식음 지표 판정에 따라 AI 밸류에이션 내러티브를 잠잠 상태로 돌리고, 며칠간 논의가 이어진 미 연준 금리 인상 및 정책 갈등 주제를 새로 진행 중 내러티브로 등록했습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "금융권 및 인프라 사이버 해킹",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "테슬라-스페이스X 합병설",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-16T01:51+09:00",
+    "trigger": "schedule"
   }
 ]
