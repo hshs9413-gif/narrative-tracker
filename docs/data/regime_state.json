@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:20:56.194163+00:00",
+  "generated_at": "2026-12-15T15:50:27.541029+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -18,8 +18,8 @@
         "band": "경계"
       },
       "vix_level": {
-        "value": 23.25,
-        "as_of": "2026-12-11",
+        "value": 24.61,
+        "as_of": "2026-12-14",
         "band": "경계"
       },
       "curve_2s10y": {
