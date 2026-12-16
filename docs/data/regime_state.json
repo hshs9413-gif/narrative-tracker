@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:51:02.713970+00:00",
+  "generated_at": "2026-12-16T07:11:42.294558+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -31,10 +31,10 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.25,
-    "current_date": "2026-12-14",
+    "current_date": "2026-12-15",
     "lookback_days": 90,
     "lookback_value": 4.0,
-    "lookback_date": "2026-09-15"
+    "lookback_date": "2026-09-16"
   },
   "kospi_vol": {
     "label": "미확인",
@@ -43,12 +43,12 @@
   "cross_check": {
     "nfci": {
       "value": -0.42,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.45,
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "interpretation": "평균보다 낮음"
     }
   },
@@ -62,13 +62,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 77.52,
-      "as_of": "2026-12-14",
+      "value": 76.08,
+      "as_of": "2026-12-15",
       "base_value": 102.38,
       "base_date": "2026-10-25",
       "lookback_days": 28,
-      "change": -24.86,
-      "change_pct": -24.28
+      "change": -26.3,
+      "change_pct": -25.69
     },
     "breakeven_3m": {
       "status": "no_data"
