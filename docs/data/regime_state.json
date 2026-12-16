@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:13:26.509029+00:00",
+  "generated_at": "2026-12-16T22:22:40.786896+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -13,17 +13,17 @@
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.85,
-        "as_of": "2026-12-14",
+        "value": 3.91,
+        "as_of": "2026-12-15",
         "band": "경계"
       },
       "vix_level": {
-        "value": 24.61,
-        "as_of": "2026-12-14",
+        "value": 25.4,
+        "as_of": "2026-12-15",
         "band": "경계"
       },
       "curve_2s10y": {
-        "value": 0.14,
+        "value": 0.17,
         "inverted": false
       }
     }
@@ -31,24 +31,24 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.25,
-    "current_date": "2026-12-15",
+    "current_date": "2026-12-16",
     "lookback_days": 90,
     "lookback_value": 4.0,
-    "lookback_date": "2026-09-16"
+    "lookback_date": "2026-09-17"
   },
   "kospi_vol": {
     "label": "미확인",
-    "reason": "코스피 관측 15일 — 21일 필요"
+    "reason": "코스피 관측 16일 — 21일 필요"
   },
   "cross_check": {
     "nfci": {
-      "value": -0.42,
-      "as_of": "2026-12-15",
+      "value": -0.43,
+      "as_of": "2026-12-16",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
-      "value": -0.45,
-      "as_of": "2026-12-15",
+      "value": -0.22,
+      "as_of": "2026-12-16",
       "interpretation": "평균보다 낮음"
     }
   },
@@ -62,13 +62,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 76.08,
-      "as_of": "2026-12-15",
+      "value": 78.72,
+      "as_of": "2026-12-16",
       "base_value": 102.38,
       "base_date": "2026-10-25",
       "lookback_days": 28,
-      "change": -26.3,
-      "change_pct": -25.69
+      "change": -23.66,
+      "change_pct": -23.11
     },
     "breakeven_3m": {
       "status": "no_data"
