@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:20:31.883359+00:00",
+  "generated_at": "2026-12-17T21:17:51.094302+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -23,7 +23,7 @@
         "band": "경계"
       },
       "curve_2s10y": {
-        "value": 0.17,
+        "value": 0.19,
         "inverted": false
       }
     }
