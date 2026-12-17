@@ -1,5 +1,83 @@
 [
   {
+    "key": "ai데이터센터자금난및규제우려",
+    "name": "AI 데이터센터 자금난 및 규제 우려",
+    "first_seen": "2026-11-24",
+    "days_seen": 10,
+    "last_seen": "2026-12-17",
+    "why": "AI 기업들에 대한 각국의 규제 움직임 및 데이터센터 투자의 금융 리스크 논의를 지켜봅니다.",
+    "evidence": [
+      {
+        "title": "\"AI 데이터센터 투자 광풍, 금융시스템 흔들 뇌관\"",
+        "source": "지디넷코리아",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qV2RaRkk2dVNUTDlPbmFwOXhYNnVFbzFjV20tVDJUUWtyb3Y5ZWRJX0ZfNGNleDlCRkV4OWVwQW5Uekd2Y2c2alFXbVZxb0ZWOUVlRmNn?oc=5"
+      },
+      {
+        "title": "미국 4개주, AI기업에 '고위험AI 중단' 소송‥\"러시안룰렛 멈춰야\"",
+        "source": "MBC 뉴스",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51RE95OE1DSUY5a0VPNEdUZWZpa1Zwc1RvRzFzSkhhelZmdGlaNUR5MG52WWVSRmhTVmJpUnlRU2NXS1RXYy1QSXBPb0Iyb2N5Um92WS0xSW95a2NfdkVKMzRRdnVYOVUzWktXSWhVSlF5SWswSHfSAXZBVV95cUxQMDdHcGJ5OU1WLWtmTHNYMUNXelpHdXR2VUdOU0dEU1AtSEhNcFZ2TVNXMWROTkJnc2lhVEtVSmEyRF9oMkhMalhiWWo2Wk9iV05Tb2RibG80TWtmQUEwZjVpMWRjNFNaUU1Oa0N3aG8wZEtsY2Zn?oc=5"
+      },
+      {
+        "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+        "source": "AP News",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "금융권및인프라사이버해킹",
+    "name": "금융권 및 인프라 사이버 해킹",
+    "first_seen": "2026-11-28",
+    "days_seen": 6,
+    "last_seen": "2026-12-17",
+    "why": "AI 기술을 활용한 사이버 공격 및 정부기관·금융권 침해 우려 보도를 지속 추적합니다.",
+    "evidence": [
+      {
+        "title": "크리스마스 앞두고 텅 빈 호주 슈퍼마켓…\"AI가 해킹 증가시켜\"",
+        "source": "JTBC",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZWDVsakJtM3BvZllQbUdjLVV1bkp3c3hubEtadzgtSVVBT1U2NnpfRlFTOHZkZXl6YnJyYjYtY183Yk1YaV9BU19QdHVZcUNaM3dyYQ?oc=5"
+      },
+      {
+        "title": "Justice Department breached as part of AI-powered hacking wave",
+        "source": "CNBC",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5"
+      },
+      {
+        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+        "source": "CNBC",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미연준기준금리인상및정책갈등",
+    "name": "미 연준 기준금리 인상 및 정책 갈등",
+    "first_seen": "2026-12-13",
+    "days_seen": 2,
+    "last_seen": "2026-12-17",
+    "why": "트럼프의 인하 압박 속 연준의 추가 금리 인상 및 인플레이션 대응 방침에 따른 불확실성을 지속 주시합니다.",
+    "evidence": [
+      {
+        "title": "Fed Raises Rates Again and Plans for More",
+        "source": "The New York Times",
+        "date": "2026-12-13",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5"
+      },
+      {
+        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+        "source": "Reuters",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+      }
+    ]
+  },
+  {
     "key": "미국의중국ai칩우회수출규제",
     "name": "미국의 중국 AI 칩 우회 수출 규제",
     "first_seen": "2026-11-13",
@@ -34,78 +112,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-15",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNHMzem9rbDllSHRwbkY5MVQxdF93ZGJjU2tKVFRUbmh6SEJOR2k2N0c5UjNHMVgxczBHRjFJQ1NmWWtMdDAtMkJEVDR6eWR4RmYwRWMzNGFmQ0FjR0pRaS1RRWtGcUtrMjFGOHR6Ql_SAXRBVV95cUxOZzNtdWNtWE15Q0JUQnRvblFQOGMzbmowMnRiNjBuZGNiVTk2b0VPcG84YTdJUWdKY1pBNWpFVlFNQWsycy1zR3pVRE52dlBieXVLLUhfdWpTZXVITUtfNmdqTHliRlVpM3hSV0Q5djZURUxPTg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "금융권및인프라사이버해킹",
-    "name": "금융권 및 인프라 사이버 해킹",
-    "first_seen": "2026-11-28",
-    "days_seen": 5,
-    "last_seen": "2026-12-16",
-    "why": "미 정부기관 AI 해킹 우려와 주요 기업 대상 사이버 침해 보도가 계속되고 있습니다.",
-    "evidence": [
-      {
-        "title": "미 정부기관 80여곳 AI 해킹 ‘퍼펙트 스톰’…“60일 내 식량·물·전기 위기”",
-        "source": "한겨레",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TRWxrTE1MdERtTVIwWWhmZzU2MEJ1ODJXOW5xMi1uSTk5MUNOS3NPaFo4cWFQX2VTTW9vVjdDQXVwanFrSlZ0Ml93NmhjZ2t3RVZQNjRsZHk0QzhBeFFVbElEX2JNSW4wNkJySEw3UQ?oc=5"
-      },
-      {
-        "title": "[단독] ‘셧다운’ 전 공격, 이미 두 차례나…‘또 당한’ LG 엔솔",
-        "source": "JTBC",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kUmplak5lNEdqT2tVaTZlWTAwaVB6dmEwb1lJWkgtNkloM2tkcUpMMG1ndk5nUzV6dTZkcl94YUpEMzJaWXZkUnYxblRob2cyWXRjSw?oc=5"
-      },
-      {
-        "title": "Cyberattack leaves shelves empty and halts online shopping at Australian grocery stores",
-        "source": "NBC News",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZWNpMlAya0h2Tl9xbTgzQ2xHQWNFbkxwN0xLeHQzMlU0OUs2Sm55Z2w2WDhBcEFtVHAzckFiZWdfeWhYMGRUMUZubm50Q3ZEVDJTOFRoWER0UVd5RnZnOHhOQWZoejJMa2VrYS13LV9Rc1B6WDd0Mkh6dHNGcFgxRzhjTmtZOTRwV3c2OTFoLW95SGQ1ZGRiZEplZ3lFRVJOX0wxV2JVTndNR0ZoaEh6QjNRT211eXlFWm1hZUpR?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 9,
-    "last_seen": "2026-12-14",
-    "why": "데이터센터 투자 차질과 전력망 문제에 대한 보도가 이어지고 있음.",
-    "evidence": [
-      {
-        "title": "Data centers are eyesores. Better design could help more than just their looks",
-        "source": "NPR",
-        "date": "2026-12-12",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미연준기준금리인상및정책갈등",
-    "name": "미 연준 기준금리 인상 및 정책 갈등",
-    "first_seen": "2026-12-13",
-    "days_seen": 1,
-    "last_seen": "2026-12-13",
-    "why": "트럼프 대통령의 인하 압박에도 연준이 금리 인상을 단행하면서 금융 시장 내 정책 불확실성이 증대되고 있습니다.",
-    "evidence": [
-      {
-        "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
-        "source": "NBC News",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5"
-      },
-      {
-        "title": "US Federal Reserve raises interest rates in final meeting of the year",
-        "source": "Al Jazeera",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
-      },
-      {
-        "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-        "source": "CBS News",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5"
       }
     ]
   },

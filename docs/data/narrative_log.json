@@ -5178,5 +5178,39 @@
     ],
     "at": "2026-12-16T01:51+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-17",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "기존 진행 중인 12개 거시경제 내러티브를 모두 유지 처리하였으며, 연준 금리 정책 및 AI 규제·보안 이슈를 관찰 후보로 지속 추적합니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "테슬라-스페이스X 합병설",
+      "미국 중소형 은행 파산 및 금융 불안",
+      "OPEC+ 생산 목표 합의 연기"
+    ],
+    "at": "2026-12-17T11:00+09:00",
+    "trigger": "schedule"
   }
 ]
