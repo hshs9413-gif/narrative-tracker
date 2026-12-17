@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:16:02.869037+00:00",
+  "generated_at": "2026-12-17T19:20:31.883359+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -13,13 +13,13 @@
     "confirm_days": 3,
     "detail": {
       "hy_oas_pct": {
-        "value": 3.91,
-        "as_of": "2026-12-15",
+        "value": 3.89,
+        "as_of": "2026-12-16",
         "band": "경계"
       },
       "vix_level": {
-        "value": 25.4,
-        "as_of": "2026-12-15",
+        "value": 23.77,
+        "as_of": "2026-12-16",
         "band": "경계"
       },
       "curve_2s10y": {
