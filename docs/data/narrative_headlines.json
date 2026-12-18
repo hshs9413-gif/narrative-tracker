@@ -9,16 +9,56 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Za3IyTW5pOXktQXVJQzJEd0oxaEtaYkt3M0k2eXNyZTcwM0Zzc3Rmb2I0UkgzUDE1SmFUbnZxRWEzWDZOWEpKWTRSYzNVTHo3UEhiN2xJRGx1aUNaSFHSAWNBVV95cUxPRU1Sb1NwQl92ZTRreHF3QVNRVnpiTXl2UWR3TUFOMk5FWmFsaGtqRGlqX1I2aDdSOGhyRENpTlhMa082RGxEaHV4TjdOSm1sU3BsY2NVWVJGUlJaMXhlekpjSlk?oc=5"
       },
       {
-        "title": "‘2700억 엔비디아 칩’ 트럭째 털렸다…고속도로 추격전 결말",
-        "source": "중앙일보",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zQkxINm1LeWtGYzFUY29POHUxWjliV3BkZWsxWDZfbjZXNnZEUXRmWHVXV3FHemp0Y09COFNYUkotWUhVRlNWZElKcU1CYVR1ZVRRWEFB?oc=5"
-      },
-      {
         "title": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\"",
         "source": "MBC 뉴스",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVVdvQ19xd2JyV0JhSGdVbi1RNmRESnNFV2VYWllXem4zb1VBQlMyY05sSkswQkMxZGc1elZYSGp4UXJGdVNSWjh6T2k4QURBXzhKZFM0dS11Z043aXc5NUlxSWNEZEhLVm4zSkIydzl2Qzl1Z2fSAXZBVV95cUxQWm01T2MxMVB1QXNlaHFMem1nSlBvbi1reUhLRTlyaWV0VDdGMGJQM05JVEFiUU5qQ091b2FNekFpSC05UWRzb0pzX1BZcGpnU3IwTUs2em1VU3g1aTE2R1BiejRzQ1BRS2JjWm8wa2taQVJMWHl3?oc=5"
+      },
+      {
+        "title": "‘2700억 엔비디아 칩’ 트럭째 털렸다…고속도로 추격전 결말",
+        "source": "중앙일보",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zQkxINm1LeWtGYzFUY29POHUxWjliV3BkZWsxWDZfbjZXNnZEUXRmWHVXV3FHemp0Y09COFNYUkotWUhVRlNWZElKcU1CYVR1ZVRRWEFB?oc=5"
+      }
+    ],
+    "anthropic-ipo-valuation-2026": [
+      {
+        "title": "AI, 디지털 세계 넘어 물리적 세계 직접 제어한다…앤트로픽·Arm, 모델 하드웨어 표준 개발",
+        "source": "인공지능신문",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HQVRkR2J2OHg3WF9iSUM4Y25ua1lSdjZNaU9BdFdvNHpmV3ZlNTE2SE9Ib3U3YUlWMDNDc2dVWTRkbnIycFduWVRoNTVDTFhwZTczTFhaT1pzT0FEUFVWbnViV2E3QkE?oc=5"
+      },
+      {
+        "title": "윈스테크넷·딥포인트, 앤트로픽 CVP 심사 통과... 레드팀·디펜스 권한 획득",
+        "source": "보안뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVWhQaG41V2RwZ0R2YVBieGxid0R2Qkktcm1IcngtbTgyVlNnRE1vbXhzajlKTDlwQ2l0T0lzNHcxWFhkX0VfQU5ncWU4akNNbE9nUFJsbVlrNTJOQlh6Z2YzbzFJSnlSdkxB?oc=5"
+      },
+      {
+        "title": "AI가 허무는 직무 경계…앤트로픽 “영업직도 클로드로 컴퓨팅 업무”",
+        "source": "전자신문",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NS0NBN0ZxZjY3QllIUmtwb05RcGJNai1WMU9IZFQzWkNOeHotSFpmZkJ3T2s0MTRMOWR6b283UzA5MFhCdHFjQk9tbjlmUQ?oc=5"
+      }
+    ],
+    "corporate-credit-stress-2026": [
+      {
+        "title": "“美 장단기 금리 역전 임박…저신용 기업 부도 위험 커져”",
+        "source": "브릿지경제",
+        "date": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mNmJKVi1IV3NyTTg0WTZ2MDNSY2kzcmpjMEhvUlp4LW9CSUZOUUg1amNvNFVYek15N3puM2JpdlBaVWV5N2FEb2FSUFhENjlURXN5MldZMFFRdw?oc=5"
+      },
+      {
+        "title": "KT&G 공격했던 칼 아이칸, 디폴트 위기",
+        "source": "매일경제",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfRnBJMnhtbmdRX195alo2T3ZvelJGd1pkZUJ4VGtXbk90Q281SjVGTTJsWnpSTDllRmd4VGtQMkUyR2RTNFRtTFhBVzRvN3d0aWc?oc=5"
+      },
+      {
+        "title": "비스타랜드($VLL), 60억 페소 채권 ‘디폴트 임박’ 강등",
+        "source": "토큰포스트",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56UEtUVlZhRV9MS1FEWVVDS2JCTXdyeEN6OXBNdWQ3bGV3dmpnd3RETG1CQ2hnYTB6YzJFeXhLSU1RTlpoZXdJOGR5Wk9KX0hwamFOeWhJWXjSAV5BVV95cUxQSVNZMmlPU2FxWVk3b3VqTmdVTHJEQnhWdi1kYWhwZDV6ZDJnZ1hMSk1yZ3ljcllMbkMwekt6OWFaa0g2eE1BX2dpdFAxTFhQYXhXOWZXUW5Id0phN29R?oc=5"
       }
     ],
     "alaska-lng-trade-2026": [
@@ -43,6 +83,12 @@
     ],
     "financial-ai-security-2026": [
       {
+        "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
+        "source": "보안뉴스",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbXRkSms4STg4X3c0bXk1MnJBTjA0YklZY3RZd3d3RU9zRjFsbDk3Rm94TERkNHhQd25yUjM5QTdrUFNScFhZY2J6LVdKMi1TNFRNYXZzc2JUUGNITWJfUkRSOWpCdndsR1RB?oc=5"
+      },
+      {
         "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
         "source": "연합뉴스",
         "date": "2026-12-17",
@@ -53,12 +99,6 @@
         "source": "KBS 뉴스",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQcWJocV95U2NiSFZBVHc5UVkzSkFhbDltV1ZpYThfUTdhVEhlUFRIcklEVDZxUjJ0enFVWUJSVzBCQkdjdlU2NTFab0ZPMGZKZXF2dVNxZGVOc0U?oc=5"
-      },
-      {
-        "title": "우리은행도 AI 해킹으로 개인정보 유출…1만 4천 건 피해",
-        "source": "연합뉴스TV",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RZU1vc2FvdDlpRGdQQmRFT0tHUGs4ZVhpRDJnLVZDTlJON2xIb29tWlBqcGZYZnRnamZjY2N5N0M4QWw2S1U2U3RtaWZNWTdzTWluY21Ha0VHN3NKMzFXUEhITTNkZWc?oc=5"
       }
     ],
     "global-bond-selloff-2026": [
@@ -138,15 +178,15 @@
     "iran-war-2026": [
       {
         "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
-        "source": "연합뉴스",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JTHlYLUJrSjJRWEV6SXJMMFBsTklMZGptUXhpSV9JY0hwNzRaZXRkY0pOT09QbnRhSnN5QjM0dEZwazFaZU1Vb2hIT2U0b21ZRWFrTE83VmVBMTjSAWBBVV95cUxOaDBUR0hZUDV5TXpqUWZTU3FoY0xSeXBHa04tMzZwM3A0cFhJN3F2bVJoZEFxOXBIOEFjVzE1bURhRlczQTZzeXlRVkNqWTRLemtPeF9Kamp5ZEdxc3hMeTE?oc=5"
-      },
-      {
-        "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
         "source": "MBC 뉴스",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvaVdsU0R1UHBGRHU4QXdoSlZWaW1PUTlVWGVZLXdnaUR5Y0tVSGg2VDhUVlQ3aWdRdGUzT1padmM2WHdGdmRVN1lESkVPS25FeVBscDdKMHhZWTdoTWJuaWdvdEkwUm5CTkQ4RkhwaUVnR1h0V3fSAXZBVV95cUxOQjBuNmdKYXY3NFFmM2dGT2VJOXdaYkY3TV9wRjBLLTRPRVZUZXd3NDl4NW4zaldjZ3J0dy1ZaU03Tm1HaG9IUE1ISXpwUWhzdTJoUmhuTFpuLU1lcVRIVUxtTXpkaGl3cjZCQ28wS1FsNDFmaU5R?oc=5"
+      },
+      {
+        "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+        "source": "연합뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JTHlYLUJrSjJRWEV6SXJMMFBsTklMZGptUXhpSV9JY0hwNzRaZXRkY0pOT09QbnRhSnN5QjM0dEZwazFaZU1Vb2hIT2U0b21ZRWFrTE83VmVBMTjSAWBBVV95cUxOaDBUR0hZUDV5TXpqUWZTU3FoY0xSeXBHa04tMzZwM3A0cFhJN3F2bVJoZEFxOXBIOEFjVzE1bURhRlczQTZzeXlRVkNqWTRLemtPeF9Kamp5ZEdxc3hMeTE?oc=5"
       },
       {
         "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
@@ -157,22 +197,22 @@
     ],
     "ai-valuation-2024": [
       {
+        "title": "AI 버블 징후를 보여줄 두 가지 차트",
+        "source": "연합인포맥스",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93YU9ERVp2VXJlTjhFczJDclB5bUEtUW1FQ2JtREFqbEdPTENTSUhUbTFKUmhXRmtfSTNvaW5hUC1OT1U0aHUtSmdXNE9iNkYxRjY1V0tJeVNaRnZuRXIxdE5LUlpkZjZYSVpJOWRHdlo?oc=5"
+      },
+      {
+        "title": "현대차그룹, 새만금 AI 데이터센터 투자 5.8조→10조 확대",
+        "source": "연합인포맥스",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90dEk4WHdlNXJBZy1ONmg2N2FBZ3lFVy1qVXpIeDlieEtjWHZGLWNGVi1rR2JvM2wtUHd3aGVZeml3OG5iNWZXeEV2TjZaV29Xd1lfMzVCWnJTdDlDY1VPbDE4VV9UbjFaVDU2OXNsUWc?oc=5"
+      },
+      {
         "title": "\"AI 거품 터져도 살아남는다\"…세계 큰손들 '이 주식' 찍었다",
         "source": "한국경제",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSzRic2pyYmVyT2gxcDRGVmNrdzdteFRoTV9QanFvdlJpR1ZZX0hXWU44YnJVMUt0MUNCZTFOR2NMYU5fX1ZCSlhUcmFPZVk4TnUwLW5XX0VoQQ?oc=5"
-      },
-      {
-        "title": "AI 버블 징후를 보여줄 두 가지 차트",
-        "source": "KB Think",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pRjlNcEVNTWpXWlplUkFqbi1PelM0bUpIZTRCaXBRaGdQM25DeE9nU1BUZy04eWRQanlVSVRjY2JzRDNnNnYzOWp3TkNwcXZ6bDliSEZCRVBNS1JjQkdzYTZVTEFsc1E5bkFZZ01QWUlsQQ?oc=5"
-      },
-      {
-        "title": "“항공사, 왜 돈 못 벌었겠나” 버핏 일침으로 본 ‘AI 거품’ 실체",
-        "source": "중앙일보",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YdkY5cHg4QmlrbmcyRW9vSjlTMlhkalFQWU16ZmpzUDZ2ZlJUc051ZEctWmlFM1NlLS0yRm90SWYwRzVkQWZ3SUxSMTVxV3QzN3dzNEh3?oc=5"
       }
     ],
     "tariff-shock-2025": [
