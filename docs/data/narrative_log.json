@@ -5212,5 +5212,39 @@
     ],
     "at": "2026-12-17T11:00+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-18",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "엔비디아 조사, 시중은행 AI 해킹, 호르무즈 유조선 피격 등 주요 내러티브가 계속해서 시장 변동성을 유발하고 있으며, ECB 금리 인상과 미 의회의 중국차 금지 법안이 새롭게 주목받고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "테슬라-스페이스X 합병설"
+    ],
+    "at": "2026-12-18T10:04+09:00",
+    "trigger": "schedule"
   }
 ]

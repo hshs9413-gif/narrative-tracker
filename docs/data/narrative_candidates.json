@@ -1,5 +1,55 @@
 [
   {
+    "key": "ecb기준금리인상및인플레이션지연우려",
+    "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
+    "first_seen": "2026-12-18",
+    "days_seen": 1,
+    "last_seen": "2026-12-18",
+    "why": "유럽중앙은행이 올해 세 번째 금리 인상을 단행하며 물가 목표 도달 지연 가능성을 언급함에 따라 주요 외신에서 다뤄지고 있습니다.",
+    "evidence": [
+      {
+        "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+        "source": "한국무역협회-KITA.NET",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUxiNnZvM2JWQ290aUNnbWRwOFhSTFdNMUIyUm03eHAyNGkwWVcyalBwZ3J6QlgtMDZNX1Q1VnJsWUxrVVlHd2Yzb2hWRU9pNlJYNmhKVGxyOW0zVzhLaVdWQzA0dWFqMGo1ajYzVkdpMUZ3Q1ZkYUoyWC1QNnAydGk2YWxBN3U0anVwcUdVWVdQWGVrVWhWZzRDUmwwcnBxdjd3NVI4czl5eUxEUFpKZkpwbDRsclZlRERJSEloTEgxX21OR256aC11WC1HWHY2V3pQTWNR?oc=5"
+      },
+      {
+        "title": "European Central Bank Raises Rates for Third Time This Year",
+        "source": "The New York Times",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzNUbTJmMUtaVzJZdHlUS2tZUDQzUnByLVVJUm1lWUt1UnJMTWRWODgxTDJMc0syeEZJMmJHeTF1dnNCZTN0UG0tVF9CQloyakV6UE55elV3VDJEQlhJU3NxUXJzY1F0LVBxSnNudndSbXQyaVZPX0RiQUR5bEJTWG5GN2hKOExIenNPODZn?oc=5"
+      },
+      {
+        "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+        "source": "Reuters",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미국의중국산자동차판매금지입법추진",
+    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
+    "first_seen": "2026-12-18",
+    "days_seen": 1,
+    "last_seen": "2026-12-18",
+    "why": "미 미국 의회가 중국산 차량 판매 금지 법안을 가결하고 트럼프의 서명 여부가 주목받으며 자동차 및 무역 시장에 변수로 부각되었습니다.",
+    "evidence": [
+      {
+        "title": "미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목",
+        "source": "MBC 뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRlBOUEZkWE5aTXpRSlVhZjNHeC13XzRzZ0ktNDMwQnJWLVVYcXc2ZHJYN1ZJS0FfeVZEc0dGQjdEOUg2VmRJajRhQURhMnZYRjlOci0xOTd0bUJDU2RvenNaRThBVk5EUU85by1TM2NCN3RKWVHSAXZBVV95cUxQbk1GTUNZN3dzM3l0UWRwcGs1cWRoeE1pWGZna0RRb3JGS085MTVTbHZYc2U0eFl5c2c0cVdnN2FycVM1cmZ1Rl9hVktHVWVCYVdlYk9FdjBDd1VWcUNoeVE0eF9fSjhlbWY2NEZyakNtTXc1cVNR?oc=5"
+      },
+      {
+        "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+        "source": "BBC",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSDVBZUVzaVE0VFM3R1AxNHFoRXNQcmQ2WTJpazRkVmVnN3hySVp5anpRVlBDSjc1V3VsbnBSNGxkQ2pwMm9TLTh1bnpfMDBmMktGZVR0OWxiZ0E?oc=5"
+      }
+    ]
+  },
+  {
     "key": "ai데이터센터자금난및규제우려",
     "name": "AI 데이터센터 자금난 및 규제 우려",
     "first_seen": "2026-11-24",
@@ -128,38 +178,6 @@
         "source": "The Motley Fool",
         "date": "2026-12-12",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국중소형은행파산및금융불안",
-    "name": "미국 중소형 은행 파산 및 금융 불안",
-    "first_seen": "2026-11-29",
-    "days_seen": 6,
-    "last_seen": "2026-12-10",
-    "why": "연준의 금리 인상 발표에 따라 취약기업 및 금융권 신용 위험 전이 가능성을 지속 추적합니다.",
-    "evidence": [
-      {
-        "title": "美 금리 인상에 취약기업 신용위험 점검...정부, 증안펀드 가동 준비",
-        "source": "뉴스핌",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WSjA5czV3YVJTWHZ0WXlaMjdCT0ttWGJKYkxwcl9aN1VRa1Y4am9UelpmZDd5V0xWS2xGQVJqamJXTDlKOWlVd1B0R1NGaFF3YWZubWlqR3BhemM0?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "opec생산목표합의연기",
-    "name": "OPEC+ 생산 목표 합의 연기",
-    "first_seen": "2026-11-30",
-    "days_seen": 5,
-    "last_seen": "2026-12-07",
-    "why": "중동 전운과 더불어 산유국 간 생산 목표 관련 논의 및 유가 향방에 주는 영향을 주시합니다.",
-    "evidence": [
-      {
-        "title": "중동 긴장 지속에 유가 보합…이틀 연속 하락 후 숨 고르기",
-        "source": "Investing.com 한국어",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53S2FNVFY3Qnd3QXdiNGJ4R2dHRHRaNWpJSzhTazJ1d21BMWNkaV8xb1lWVVlNRnZzd0tDLTBkTDVuUHh0UU5leHFyZDBEbWpyY1pvQzZFWi1CcVpjMUlKcWVDZ0ZhZ0xya2N3aEJGdw?oc=5"
       }
     ]
   }

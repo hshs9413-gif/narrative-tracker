@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:17:51.094302+00:00",
+  "generated_at": "2026-12-18T01:04:47.473825+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -31,10 +31,10 @@
   "policy_stance": {
     "label": "긴축",
     "current": 4.25,
-    "current_date": "2026-12-16",
+    "current_date": "2026-12-17",
     "lookback_days": 90,
     "lookback_value": 4.0,
-    "lookback_date": "2026-09-17"
+    "lookback_date": "2026-09-18"
   },
   "kospi_vol": {
     "label": "미확인",
@@ -43,12 +43,12 @@
   "cross_check": {
     "nfci": {
       "value": -0.43,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "interpretation": "평균보다 완화적"
     },
     "stlfsi4": {
       "value": -0.22,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "interpretation": "평균보다 낮음"
     }
   },
