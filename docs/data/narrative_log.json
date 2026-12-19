@@ -5246,5 +5246,102 @@
     ],
     "at": "2026-12-18T10:04+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-19",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "financial-ai-security-2026",
+    "kind": "update",
+    "verdict": "keep",
+    "reason": "은행권의 AI 악용 해킹 원점 재점검 보도 등 금융권 보안 리스크 논의가 지속되고 있습니다.",
+    "status": "applied",
+    "changes": {
+      "keywords": [
+        [
+          "금융권 해킹",
+          "AI 보안",
+          "개인정보 유출"
+        ],
+        [
+          "금융권 해킹",
+          "AI 보안",
+          "사이버 공격",
+          "금융 해킹"
+        ]
+      ]
+    },
+    "evidence": [
+      {
+        "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+        "source": "연합뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JYWVOUzY1OXZ1Vk1PYUludzdWa2FKQ2tmYURSLUtGc0dZMkcxTncwclFRV1BQaDJUZ1dRSHFOYmVyd0FOVVAyODNSS2gyUkNwWnIzNWctQzRDdTTSAWBBVV95cUxQMXlHbU1Wcjh2WWphZ01iamdFbDhLdlZ2NjZnSWpjTS1MeXg1YTAtWFpvOVQ0NEFhTXF6YzdLcFhMN21ZaFYtWVlZeWdZZ2JtNXlxd2ltRndoYTUwSVZVdUw?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "boj-normalization-2026",
+    "kind": "update",
+    "verdict": "up",
+    "reason": "일본은행이 정책금리를 연 1.5%로 추가 인상함에 따라 엔화 강세와 시장 영향이 한 단계 커졌습니다.",
+    "status": "applied",
+    "changes": {
+      "intensity": [
+        "mid",
+        "high"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "[도쿄환시] 달러-엔 하락…BOJ 금리 인상에 엔화 강세",
+        "source": "연합인포맥스",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXMmoxRkNNLVk4V0NZa25STUc2QXVfY3VHQjRaOHJfRXM0QUM1WVlvbGcyNWQ0TWdFN2pjaW5US3FuRE1PZzlvdUliZjdpSFlhU3ZNc2g0b0FWSkt6N0UwbVM0d1lnQW5TMzcwQWFGNm4?oc=5"
+      },
+      {
+        "title": "[속보]일본은행 금리 0.25%p 인상…연 1.5%",
+        "source": "머니투데이",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VUUlnRDRsdXllTDMyTzVBUllwQlVBa0dnSkxqdUZtSWhYSmNkc19nZGU5RldaNXlkT3RsbGl0MVBndzlwZVJFYTM5MF9OU253M1lRRldzdEIwMEJSeTNEamZBeGtYLTky0gFuQVVfeXFMTk4teHZHVThKVnhlQlQyVHljbndha3ZEODRLOWJlT2ZqQWNTWEdXLXZzTnFVQUQ0WTc0Z2RGR0NOU3p6cy0wX3FNc1NfM29Dd0l6aFJNcmh6M2J5LTUzaFVobmJ4dUI0aER1OGU3dlE?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "일본은행의 기준금리 1.5% 인상으로 BOJ 금리 정상화 내러티브의 시장 영향도가 격상되었으며, 호르무즈 해협 유조선 피격으로 인한 유가 급등과 엔비디아 조사 관련 보도가 시장 흐름을 주도하고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "강화",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "테슬라-스페이스X 합병설"
+    ],
+    "at": "2026-12-19T09:58+09:00",
+    "trigger": "schedule"
   }
 ]

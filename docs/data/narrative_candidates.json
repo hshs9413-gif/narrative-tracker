@@ -1,5 +1,21 @@
 [
   {
+    "key": "미연준기준금리인상및정책갈등",
+    "name": "미 연준 기준금리 인상 및 정책 갈등",
+    "first_seen": "2026-12-13",
+    "days_seen": 3,
+    "last_seen": "2026-12-19",
+    "why": "연준 인사의 AI발 인플레이션 대응 금리 인상 필요성 발언 등 통화정책 불확실성을 추적합니다.",
+    "evidence": [
+      {
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "source": "CNBC",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5"
+      }
+    ]
+  },
+  {
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
@@ -102,28 +118,6 @@
         "source": "CNBC",
         "date": "2026-12-16",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미연준기준금리인상및정책갈등",
-    "name": "미 연준 기준금리 인상 및 정책 갈등",
-    "first_seen": "2026-12-13",
-    "days_seen": 2,
-    "last_seen": "2026-12-17",
-    "why": "트럼프의 인하 압박 속 연준의 추가 금리 인상 및 인플레이션 대응 방침에 따른 불확실성을 지속 주시합니다.",
-    "evidence": [
-      {
-        "title": "Fed Raises Rates Again and Plans for More",
-        "source": "The New York Times",
-        "date": "2026-12-13",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5"
-      },
-      {
-        "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-        "source": "Reuters",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
       }
     ]
   },
