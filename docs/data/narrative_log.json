@@ -5343,5 +5343,69 @@
     ],
     "at": "2026-12-19T09:58+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-20",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "iran-war-2026",
+    "kind": "update",
+    "verdict": "keep",
+    "reason": "중동 지역 유조선 피격 사건이 연이어 발생하며 유가 급등과 지정학적 리스크가 재격화되었습니다.",
+    "status": "applied",
+    "changes": {
+      "phase": [
+        "correction",
+        "shock"
+      ]
+    },
+    "evidence": [
+      {
+        "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+        "source": "연합뉴스",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JTHlYLUJrSjJRWEV6SXJMMFBsTklMZGptUXhpSV9JY0hwNzRaZXRkY0pOT09QbnRhSnN5QjM0dEZwazFaZU1Vb2hIT2U0b21ZRWFrTE83VmVBMTjSAWBBVV95cUxOaDBUR0hZUDV5TXpqUWZTU3FoY0xSeXBHa04tMzZwM3A0cFhJN3F2bVJoZEFxOXBIOEFjVzE1bURhRlczQTZzeXlRVkNqWTRLemtPeF9Kamp5ZEdxc3hMeTE?oc=5"
+      },
+      {
+        "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
+        "source": "KBS 뉴스",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtakJLRDlrSnFhZ2ZBRG9zTllNdGVNTGZLNWlRZmJoNmMycGs5bFZ4RUNwS3hKT051TWxWcFM0RDVyY3l0eWNpeFpqNmw2cFJiekFOOTF0MkNPeHc?oc=5"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "일본은행의 금리 인상과 중동 유조선 피격에 따른 유가 급등이 시장의 주요 충격 요인으로 작용하고 있습니다. 엔비디아와 AI 관련 밸류에이션 논란은 여전히 높은 강도로 시장을 지배 중입니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향",
+      "테슬라-스페이스X 합병설"
+    ],
+    "at": "2026-12-20T09:10+09:00",
+    "trigger": "schedule"
   }
 ]

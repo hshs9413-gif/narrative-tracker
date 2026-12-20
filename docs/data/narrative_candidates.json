@@ -3,15 +3,15 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 3,
-    "last_seen": "2026-12-19",
-    "why": "연준 인사의 AI발 인플레이션 대응 금리 인상 필요성 발언 등 통화정책 불확실성을 추적합니다.",
+    "days_seen": 4,
+    "last_seen": "2026-12-20",
+    "why": "통화정책 불확실성이 지속적으로 언급되고 있어 추적 필요.",
     "evidence": [
       {
-        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "source": "CNBC",
+        "title": "SG \"AI發 크레디트 시장이 결국 연준 정책 좌우\"",
+        "source": "KB Think",
         "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNanE5U2Z3UzFSckVnenRBdXV1RzRXOEg1X3FVZlhPQ3FRS2xHOW5qcG85OGE0Vm91X0liVGxHTGZUb0VIRjRCVXZiTllBVndfYnUwdW9IR2VjbVIzT3czenp3LUdXckdNSmhuQlBtWTVmSUNmOVN6TlJkSzJIU2M5UGhwd9IBiAFBVV95cUxOZzJwVlRWdGJqRlZFVzVmNHdNNnMwcUd5c3JtTmZ6WnJheGQ1TXp2WU1ZSDZzTnUyOXUtbkEzcTd5Z2tmOWJQbEtXdHR2Zkl2VzBmUFBWc2N5M2xqWk91WHBBVUwxcjNyMnZIMkUzVWp1bnF4YWg2MHNlMlhUNUdNQmRpU1FCbXdO?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kNVBhcW9nME5fdGVjdHRpalV6VzJrdWZBbFREbVVjOU1sVGxaLVFyeDN0TGhzbENWbjFDUmFSb2p5N3cwSDRIN0h6NWhELW4xSXV6UXRNSkd3QUFhZlZYT2VfWTdxZ3l1MVVjd2NZQlNOUQ?oc=5"
       }
     ]
   },
@@ -19,27 +19,15 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 1,
-    "last_seen": "2026-12-18",
-    "why": "유럽중앙은행이 올해 세 번째 금리 인상을 단행하며 물가 목표 도달 지연 가능성을 언급함에 따라 주요 외신에서 다뤄지고 있습니다.",
+    "days_seen": 2,
+    "last_seen": "2026-12-20",
+    "why": "유럽중앙은행의 금리 인상과 물가 목표 도달 지연 가능성이 주요 외신에서 다뤄짐.",
     "evidence": [
       {
-        "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
-        "source": "한국무역협회-KITA.NET",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQUxiNnZvM2JWQ290aUNnbWRwOFhSTFdNMUIyUm03eHAyNGkwWVcyalBwZ3J6QlgtMDZNX1Q1VnJsWUxrVVlHd2Yzb2hWRU9pNlJYNmhKVGxyOW0zVzhLaVdWQzA0dWFqMGo1ajYzVkdpMUZ3Q1ZkYUoyWC1QNnAydGk2YWxBN3U0anVwcUdVWVdQWGVrVWhWZzRDUmwwcnBxdjd3NVI4czl5eUxEUFpKZkpwbDRsclZlRERJSEloTEgxX21OR256aC11WC1HWHY2V3pQTWNR?oc=5"
-      },
-      {
-        "title": "European Central Bank Raises Rates for Third Time This Year",
-        "source": "The New York Times",
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "source": "CNBC",
         "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzNUbTJmMUtaVzJZdHlUS2tZUDQzUnByLVVJUm1lWUt1UnJMTWRWODgxTDJMc0syeEZJMmJHeTF1dnNCZTN0UG0tVF9CQloyakV6UE55elV3VDJEQlhJU3NxUXJzY1F0LVBxSnNudndSbXQyaVZPX0RiQUR5bEJTWG5GN2hKOExIenNPODZn?oc=5"
-      },
-      {
-        "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
-        "source": "Reuters",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5"
       }
     ]
   },
@@ -47,21 +35,15 @@
     "key": "미국의중국산자동차판매금지입법추진",
     "name": "미국의 중국산 자동차 판매 금지 입법 추진",
     "first_seen": "2026-12-18",
-    "days_seen": 1,
-    "last_seen": "2026-12-18",
-    "why": "미 미국 의회가 중국산 차량 판매 금지 법안을 가결하고 트럼프의 서명 여부가 주목받으며 자동차 및 무역 시장에 변수로 부각되었습니다.",
+    "days_seen": 2,
+    "last_seen": "2026-12-20",
+    "why": "자동차 및 무역 시장의 새로운 변수로 부각되고 있음.",
     "evidence": [
       {
-        "title": "미 상원 이어 하원도 중국차 금지법 가결‥트럼프 서명 여부 주목",
-        "source": "MBC 뉴스",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRlBOUEZkWE5aTXpRSlVhZjNHeC13XzRzZ0ktNDMwQnJWLVVYcXc2ZHJYN1ZJS0FfeVZEc0dGQjdEOUg2VmRJajRhQURhMnZYRjlOci0xOTd0bUJDU2RvenNaRThBVk5EUU85by1TM2NCN3RKWVHSAXZBVV95cUxQbk1GTUNZN3dzM3l0UWRwcGs1cWRoeE1pWGZna0RRb3JGS085MTVTbHZYc2U0eFl5c2c0cVdnN2FycVM1cmZ1Rl9hVktHVWVCYVdlYk9FdjBDd1VWcUNoeVE0eF9fSjhlbWY2NEZyakNtTXc1cVNR?oc=5"
-      },
-      {
-        "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-        "source": "BBC",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSDVBZUVzaVE0VFM3R1AxNHFoRXNQcmQ2WTJpazRkVmVnN3hySVp5anpRVlBDSjc1V3VsbnBSNGxkQ2pwMm9TLTh1bnpfMDBmMktGZVR0OWxiZ0E?oc=5"
+        "title": "Commerce Department adds dozens of foreign companies to blacklist",
+        "source": "Axios",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5"
       }
     ]
   },
