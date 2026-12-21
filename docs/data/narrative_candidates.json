@@ -3,8 +3,8 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 4,
-    "last_seen": "2026-12-20",
+    "days_seen": 5,
+    "last_seen": "2026-12-21",
     "why": "통화정책 불확실성이 지속적으로 언급되고 있어 추적 필요.",
     "evidence": [
       {
@@ -19,8 +19,8 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 2,
-    "last_seen": "2026-12-20",
+    "days_seen": 3,
+    "last_seen": "2026-12-21",
     "why": "유럽중앙은행의 금리 인상과 물가 목표 도달 지연 가능성이 주요 외신에서 다뤄짐.",
     "evidence": [
       {
@@ -28,6 +28,28 @@
         "source": "CNBC",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "공공기관및기업개인정보유출사태",
+    "name": "공공기관 및 기업 개인정보 유출 사태",
+    "first_seen": "2026-12-21",
+    "days_seen": 1,
+    "last_seen": "2026-12-21",
+    "why": "산업인력공단과 한수원 등 주요 기관의 해킹으로 인한 개인정보 유출이 잇따르며 보안 리스크가 부각됨.",
+    "evidence": [
+      {
+        "title": "산업인력공단, 외부 공격으로 고객 8만839명 개인정보 유출",
+        "source": "연합뉴스TV",
+        "date": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQ2tBQUJLbzdlV3hLYjllRDlPYXdfY3BCM3lHS09rR1h5Z1RkTnU5XzZqWFcyM3BFWjA5dE16SnFlRlhQMlkxZHJhaUJYMWJQYkdWZ3RkTnE1OFVfRGp1M1NqdzdKcW8?oc=5"
+      },
+      {
+        "title": "한수원, 해킹으로 직원 자료 유출‥\"원전 제어망은 안뚫려\"",
+        "source": "MBC 뉴스",
+        "date": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVEtSU2o5VlYxUHFKMFliTngyM0FLOFdtU0xlZm9VV3Y4QzVtSWVuV3ZhdDNYcllPY0s0Q1p4SWFlWmdZN042aHl4Q25vRXp5WlpKS2NpSGRCSEdzN0xpakFoX0ZUdExuMlNfcEhqR2ozS0V3aVHSAXZBVV95cUxQYlRCQTBfTEdYelI3YTZSeC1jT1kyWjJpWVFjdHZybFJUTGJyU0pDLXU5UlFvVGZzM0dycmxfVWY0bWhiQTFzS2hhdXFKQ0kydGlVMkdrRDNQMWVpWi1rTzNtRTlWd0tlSjYxWWphN3BOSnpBbXRR?oc=5"
       }
     ]
   },
@@ -138,22 +160,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-15",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNHMzem9rbDllSHRwbkY5MVQxdF93ZGJjU2tKVFRUbmh6SEJOR2k2N0c5UjNHMVgxczBHRjFJQ1NmWWtMdDAtMkJEVDR6eWR4RmYwRWMzNGFmQ0FjR0pRaS1RRWtGcUtrMjFGOHR6Ql_SAXRBVV95cUxOZzNtdWNtWE15Q0JUQnRvblFQOGMzbmowMnRiNjBuZGNiVTk2b0VPcG84YTdJUWdKY1pBNWpFVlFNQWsycy1zR3pVRE52dlBieXVLLUhfdWpTZXVITUtfNmdqTHliRlVpM3hSV0Q5djZURUxPTg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "테슬라스페이스x합병설",
-    "name": "테슬라-스페이스X 합병설",
-    "first_seen": "2026-12-04",
-    "days_seen": 3,
-    "last_seen": "2026-12-12",
-    "why": "스페이스X 거래 관련 이슈 및 합병 소문에 대한 일론 머스크의 반응과 주가 영향을 주시합니다.",
-    "evidence": [
-      {
-        "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-        "source": "The Motley Fool",
-        "date": "2026-12-12",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUFBnRVB6QU9UWUhoeXRxdjVjc2JIMTJlTVNQbEFFZkdkSnk1OFBKNDRUWkJYYXViMGhvakp6aV9vTTdEN2tXNUQ0dmZWOXppX3dudzJ3S3R0d2F3cDZ6Q1AzalIwTkdZWkwtX1RFeS1ZN2hDY0FaNEdGZGVqdFpia1Z1azA5d3o0RkgzTVZwNVk4RXAyQmV3THEyNlQ4QmVvME9zMGM5RTJmZkYtSVAteEljZjJXaU9OUVhjaUw4bjFjOWJuOVh3Tk41VndkQVd5TzdSUkdmdDFGblMtQlN2U0t4alVTZmRxM1liUFplWXVVSXBPdW5iMFU4VjFOUHhUeFIxVA?oc=5"
       }
     ]
   }
