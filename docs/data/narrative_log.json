@@ -5452,5 +5452,50 @@
     ],
     "at": "2026-12-21T09:49+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-22",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "spacex-trump-economy-2026",
+    "kind": "new",
+    "name": "스페이스X 및 트럼프 우주 경제",
+    "reason": "스페이스X의 주식 배정 및 트럼프 관련 계좌 이슈가 정치적·경제적 파장을 일으키며 주요 매체에서 다뤄짐.",
+    "status": "rejected",
+    "reject_reason": "새 내러티브는 기사 4개 이상·매체 3곳 이상, 그중 최근 3일 기사 매체 2곳 이상 필요 — 못 미치면 후보로"
+  },
+  {
+    "date": "2026-12-22",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "엔비디아와 앤트로픽 등 AI 관련 기업의 리스크와 변동성이 시장을 주도하는 가운데, 중동발 유가 불안과 일본은행의 금리 인상이 거시경제의 주요 변수로 작용하고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "공공기관 및 기업 개인정보 유출 사태",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향"
+    ],
+    "at": "2026-12-22T11:55+09:00",
+    "trigger": "schedule"
   }
 ]

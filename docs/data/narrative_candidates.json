@@ -3,15 +3,15 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 5,
-    "last_seen": "2026-12-21",
+    "days_seen": 6,
+    "last_seen": "2026-12-22",
     "why": "통화정책 불확실성이 지속적으로 언급되고 있어 추적 필요.",
     "evidence": [
       {
-        "title": "SG \"AI發 크레디트 시장이 결국 연준 정책 좌우\"",
-        "source": "KB Think",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kNVBhcW9nME5fdGVjdHRpalV6VzJrdWZBbFREbVVjOU1sVGxaLVFyeDN0TGhzbENWbjFDUmFSb2p5N3cwSDRIN0h6NWhELW4xSXV6UXRNSkd3QUFhZlZYT2VfWTdxZ3l1MVVjd2NZQlNOUQ?oc=5"
+        "title": "코스피 5,000선 위기와 연준 금리 인상 딜레마",
+        "source": "네이버페이 머니스토리",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ek82TER2b3ZWNVMwMDlCNjlnem1SblA5emtUTnRzRERTWlZaWFNEWkFVR3BQWjlZdV80S3VWOHVLcDh1bkRsZzg1VXVmSlBaa0ZUcTJqQW0zZw?oc=5"
       }
     ]
   },
@@ -19,15 +19,15 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 3,
-    "last_seen": "2026-12-21",
+    "days_seen": 4,
+    "last_seen": "2026-12-22",
     "why": "유럽중앙은행의 금리 인상과 물가 목표 도달 지연 가능성이 주요 외신에서 다뤄짐.",
     "evidence": [
       {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "source": "CNBC",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5"
+        "title": "유럽 세무당국·은행 줄줄이 해킹…ECB “현금 챙겨라”",
+        "source": "KBS 뉴스",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZk4wN0w0Z2hmUVRaQ1RNSXVlcGduSDdrbGI3clJhOFA4ZUJ2dkZfNmtMUDE0U2djbzc2Vm1rcU93OUR5SmswQUtIX1V6ZGVtSGxSdURHNmZ0S00?oc=5"
       }
     ]
   },
@@ -35,21 +35,15 @@
     "key": "공공기관및기업개인정보유출사태",
     "name": "공공기관 및 기업 개인정보 유출 사태",
     "first_seen": "2026-12-21",
-    "days_seen": 1,
-    "last_seen": "2026-12-21",
-    "why": "산업인력공단과 한수원 등 주요 기관의 해킹으로 인한 개인정보 유출이 잇따르며 보안 리스크가 부각됨.",
+    "days_seen": 2,
+    "last_seen": "2026-12-22",
+    "why": "주요 기관의 해킹으로 인한 개인정보 유출이 잇따르며 보안 리스크가 부각됨.",
     "evidence": [
       {
-        "title": "산업인력공단, 외부 공격으로 고객 8만839명 개인정보 유출",
-        "source": "연합뉴스TV",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQ2tBQUJLbzdlV3hLYjllRDlPYXdfY3BCM3lHS09rR1h5Z1RkTnU5XzZqWFcyM3BFWjA5dE16SnFlRlhQMlkxZHJhaUJYMWJQYkdWZ3RkTnE1OFVfRGp1M1NqdzdKcW8?oc=5"
-      },
-      {
-        "title": "한수원, 해킹으로 직원 자료 유출‥\"원전 제어망은 안뚫려\"",
-        "source": "MBC 뉴스",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVEtSU2o5VlYxUHFKMFliTngyM0FLOFdtU0xlZm9VV3Y4QzVtSWVuV3ZhdDNYcllPY0s0Q1p4SWFlWmdZN042aHl4Q25vRXp5WlpKS2NpSGRCSEdzN0xpakFoX0ZUdExuMlNfcEhqR2ozS0V3aVHSAXZBVV95cUxQYlRCQTBfTEdYelI3YTZSeC1jT1kyWjJpWVFjdHZybFJUTGJyU0pDLXU5UlFvVGZzM0dycmxfVWY0bWhiQTFzS2hhdXFKQ0kydGlVMkdrRDNQMWVpWi1rTzNtRTlWd0tlSjYxWWphN3BOSnpBbXRR?oc=5"
+        "title": "\"AI 해킹도 끝까지 추적\"...靑, '해커 무력화 협의체' 발족",
+        "source": "KBC광주방송",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83TTdxZ1hBYlVpT3QxTmxKeTB5eXRyeERMcXFYQnZIeHV0ZHBQaWEwY1hfdVZvdEx2RGhja3ctMmxXXzRmUUpBRkF2U0ZNVU0xOWFTbjMzQTNoeWJYSGN4SnpR?oc=5"
       }
     ]
   },
