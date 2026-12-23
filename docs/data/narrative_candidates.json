@@ -3,15 +3,15 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 6,
-    "last_seen": "2026-12-22",
-    "why": "통화정책 불확실성이 지속적으로 언급되고 있어 추적 필요.",
+    "days_seen": 7,
+    "last_seen": "2026-12-23",
+    "why": "통화정책 불확실성과 소비자신뢰 지표 하락 우려를 지속 관찰합니다.",
     "evidence": [
       {
-        "title": "코스피 5,000선 위기와 연준 금리 인상 딜레마",
-        "source": "네이버페이 머니스토리",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ek82TER2b3ZWNVMwMDlCNjlnem1SblA5emtUTnRzRERTWlZaWFNEWkFVR3BQWjlZdV80S3VWOHVLcDh1bkRsZzg1VXVmSlBaa0ZUcTJqQW0zZw?oc=5"
+        "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
+        "source": "연합인포맥스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FT0VJY2c0eTAyNi1wRXNXTWRMZXVqUG1CSWFMQkcybVFLQTV3bzZUcWhXdEh3VV9YR2U1RjFxS2d1ZnYwU25fbDlmNElRLWJIc3k5OWVYa0pWZjlfMVl1Q09IWUpUTUZ0RERZZ3NEc0M?oc=5"
       }
     ]
   },
@@ -19,15 +19,15 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 4,
-    "last_seen": "2026-12-22",
-    "why": "유럽중앙은행의 금리 인상과 물가 목표 도달 지연 가능성이 주요 외신에서 다뤄짐.",
+    "days_seen": 5,
+    "last_seen": "2026-12-23",
+    "why": "유럽 주요국의 재정적자와 금융권 보안 경고 속 통화정책 향방을 지켜봅니다.",
     "evidence": [
       {
-        "title": "유럽 세무당국·은행 줄줄이 해킹…ECB “현금 챙겨라”",
+        "title": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
         "source": "KBS 뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZk4wN0w0Z2hmUVRaQ1RNSXVlcGduSDdrbGI3clJhOFA4ZUJ2dkZfNmtMUDE0U2djbzc2Vm1rcU93OUR5SmswQUtIX1V6ZGVtSGxSdURHNmZ0S00?oc=5"
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teVRxTVR5bHV2UFU1VXNvQXAxWjNYM0lzRVZJX2ZRaDNjUmpGMWJGeVg0NDhnVzhtM0xzSUlvb1Z1X0dIOVpYZnFGeTNzejVPVHNfWDQxcDlDNGpDWDNFaV9NVkJhQQ?oc=5"
       }
     ]
   },
@@ -35,15 +35,21 @@
     "key": "공공기관및기업개인정보유출사태",
     "name": "공공기관 및 기업 개인정보 유출 사태",
     "first_seen": "2026-12-21",
-    "days_seen": 2,
-    "last_seen": "2026-12-22",
-    "why": "주요 기관의 해킹으로 인한 개인정보 유출이 잇따르며 보안 리스크가 부각됨.",
+    "days_seen": 3,
+    "last_seen": "2026-12-23",
+    "why": "공기업 조달망 보안 및 기업 개인정보 유출 사고 관련 보도가 잇따라 추적합니다.",
     "evidence": [
       {
-        "title": "\"AI 해킹도 끝까지 추적\"...靑, '해커 무력화 협의체' 발족",
-        "source": "KBC광주방송",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83TTdxZ1hBYlVpT3QxTmxKeTB5eXRyeERMcXFYQnZIeHV0ZHBQaWEwY1hfdVZvdEx2RGhja3ctMmxXXzRmUUpBRkF2U0ZNVU0xOWFTbjMzQTNoeWJYSGN4SnpR?oc=5"
+        "title": "한국로렉스, 고객 개인정보 유출…\"피해 발생 가능성 배제 못해\"",
+        "source": "연합뉴스TV",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUWhwcU0wWkctX2lHZ2M4RjliQVBlbTdpSEtZaDM3RUdKdmY5MFRkV2JqZkJiT3dyelA0bDlYUmdvQzBkSl9Nb0lhekFEYjBRXzBwZjhScjlKaEtVemVYV1JoNTk4OGM?oc=5"
+      },
+      {
+        "title": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상",
+        "source": "KBS 뉴스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbFEyMl9iV1k5bE1mZW1pRWZ6RHlLamx0YkJfTUFtZWVvNDkyM1FQaGd6RjFJc0JaQldQaVFEUkk3dTdISEpKNmlxNE5Od2E3dFd6bjdkNVVaSi0yWlgzRnFYTno1Zw?oc=5"
       }
     ]
   },

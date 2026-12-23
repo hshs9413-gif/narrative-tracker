@@ -5497,5 +5497,50 @@
     ],
     "at": "2026-12-22T11:55+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-23",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "us-china-chip-export-controls-2026",
+    "kind": "new",
+    "name": "미국의 대중 반도체 수출 통제 강화",
+    "reason": "미국의 대중 반도체 수출 규제 강화로 반도체 지수가 하락하고 장비업계 실적 악화 우려가 부각되었습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-23",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "미국의 대중 반도체 수출 규제 강화 논의가 구체화되며 관련 자산 시장에 타격을 줘 신규 내러티브로 등록했습니다. 기존 진행 중인 중동 유조선 피격 및 엔비디아·앤트로픽 관련 이슈 등은 지속적인 보도가 이어지고 있어 진행 유지를 판정했습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "공공기관 및 기업 개인정보 유출 사태",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향"
+    ],
+    "at": "2026-12-23T10:49+09:00",
+    "trigger": "schedule"
   }
 ]

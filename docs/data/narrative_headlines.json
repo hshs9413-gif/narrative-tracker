@@ -1,27 +1,33 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": {
     "nvidia-probe-filing-delay-2026": [
       {
-        "title": "젠슨황, ‘중국 스파이’ 여성과 불륜 인정…트럼프 “훌륭한 사람”",
-        "source": "KBS 뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zS2J6Sm9CS0JmZWF2bDNWd3FjLWlCNzdYbzIzUVREQlJhcmFlMnNYSG1UNnJ6dTIyZUtQR3VHWmlTMlZOWnhKQUlPWl9fYl84SEw1bzVSV05yM1U?oc=5"
+        "title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+        "source": "BBC",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5"
       },
       {
-        "title": "젠슨 황 \"더 나은 리더 되도록 쉼 없이 일할 것…'올인'하겠다\"",
-        "source": "연합뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jOV9yaDhJRmVqWjRLYlhFM3lrZVhQWldzeXRQUHRrUkZQMGZoOGkyakNmMHhsNXVrOWZSeFN2ejdIWTFuWnh6OEFDRzJHbTNKQW1XQW1sdmFtSW_SAWBBVV95cUxOa1U1VUJtVTdEaWFNbnFCNDhKNjRsaXU0Rl9DYlJ1MHJMb0FKcVhmRWJjSmdWdjExWmw4bzVzbmR4TmpZLTQyVkFKeDJXSXBIUC1IeXVQMEtPRDcyQzRQVXo?oc=5"
+        "title": "엔비디아가 멈춘 중국 AI칩 시장…삼전닉스에 닥친 새로운 리스크",
+        "source": "매일경제",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDTkpQMmlObk1kV3pVTXZyN25TVVhVdnFCbUJfVE0xUUVybXQzTy1tSlhEUUZRQ3BsTDVxR3NmUFRNYU8zUmkzTGhGcS1UQlVNVnc?oc=5"
       },
       {
-        "title": "엔비디아 이사회 \"젠슨황 복귀 어쩔 수 없었다\"",
+        "title": "’젠슨황 사태’ 엔비디아에 주주 반격…“이사 해임 쉽게“",
         "source": "연합뉴스TV",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44VVhOWlZFdDY1WjBjaS1BQTJhMTVvN1lOc05maGI3NnRsWThQMGFuajBlRlVLSWhFVlA5TmtNRnBFTDduREV3Ym1hazRrdTViaEdUTjhLMU4ycHF6Z2RJUDlIY1R6enc?oc=5"
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVTlGeXBzMFE0OXlJNk1ZVGhocXRnN09WcUdHV0NtN3Y4Qk56YzhNVTViekxpRjk0ZklSbXE4dDdqU1Z4a0xvOUtJTWVGVzRtWXQ1WnZvYkc4RVd6RGNwUnI0UHBFdUU?oc=5"
       }
     ],
     "anthropic-ipo-valuation-2026": [
+      {
+        "title": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
+        "source": "연합뉴스",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwRmt6bDBkakJhbno2YnpfMnRlU053cWdNVHA4djd5c1VLZnBQSHppc1JnU1dTOTM2MWhlc0RHSTBGWVJMX2g0WXdWT3V3Z0o2SnpwWHZFQ0dmV1HSAWBBVV95cUxQcWZnZUE0NVVOa01TTF96OEhKdUJQLVQtdGEwa2k5c2RFQkQ0cGxRV3pnMkpiTmVBaVJXWjNZcmlqZTJjN2RYdUwwOFJPVzRpTnpTNUlBVjcxdWJrS2FleEc?oc=5"
+      },
       {
         "title": "앤트로픽, 클로드 오푸스 5.6·소넷 5.6 동시 공개…코딩 넘어 과학·공간 추론 역량 대폭 강화",
         "source": "인공지능신문",
@@ -29,16 +35,10 @@
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bWM4NEJTTGZmTmFYVmFSVE5wY3NlQ3NUSVZ3RWdlMmJ4RFFqS3ZrR1lsblNvX3JmbkJRQVVBcjZ6WkRDY19hdjFVMmctUWcwaVZYck1xb1JNSGVlVDF4OUFGeWU0WDA?oc=5"
       },
       {
-        "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
-        "source": "연합뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DNGNjV1FTRVJ1NWlia2JFdlRIS3R3WkpzVDl0M1l2MnpGdHd1by00c1JsdTgtMXhRcWZUOTBkcEJTbnNDTkJrRl9DSGQ1anl1T01VWUlBclg4RTTSAWBBVV95cUxPVklXSk9SVmEyZjcyellRUFllVk92b3pPT1NxbVhFNzJlX1doWHh2QmNNTFdOXzdsSVl6MTA3VHkzbV8zNzFEZjZSSXVaaGdpREtyRy1Ub242R1ktSWxvTXQ?oc=5"
-      },
-      {
-        "title": "앤트로픽, 클로드 오퍼스·소넷 5.6 출시…코딩·공간지능 강화",
+        "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
         "source": "전자신문",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LU1RvUWhZSmUxR1NJa0RPeTJMeFlud0VMaDdUalhaUTBZWENQN3ctUmNaS2FpaVRlcXBXWEhLeUFraFBMbFh3Ynl6WXBqQQ?oc=5"
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GY0RoYU5JeGhPbnpLUWFUcVJhblR2eVg4ZXU0eGdkbEUzRkRscWd5MERDSDFHeXg3RkRrT0tCVndsc3ZQSTNOQlE4dk5EZw?oc=5"
       }
     ],
     "corporate-credit-stress-2026": [
@@ -63,45 +63,51 @@
     ],
     "alaska-lng-trade-2026": [
       {
-        "title": "김정관 \"알래스카 LNG, 상업적 합리성 충족하도록 미국과 협의 중\"",
-        "source": "MBC 뉴스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR3J0N1VCenF6VEVIQ1hGbnhHV25hUlJUdUxoV3VvM1B4MUpYanhOZ2E0b0tFTUFad3VxYVB3WHFDaXpMenktX1NYM18tT0I2NUxpOXpzckl0NzdERGp6cDh0LTE2ZU9maWd1Z2lOejd3TTB5UnfSAXZBVV95cUxOaThkb2pBd09LLS1xYW5mWi1MeDl2TzRxdzFKSTJFb0ZvdzNhel9OYThYVUZFNWIyUGZoNUk0Z0VPYVMtdzcxT0JQaUpFal95U2ppYWxCUkUwYWlxeENVeGE4ckZWZ0dBQUxJZ0VaVFFkamNURlZB?oc=5"
-      },
-      {
         "title": "산업장관 \"알래스카 LNG, 상업적합리성 충족하도록 미국과 협의\"",
         "source": "연합뉴스",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2V0dINWFuV1RZalFsZmNUZ2lnZVVZNktVNkNSRUpmbmFLRFEyOGVTZ1BwZ3JIdkVCNmdGUUZaX2xVeEg3cGpCcWo4TUswOFJSaGtGczYxQThqdWvSAWBBVV95cUxQSVl0TWpndnoxZnNNektUcHgtOTJZVm94YWhkaGlfLTZxQnBPM19DcWFwS05hSGhlcjlieUlrYlRUbV9teHAzZmNFb0hlRjlLbjRrZjFDMTBPUkJRZFNZRWE?oc=5"
       },
       {
-        "title": "[특징주] 철강주 약세 마감…알래스카 LNG 불확실성에 中 가격 하락(종합)",
-        "source": "연합뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8ySXhCRDl3UjZHaDc0SEJKQ0x3RFRENGJJaktMZkxHVWFjWlVwc0FfaDlSd1FvUFo1NU1YN2RUSWlac2htRWZyY3lkOGxsVHJVUmNXRXNKbk5SS2fSAWBBVV95cUxQZEVjUWd5Rlo1aEx2TjJhdUN2cmhENFJjVWhjOEJqUGZiYXRNYVpQVU1wQ2sxb1JGNDgyRDdic3lzc3diclZjWWlERjY4YmpaOTRvSnFKSGFZUUlhRVk4WGY?oc=5"
+        "title": "김정관 \"알래스카 LNG, 상업적 합리성 충족하도록 미국과 협의 중\"",
+        "source": "MBC 뉴스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR3J0N1VCenF6VEVIQ1hGbnhHV25hUlJUdUxoV3VvM1B4MUpYanhOZ2E0b0tFTUFad3VxYVB3WHFDaXpMenktX1NYM18tT0I2NUxpOXpzckl0NzdERGp6cDh0LTE2ZU9maWd1Z2lOejd3TTB5UnfSAXZBVV95cUxOaThkb2pBd09LLS1xYW5mWi1MeDl2TzRxdzFKSTJFb0ZvdzNhel9OYThYVUZFNWIyUGZoNUk0Z0VPYVMtdzcxT0JQaUpFal95U2ppYWxCUkUwYWlxeENVeGE4ckZWZ0dBQUxJZ0VaVFFkamNURlZB?oc=5"
+      },
+      {
+        "title": "김정관 “알래스카 LNG 개발, 상업적 합리성 충족할 수 있도록 협의”",
+        "source": "경향신문",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tQjNJYV9DUGtxbnVDNTUzSlZXRVR4b1ViUXJFSHlXZ1ROYy1kUEpCWXZLN2xGX3lmOUludTZUZWJsYWRMUjVnQzVmNWxzQ1dSNW1IZXFFSUdEZ9IBX0FVX3lxTE1oX09RNUNkOWx4UGtLZzRWMDFsb29RZ004ZE1WVjA2YllmdDFBcTV1azlnRXJsZjRxVFByWGFqdUhoWGZyOEV5dGMwOUF5WXZLSWxON1hUR1hGTlE4bjFz?oc=5"
       }
     ],
     "financial-ai-security-2026": [
       {
-        "title": "BofA, AI 해킹 막는 AI보안관제센터 시장 1천110억 달러",
-        "source": "연합인포맥스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44T2oyVllPaFYwaEM1LW9MNUVQUUl2NnpJX1l2Q0NOZEZtZkZCeDFOQnpCeFNZT2YzNVNmSTRCejVfejdBa2R1bDBiMHBMN3Z2ellaaElwMUc3RkszRVhDRTA2UFdoUVN6czh2d2cwaVI?oc=5"
+        "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+        "source": "보안뉴스",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MmJiRFdPNWRsUHY5SDF3eU8wNlltQlZTWXJRZGhOU1lLMGp3UWJZc2ctZlN2enE0Nk00SUdNRjJ0enFrZnpXOW5JQTJDY0E2VjlsVW0tVnk3cnpUTXdqUWtyT09ocnozdTVV?oc=5"
       },
       {
-        "title": "S2W, 한국MS와 `AI 보안` 협력…금융권 취약점 분석 돕는다",
-        "source": "디지털데일리",
+        "title": "S2W, 한국MS와 AI 보안 협력...금융권 보안 허점 막는다",
+        "source": "AI타임스",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMWHdqakRfNjRKcldqdUd4THFVX3c0Y2JDcl9sNmZvcW1GSEN3d1dkbEhwaUJjN1N3YWpXX295blJWcXo2RzM5OVdINEFlRGl4a1pCM0FIVHI4R3Y4aUpubk5Zb00?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xNHZHUUJVVXF6cDdJbldVNjQtODJDd2FzVTA4cFFDeDlNZVNrWFhFNkhCQ21JS2JGNjBueTctOWFGUUVoeE91ZlZnWE9MQXd4WFpWckQtYzR2eGFUTW5mYmxpLW5TN3RWOVE?oc=5"
       },
       {
-        "title": "S2W, 한국마이크로소프트와 에이전틱 AI 보안 협력…금융권 사업 확대",
-        "source": "데일리시큐",
+        "title": "에스투더블유, 마이크로소프트와 에이전틱 AI 보안 협력…금융권 사이버 위협 대응 강화",
+        "source": "인공지능신문",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QclhmU3FWMjFXQ05VN0trRkxZLTZiTDJqY19DRkNKRU9qendlV3RISUx5NTBUaGNBMnVLZDNrZVYyRFJuUU10Wm5RQXFCUEU1RmNNU1ZWQU1JQUE4ckRYSFFvZDNGT1VVSWhZTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqM09ZMEhIWFJLd1ZBTXNhMEtlS21EQ3BfbDBJZDJtLURoRkswMkQ4OHkyenhfckpVcG1aN1NpSXlQbk55ekJXMnQyMXZoUTZ6OFVWbHZhbWFOSTBUejVrT3d3blJHV2s?oc=5"
       }
     ],
     "global-bond-selloff-2026": [
+      {
+        "title": "미 달러화 약보합…英 재정적자 예상 하회에 파운드 강세",
+        "source": "연합인포맥스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5"
+      },
       {
         "title": "루마니아, 재정적자 축소 추진 속 2027년 투자 예산 260억 달러 편성",
         "source": "Investing.com 한국어",
@@ -113,20 +119,14 @@
         "source": "글로벌이코노믹",
         "date": "2026-12-20",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcl83LTBwRHVHSm5XYmljRUNWbXFyVkx2TXFhRXZNN0hES2RMdlFHSTNueGwtTG1iSjhldk9KVlotRTRPSHotSHVYQm5wT2FUdGE1YmtqZXh1Y2w5clI4aWVkSWFEdWthRUQ2VE40WmhFRkt6ckZ0NFg2MXF5UG1OZ0RR?oc=5"
-      },
-      {
-        "title": "[채권-마감] 금리 상승…美 국채 금리 급등·外人 대거 매도",
-        "source": "연합인포맥스",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hZFItXzRsRnNzdmIxU1dERWlaMWVodzRkb0dCOC1UOTVWdGlBVG5UX2tROGhlQjM4M3RYUzJ5WmR2TldTYVYyN3dqN1NHd3d2UDAwS2hQdDdTZm9xcHczeHhPcnU3Zlgxajlaems1SWI?oc=5"
       }
     ],
     "kospi-semis-leverage-2026": [
       {
-        "title": "[개장시황] 코스피, 반도체 수출 규제 강화·美 국채금리 상승 부담에 약세 출발",
-        "source": "뉴스핌",
+        "title": "美 증시 올라도 힘 못받은 코스피…반도체 지수가 더 큰 영향",
+        "source": "한국경제",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jSG5nb1FfdmR3YUJuV3JjTHdXQnVyU25ibzBmY09uRnpYS29DZ3h4S0YxQUNKVlhsREthMnExUi0ySEtTZ2dMdnBBc2Jja1dKVTBsMjZSOFlTYl9n?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UTBqcm85VmxsZmM2RVd0aXAycmhmcU5CY3RhZ0V3NlZSbV9MalgwN2Z1S3VwU2oxTTRQdXBidzUxQThPLWN0S3hIQlFaSEU4Q01ybFVtLVl1UQ?oc=5"
       },
       {
         "title": "[증시 레이더] 코스피, 반도체·자동차주 강세에 2.72% 급등…5,290선 회복",
@@ -135,10 +135,10 @@
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSUVJ6emgxcThMZXBFSEFHVnQ0SFlZN1huUE02dmpQemU4NGNIR3pmT2NFWEpKRktZRnA0cjVOQVRJWHJ0d2U1VlRwOFJTOENzTTFId0NBelZlMDl5OFlQZw?oc=5"
       },
       {
-        "title": "코스피, 반도체·자동차 강세에 장 초반 5200선… 코스닥도 1.62% 올라",
-        "source": "대전일보",
+        "title": "코스피, 반도체 매도세 진정에 5,290선 회복",
+        "source": "데일리굿뉴스",
         "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kMGNTVDNySHNYdmk5bThZcld4eTk4NTRtVEN3bjM1dzVsVi0ybEJVWFZaRzRLYkpDQUpUVlJaU0RZN2NHOHAwbDJUZFFCQndwclowWFEwR0MzT05KcDRWeTcyeTMwOHE0RFdnNVRod9IBc0FVX3lxTE54RXd1cXpYMHVPaTc4cFdUc0Y0aHp3N2hZNXd2c2VMLUZMcG80RXJnRjV4UF9MRjRxcDhvbi1LbmY1VXpyU01PaXFmazF5Wi15TFVSVTdUUUYzRnY1LVdvMnBUSEZNNmlrTmRsVGpnV1REdUU?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eUhuTWRVUTlDNl9XNEtrOG84UWhSMzRya0VCVlpwa09EM0xnNGxjOEk0REhRakRMNHVwemVKZ3lsbzNydkpRYnVyMEp3Y01LZzJPaEtmSU15QnZ3U2E2QUJZUkg3cGRCYXdRctIBcEFVX3lxTFBjRlZlbnpsMk1EMU1rMTBYbW1VN1ZEWHZ5VUxpa1FNeGZZMVMwYnF5SFRERVFkbHlhYURaZ3plbGZnRDJGMXFqb3JFUFlMUnBtdjFhSHY1NXhmVHJZRGRQQUJldGlja2p2ZlpweWRheVY?oc=5"
       }
     ],
     "boj-normalization-2026": [
@@ -163,6 +163,12 @@
     ],
     "us-labor-cooling-2026": [
       {
+        "title": "미국 민간 기업 고용 4,750명 증가...2.6만 명 늘었던 9월보다 크게 둔화",
+        "source": "YTN",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1ajJHazdRdm5HSmpVVUNyWFJoejc5bDFOczF1NHNSWFh1dmxSWk0yWnNNbm5WLVRNcGJvUzZZWWZuQVNyWHp5eU43ZjBKNk1ONEtLYlJJQ0RiOEdHY21mVXBMRVluQ05ObnRUR3Z2Y2x2ZWRHY2c?oc=5"
+      },
+      {
         "title": "해고 대신 신규 채용 줄인다…미국 고용시장에 ’조용한 AI 충격’",
         "source": "연합뉴스TV",
         "date": "2026-12-17",
@@ -171,51 +177,45 @@
     ],
     "iran-war-2026": [
       {
-        "title": "국제 유가, 중동 공습·공급 과잉 전망 속 '요동'",
-        "source": "YTN",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wMktVME51Q1VvbVNJYzcyOHAtOUhCbnRhcG01UVVVVGFfb203akp2RGlMR1BJVl9sSE51eWxJQnE0R2o0NFp2bjVqN3FXSUNzeDBuOVBGLW4wOHpKeGo5Sk5tVXo4Nk5Pd2tPR296M1Z4c2JfRVE?oc=5"
+        "title": "중동 갈등에 유가 상승‥미·이스라엘 정상회담",
+        "source": "MBC 뉴스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jTUNPdXB0RTVvX1AwNnNjZVp4TXpPOTM0QllNWldtRXYxU1FwQkFKMHljQ08ya0NSaU53bld2VFhhQlNYYXpzbHliVzItb0RnN25NWkRKVEs3MjEwdTVEQ0EyQ2FuSG54RlFvVWhLVXBPWUZkZE1DQXpsZ9IBe0FVX3lxTFBJeDVBLUVoallLZ3RzQ1kwWC04c09DX1Exb2RDLVFjaVhVNEJBVVRQOXU1VVM5OGFsX3NybHp0MjJRMWlYRFhLUEVGb3RIWEFaZ3plWU5IUEROWWdkSF9WZWIzOTVlaV9RMWk3bGd5YzVoQjFPSExHdUxWcw?oc=5"
       },
       {
-        "title": "국제유가, 이란·후티 공세에 지난주부터 6% 안팎 상승",
-        "source": "연합뉴스",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGNV9FcWVYajVSUWxIaDI4cHJqaXFkeExYTDlXTjZmUE11eDI2b1FDSHpZTUtyaHZwSVdxZXFSblJUT0c0S19MYVpuY0ZpUnpTWGJVeWpyUEdSbHPSAWBBVV95cUxNOVRIdzRuMFNsRk1UMEJlWFJvM2JlWkExcV9fdXA5T19nNldyUzZWa2lkOF9hUHloNDQ5UkxJN3ZLNFNaUFMzMV8tc25mZHAzY1BTSWVORms5Zm1WR09BRko?oc=5"
+        "title": "IRGC \"호르무즈 해협서 유조선 4척 폭발\"…유가 3%대↑",
+        "source": "연합인포맥스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QR0Y2dzJxV2pMUkVpdGRzU1hLSm03SHFPcllJOThwR2dmNXpub0hyQk85TDJ0MVpGdDBkZUJLNjZyR3FETWNpdTNwdEcwQk1qU2FDMExNWHU3UWNOdW1xOFJfSWJBTmd3MGNFR2VGUnc?oc=5"
       },
       {
-        "title": "[금/유가] 중동 공격 주시하며 유가 상승…美 금리 인상 전망에 금값 3주 만에 최저",
+        "title": "[금/유가] 호르무즈 인근 유조선 공격 격화에 유가 3% 급등...금값 3주래 최저",
         "source": "뉴스핌",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsWTBKUVVNaHc2b25USjhsN19MRFRydFhQb3ktQnQ1RHlHRjlTWGd3Q2xBRGhzcFVUVjZYMUZ5OEdPNkcyU2J3bE5BMGtZOGd5YVhWTFFYWldWam9s?oc=5"
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zMEd3MG1paUlpeVMyZXc5cmxZNXhXaWRWUlBOc0dLR3BqTmhYRWtOaDRGUVlNVHNad3RPTDhSVllSaFVlUHRlTnNyLVBWNmRxdjJKek45M0NmMDk4?oc=5"
       }
     ],
     "ai-valuation-2024": [
       {
-        "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공 목표",
-        "source": "에너지경제신문",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16clIyOVg4cmdvOTJ0dEloSmNiZW5PMnFXZURoeXV5QVRwbEszWUNKRVcxakRxd1dZS3g3enhjUXptRzR6ZmN6VUdtNG5FZlNtTkxNZER2X0JGNkE?oc=5"
+        "title": "AI 버블은 한순간에 무너지지 않는다…1969년 약세장이 보내는 경고",
+        "source": "머니투데이",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54YW4yal9LQi1XUC1GeV8xWGkzYUlKdFNNdy02dnJobkU2NVloVjRySTVnSjlRS1ROWDhscGQxdFR5WHJDendSRVJhNlNPaXBIaDZuQnl5cDU4WXBfTXF0QUstaU4wMWtQ0gFuQVVfeXFMTVlEbE85UUVCWmkta3NZZ0VzU2xOdFNoWXNaUHliQ1BMTFZsR0RXRUhELWNFeGdfS2JtNUQySjRqcWdZajdDVXFXeHRCQktPNDl5eFkxcm5ONlRjeV9nOVNhS1d6Um1HNi0yNmc3a3c?oc=5"
       },
       {
-        "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화",
-        "source": "인공지능신문",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTVZwS0VTZnZwZUtiS2hUX1o0ZF9nMzNEZFZLUDRmeGJjbmxiTkI2cVVOX2RxWmlURl9mdW1heXVweVlObnkyU1lidEtQTm1rVExXMk1YX1A0eWdTSUpJQlQwdEktaUU?oc=5"
-      },
-      {
-        "title": "AI 버블 징후를 보여줄 두 가지 차트",
+        "title": "\"AI 버블 붕괴해도 달러 강세…美 투자자 자금 회수\"",
         "source": "연합인포맥스",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93YU9ERVp2VXJlTjhFczJDclB5bUEtUW1FQ2JtREFqbEdPTENTSUhUbTFKUmhXRmtfSTNvaW5hUC1OT1U0aHUtSmdXNE9iNkYxRjY1V0tJeVNaRnZuRXIxdE5LUlpkZjZYSVpJOWRHdlo?oc=5"
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14eFVLckJFZi0zQjhCb2p6SG11NTc5Y01SZV9Xd1E0QV85VVBOYkpnWVR6UEVhQVdfU05aSnlKZG1keE1xdUI1TFdyN1p3ZkxWSFBQOUgzNWxjdVhOSUhQNmU2bUhmbUhtRDR6dXVqOEE?oc=5"
+      },
+      {
+        "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+        "source": "한국경제",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRHVEdkRBWmp0blN5WVNqSDJjR0xKNWc5N2F2cmdMYnYxcXRGcS1fdlRKV25nZlJjek4zSXdaLUhPb3BYanBtckltQTcxZ2NmWmJDZU9mOTV2QQ?oc=5"
       }
     ],
     "tariff-shock-2025": [
-      {
-        "title": "“수출기업, 美 관세 인상보다 中 공급과잉·기술 추격에 대한 우려 2배 이상”",
-        "source": "철강금속신문",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByTzFsbEtsZ2s4aUdYUkVFNXQxV0tEYmdhZDdFWHk2YUxrbTBOQXg4Z1l6WGJSd2ljQUJGbXIyVTNLVDh5aWpSN3lyOU1XX3RHWDV0ZWhrYk9yU2NmUWladGJkS1p4Sy01RWc?oc=5"
-      },
       {
         "title": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나",
         "source": "위키리크스한국",
@@ -227,6 +227,12 @@
         "source": "매일경제TV",
         "date": "2026-12-19",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS1RDRUtSQzliSUo5X0k5Q1Z1SVJ3dVVFUFo4NWFGb0JBV0hCM3dHbmFTTUtEanRORk91NzJ2RlR0VUlVRWZCY1ZvbFpTNG5vZ0NqNGV1Y1liY3A3UlhOd09FWWJwTkk?oc=5"
+      },
+      {
+        "title": "미국 정부, 중소 수입업체에도 ‘트럼프 상호관세’ 환급…대상 확대",
+        "source": "헤럴드경제",
+        "date": "2026-12-19",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QMVBnSTJIQ1dQOGxHU3lXSFdKOENVandGcERRcWxBbGIxSkFScjZ0MTNxUllMYk5xZjdzWEcyM3RRbGp0ZXlneUNENkFlenpURHZoRTRn?oc=5"
       }
     ]
   }
