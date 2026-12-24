@@ -3,15 +3,21 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 7,
-    "last_seen": "2026-12-23",
-    "why": "통화정책 불확실성과 소비자신뢰 지표 하락 우려를 지속 관찰합니다.",
+    "days_seen": 8,
+    "last_seen": "2026-12-24",
+    "why": "미국 11월 PCE 물가가 3.8% 상승하며 물가 압력이 지속됨에 따라 통화정책 불확실성을 관찰합니다.",
     "evidence": [
       {
-        "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
-        "source": "연합인포맥스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FT0VJY2c0eTAyNi1wRXNXTWRMZXVqUG1CSWFMQkcybVFLQTV3bzZUcWhXdEh3VV9YR2U1RjFxS2d1ZnYwU25fbDlmNElRLWJIc3k5OWVYa0pWZjlfMVl1Q09IWUpUTUZ0RERZZ3NEc0M?oc=5"
+        "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고",
+        "source": "한국무역협회-KITA.NET",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZk85YkZjNG5penFfcWJoRXg0TWp0ZjNNVDJVNEx2c0dzc3h1ZGkyUTdJUURrVlRxbGVST05paXVLWTJPb3lmWDI5ZlB4X3ZEamt4U3dGS1JhNWZjN3lpaWNMSk5MTU5pQ1JMWXdTZERCSS1uVW8yaVN2RmpGNV9xWXFLa2JiWlFFTnphMDE3VVdPMXlibENlOWhKN0RoMjhoMzF4eTVMV29WamdmbmJaS3B3ZE9wZ3Y4VW9VcktOcXVWdFprR2N5RnNNeTZmQWhlQ1lPYkJR?oc=5"
+      },
+      {
+        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+        "source": "Reuters",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5"
       }
     ]
   },
@@ -19,15 +25,15 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 5,
-    "last_seen": "2026-12-23",
-    "why": "유럽 주요국의 재정적자와 금융권 보안 경고 속 통화정책 향방을 지켜봅니다.",
+    "days_seen": 6,
+    "last_seen": "2026-12-24",
+    "why": "유럽 주요국의 재정적자와 통화정책 기조가 금융시장에 미치는 영향을 지속해서 관찰합니다.",
     "evidence": [
       {
-        "title": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
-        "source": "KBS 뉴스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8teVRxTVR5bHV2UFU1VXNvQXAxWjNYM0lzRVZJX2ZRaDNjUmpGMWJGeVg0NDhnVzhtM0xzSUlvb1Z1X0dIOVpYZnFGeTNzejVPVHNfWDQxcDlDNGpDWDNFaV9NVkJhQQ?oc=5"
+        "title": "미 국채 금리 1주일 만에 최고…연준 강경 기조·ECB 인상에 인플레 우려",
+        "source": "Investing.com 한국어",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5meWdZbkU1OGdLV29WRTZaUHk2allUOUtfdnl3OXJKQUo3ZVpWVVNJRGZINmRKY1VaZl9iM0gwTHF5RzFhVXY2YUppbk96T0lwYzIwYjVMMEhlRXl4cktybW5nTXFyRXM?oc=5"
       }
     ]
   },
@@ -35,21 +41,15 @@
     "key": "공공기관및기업개인정보유출사태",
     "name": "공공기관 및 기업 개인정보 유출 사태",
     "first_seen": "2026-12-21",
-    "days_seen": 3,
-    "last_seen": "2026-12-23",
-    "why": "공기업 조달망 보안 및 기업 개인정보 유출 사고 관련 보도가 잇따라 추적합니다.",
+    "days_seen": 4,
+    "last_seen": "2026-12-24",
+    "why": "한국전력의 비공개 군사정보 유출 보도 등 기관 및 기업의 사이버 침해 여파를 추적합니다.",
     "evidence": [
       {
-        "title": "한국로렉스, 고객 개인정보 유출…\"피해 발생 가능성 배제 못해\"",
-        "source": "연합뉴스TV",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mUWhwcU0wWkctX2lHZ2M4RjliQVBlbTdpSEtZaDM3RUdKdmY5MFRkV2JqZkJiT3dyelA0bDlYUmdvQzBkSl9Nb0lhekFEYjBRXzBwZjhScjlKaEtVemVYV1JoNTk4OGM?oc=5"
-      },
-      {
-        "title": "[단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상",
-        "source": "KBS 뉴스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IbFEyMl9iV1k5bE1mZW1pRWZ6RHlLamx0YkJfTUFtZWVvNDkyM1FQaGd6RjFJc0JaQldQaVFEUkk3dTdISEpKNmlxNE5Od2E3dFd6bjdkNVVaSi0yWlgzRnFYTno1Zw?oc=5"
+        "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
+        "source": "MBC 뉴스",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RNnNCVU13amZEdkJMcENIYWhrT3duX0lxTWRWdGE2OTdaQWRxSENPaG9Dd0VpTF85dWZmLWJfRHZuUkhOUE1ObldwU0tvMTIwdUxsOUloTVpqY05lUzRMVjdVd1YtcXdCMGpqNy1UWUJXbDgyTmfSAXZBVV95cUxPcGs4cmpncFNGSlROWDBKOTB6UDI3VWVCZ0EweHAwUzdUbjEtRFgtS0FPVlhva3V0ZmxuUnVVZ0FQQ3dGUGZNVkh1QWIzX1ZqUmM1bEtWYkdTSUtEc0p2aFVGOE1EbllMU2NzZGtGblhvUVhVYWJn?oc=5"
       }
     ]
   },
