@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:51:48.987492+00:00",
+  "generated_at": "2026-12-25T03:06:19.627730+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -40,8 +40,8 @@
     "label": "고변동",
     "level_index": 2,
     "rv20": 43.9,
-    "as_of": "2026-12-23",
-    "value": 5223.44
+    "as_of": "2026-12-24",
+    "value": 5246.43
   },
   "cross_check": {
     "nfci": {
