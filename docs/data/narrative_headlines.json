@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": {
     "nvidia-probe-filing-delay-2026": [
+      {
+        "title": "엔비디아의 33년 깐부... AI칩 中 밀수출 통로였다",
+        "source": "조선일보",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZGhNS2dWTkhpWW1CeFVzOTQ1WFNRUHoyYW9LRThQQ181RHBIREM0QkpkODAtZGhERFM5MFU1Wlpidk9HSWlEN1MwWnI0MGtaT2xrY1NWM2syeGVCMXFGTkJaUjVYNFdnck56RklDeVd2QVJDMEoxa0R1SDFFUWtoUG9odw?oc=5"
+      },
       {
         "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
         "source": "연합뉴스",
@@ -13,12 +19,6 @@
         "source": "매일경제",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5"
-      },
-      {
-        "title": "젠슨 황도 추적 어렵다던 엔비디아 칩…美 26세가 中 사용 정황 찾아",
-        "source": "이데일리",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYTFqc04wdjZTcnNDSDZGakVZUkNhLUdPVlp3Ri1sVm1uVWZIanJpN1BXd1VFaFRVVEFoeHJhWUptd0VaR25PaXVZemozMW5Cal8yOXFOY3VpM0N3MUNSTG1lNGd0NkJzZFNZbnc2THUzaVpRNVotYnVZQzhWUXlfNA?oc=5"
       }
     ],
     "anthropic-ipo-valuation-2026": [
@@ -69,16 +69,36 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EU2wxUzBSNVdNRDBFb1BrRDRFRHdoSW1XWlMwWFJYQ0dEUWpIX3dOSUxCWnhVMWVaUkdyQWl5OWFLeVF6VDBBRVpMZm9FMW93RjdMT3NoaVIxVTg?oc=5"
       },
       {
+        "title": "성남시, 재산세 감면 조례안 재추진…28일 원포인트 임시회서 처리 주목",
+        "source": "경기일보",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jeGxmb0VTWnJjM3Y2bjl1NS1CbE9GTDZlWlFvSl96NkRiRVkyR2tJZHFvcGtZcUJuaWdjbTh5UDRwekhObTdQWVRjNzdOMjczaEFqRng1UHhFRTQ?oc=5"
+      },
+      {
         "title": "산업장관 \"알래스카 LNG, 상업적합리성 충족하도록 미국과 협의\"",
         "source": "연합뉴스",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2V0dINWFuV1RZalFsZmNUZ2lnZVVZNktVNkNSRUpmbmFLRFEyOGVTZ1BwZ3JIdkVCNmdGUUZaX2xVeEg3cGpCcWo4TUswOFJSaGtGczYxQThqdWvSAWBBVV95cUxQSVl0TWpndnoxZnNNektUcHgtOTJZVm94YWhkaGlfLTZxQnBPM19DcWFwS05hSGhlcjlieUlrYlRUbV9teHAzZmNFb0hlRjlLbjRrZjFDMTBPUkJRZFNZRWE?oc=5"
+      }
+    ],
+    "financial-ai-security-2026": [
+      {
+        "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의약품 공급망 지킨다",
+        "source": "전자신문",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43c09wWkN4UEdnalllQjFOYk5FcUlzQ2lsLWNBamlCWndMOG9waEJaQ3daa040M3I3MnhwbjlQaUx5RUUwdWFsRnZXbWNpUQ?oc=5"
       },
       {
-        "title": "김정관 \"알래스카 LNG, 상업적 합리성 충족하도록 미국과 협의 중\"",
+        "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
         "source": "MBC 뉴스",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mR3J0N1VCenF6VEVIQ1hGbnhHV25hUlJUdUxoV3VvM1B4MUpYanhOZ2E0b0tFTUFad3VxYVB3WHFDaXpMenktX1NYM18tT0I2NUxpOXpzckl0NzdERGp6cDh0LTE2ZU9maWd1Z2lOejd3TTB5UnfSAXZBVV95cUxOaThkb2pBd09LLS1xYW5mWi1MeDl2TzRxdzFKSTJFb0ZvdzNhel9OYThYVUZFNWIyUGZoNUk0Z0VPYVMtdzcxT0JQaUpFal95U2ppYWxCUkUwYWlxeENVeGE4ckZWZ0dBQUxJZ0VaVFFkamNURlZB?oc=5"
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMcXJGMi1mOFo0Z1Q1enVPUU5yNEZEb1VpMmM2b3RhMy1BTW4zSXk2bU5sWk4tZUF5MV9tQ0l3eldxT1lkcjZoUWV4N2YxMDF1SFhZQktCMVUycjVxSjVMSE9ydUZDNWhjZUd3S2ZUb0gwSnhYUERDQXpn0gF6QVVfeXFMTVFtTERNMktTYVpUV3o2SEgzc1hZdlZWRDRpTWdDQy1XOWtJanJPYVdLR29FQ0dJUU1Oa056V1dTdXdJWTRSRmctUGE4WWtCZ3Rrb1I2a2owNE4tTkozUnNiSVFlZThTUEtmUGRoYjRlb2xSaFFBSl9Ka1E?oc=5"
+      },
+      {
+        "title": "4대 금융지주 연말 조직개편…포용금융·AI 보안 강화",
+        "source": "전자신문",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ta2wwZ29JTFB5WXBfLWlCbFhvTmtQQlZSbG1McUNOU2c3NVB1TFozMS1hVlM0cGxLNGV3dHNlRmM3MUxLY3dyVHNvVkpvZw?oc=5"
       }
     ],
     "global-bond-selloff-2026": [
@@ -103,22 +123,22 @@
     ],
     "kospi-semis-leverage-2026": [
       {
-        "title": "예탁금 5조 빠졌는데 빚투는 13일째 증가…산타랠리 기대 속 수급 경고등",
-        "source": "이투데이",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tUzRaX0JOZFFfbnpzbXFYVFM0X2h3R2xFXy1nSG5yTkZTSUpWUDd0ZzF2LUItZEFzWktWVzQzNERtLTJsOW9iN3o0Qm5XaDV4TzRuag?oc=5"
+        "title": "’빚투’ 다시 늘어나나…신용융자 잔고 15거래일 연속 증가",
+        "source": "연합뉴스TV",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VTDJ3YTlqd0VjbjZnc0VXTGZnTHJzUjk1TUszMElzZFd4NW9GbkhnZ3lQemxWdXJCLXV4VEI1OHJJUlNIRWQ3LTVsdFFnSWdvT3FlcHVOVEhxWVV0eXJLTXhWTno3ZTg?oc=5"
       },
       {
-        "title": "[AI MY 증시전망] 코스피, 반도체 수출 규제 완화 기대에 강세 전망",
-        "source": "뉴스핌",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMnB0ZWgzTTdZTGdwem5NcHV2NXEzTk1HTnBXWEJjLVNyMjJPY1Zyc0pTTE9lNk9scWZkd1JDQnVldXJybXZCRURVeFJNak5GNU1QdW5wX01IaFlE?oc=5"
+        "title": "다시 고개 드는 ‘빚투’…신용융자 잔고 15거래일 연속 증가",
+        "source": "서울경제TV",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOR1UzWjNXVkR0SWdaQ01kUTN3azVONGpqOUtjbXN4ZmQzMzBfeEFiOHpkMUNnWlg2cmhVT1hNS3Buc3JPNEliNFk0UG5fZXBMUHNXODg5RnZQMTBSR3ZTdlhWSmU?oc=5"
       },
       {
-        "title": "[속보]코스피, 반도체株 혼조에도 순환매에 5200선 회복",
-        "source": "이데일리",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHpJTERsU1dyY1NnYk02bzNMYVRNVkVBa1EtcEQ2QVhOVzVBajZoZkJmTlRRdkVUU2JmTFRHaGp2VG5feTZldE94YjRUbjFyN2NlWjFIc2FIa1VtUExmTzBTNmo3YU5QVVJSc2NaZTh6OWQ4bFhZMEdxQmtJTWFYeA?oc=5"
+        "title": "\"결혼자금 날리고 빚만 1억\"…29세 예비신부 울린 '빚투'",
+        "source": "한국경제",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByLXhsQXphVkc4SXR6TWdpck5HU3d6MHpuVndiQXIzZExhS2FXOWdJMlNwTW16eUk5VWRwU3Z6c2RMbUNJbEdZMUV0N2xCc2Q5a0R6VDV5M2ZkZw?oc=5"
       }
     ],
     "boj-normalization-2026": [
@@ -129,16 +149,16 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42eVVrSWdremRONjVsTnBGXzUxakFjWlUzaVRlaERyNDh0MV83eDdzNTZ6b2Z0OHJqeHVlZVE5UjZGQlhSUE51NWZra3RDZUJHRzJpb1pHX040WkJ6WDZGbWEySmJkbXBkRktVODhXd2NkbnM?oc=5"
       },
       {
+        "title": "연준 금리 인상 기대 견조한 가운데 일본 엔화 강세",
+        "source": "www.tmgm.com",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGQ3QnlQNDJRMzVEd21aZURLN2hmaUZkcnVNNGxfTjB6d05fTnB1RmFQdVVOeGJRalpqQXMwNXdmYmZWcjc1VG1XOU1tU3VKbGhvMHZybXFOWmlnNy1WVC1ZbWRFZTVJc1psYkRzRmsxM0JQVzRSM19PTjJ4UXdVU2t3V0oxRldJbVljZzI2UDNxME5lMDhaN0cxUWNWZkg1RVI2aWlmWG9lTkRFYWpzSHpyR0dORXhkd1BtRjdVT1lxbjB0UzlOQzB3?oc=5"
+      },
+      {
         "title": "ING \"BOJ 매파적 금리 인상에도 엔화 강세 제한적…164~165엔 가능성\"",
         "source": "연합인포맥스",
         "date": "2026-12-21",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92N0U5dFVTMjNvMVlqNWN3Q2Y1MlJPUG0weDVjYXczMno2cVdjM3ZsRzdYemhNeVVSYTY2SGlNUTB4UTZ1enY4MkpKMHN3cVpob0xIQ055WW5ITTItNGtqZVMyMHpYV0FGMUMzcDJzNnY?oc=5"
-      },
-      {
-        "title": "일본 금리 인상, 엔화 강세를 이끌기엔 역부족",
-        "source": "IDNFinancials",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRVA2OExHX1BNYUdrb0NyYkNZNmpiU1NSaWJUTkxRZ2k0UGNOY25talNVelJFQVpoTmtkSm5xMFVWX29oTkFyNVIxZDc0QUZwNEI0eTBoLVpEb2t3QnMxUjRyUTgycGpWT3d1dnExMG9VSDNManBmS0pjZHAtSWx2Q2NGXy0tRzgyRUVQeTY0UVVHNmtlbDk2Z3I4dU9sWkJDX01xa183QVkyVFJuTy1pTFBBc2Q1eHp0NzEtTDh3czVKdEw4RExVRThSa0Vrd2loODYyOXBNNmZ5dWhtSHYxeFFuVkxpQmE0VE5hWGlvbXAwZW1kTFRYZ2RYb0JUQi10TTVuN0hHdS1GMVVmOW9naGdfVXdSSGE5eWhaRHZLazhBNVNvZm5JcUI2aV9JZVFncW5iOW5Ycw?oc=5"
       }
     ],
     "us-labor-cooling-2026": [
@@ -215,10 +235,10 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
       },
       {
-        "title": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나",
-        "source": "위키리크스한국",
+        "title": "트럼프가 콕 집은 대미 무역흑자…관세 인상·대미 투자 압박으로 번지나",
+        "source": "공감신문",
         "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIN3hNT3owQVlwckdqaVZibGxXVG5kc2J5aGN4VW1yajl2cDU4MVZ0LXJaVjZjNTFyX0l1V1VnUmcxbERBbUl3bTkxVXBGMl84eFhFaVZNUnp3OHFxc3pQYThZVHp6TDJqZGlKSlZxQ2g?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1dEtEU1J3R2trQkxHSzVBNkpvMWhOblRxLWIyTzAwVGh5Q0VnTHVKSFAwU3Vvdk1iUG5JWGI1VzNndGFFTDdESHdqMmVoc1oyTnE3dHBHbnVSRndhNW1rcjZ4TXRSdVlK?oc=5"
       }
     ]
   }

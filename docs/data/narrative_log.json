@@ -5621,5 +5621,39 @@
     ],
     "at": "2026-12-25T10:51+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-26",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "미중 무역 휴전 6개월 연장으로 관세 우려가 완화된 가운데, 엔비디아 밀수출 의혹과 국내 클라우드 해킹 사고, 국내 증시의 빚투 증가 등 기존 거시 및 기술 분야 내러티브들이 진행 상태를 유지하고 있습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "공공기관 및 기업 개인정보 유출 사태",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹",
+      "미국의 중국 AI 칩 우회 수출 규제",
+      "한국은행 기준금리 인상 및 경제 전망 상향"
+    ],
+    "at": "2026-12-26T10:48+09:00",
+    "trigger": "schedule"
   }
 ]

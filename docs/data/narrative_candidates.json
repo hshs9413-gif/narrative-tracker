@@ -3,15 +3,31 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 9,
-    "last_seen": "2026-12-25",
-    "why": "통화정책 및 금리 전망에 대한 금융시장의 관심이 계속되고 있음.",
+    "days_seen": 10,
+    "last_seen": "2026-12-26",
+    "why": "미 국채 금리의 5%대 재진입 속 통화정책 향방과 시장 영향에 대한 관찰을 지속합니다.",
     "evidence": [
       {
-        "title": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\"",
-        "source": "머니투데이",
+        "title": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나",
+        "source": "오피니언뉴스",
         "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQm53ODM4clF2dzFvU0hBY25fSU1WV1oyTTdha0l0RmM5UG1ZUnRaV0QzMjQ1cU4tWEptbnRRYkFQNktXekQ5cWhCOFFKTk00b2Fra0h0U21WcnlqdVFreHJjZzd0WG1GR3Jvek5SOXNodw?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "ecb기준금리인상및인플레이션지연우려",
+    "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
+    "first_seen": "2026-12-18",
+    "days_seen": 7,
+    "last_seen": "2026-12-26",
+    "why": "유럽 재정 상황과 글로벌 국채금리 연동에 따른 통화정책 기조 영향을 추적합니다.",
+    "evidence": [
+      {
+        "title": "미 달러화 약보합…英 재정적자 예상 하회에 파운드 강세",
+        "source": "연합인포맥스",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5"
       }
     ]
   },
@@ -19,15 +35,21 @@
     "key": "공공기관및기업개인정보유출사태",
     "name": "공공기관 및 기업 개인정보 유출 사태",
     "first_seen": "2026-12-21",
-    "days_seen": 5,
-    "last_seen": "2026-12-25",
-    "why": "글로벌 사이버 공격 및 침해 우려에 대한 관찰을 지속함.",
+    "days_seen": 6,
+    "last_seen": "2026-12-26",
+    "why": "네이버클라우드 해킹 사건 보도 등 사이버 침해 및 개인정보 유출 우려 보도가 이어지고 있습니다.",
     "evidence": [
       {
-        "title": "세계 곳곳 사이버 공격에 은행·마트 마비… \"집에 비상용 현금 보관하라\"",
-        "source": "조선일보",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmtWcUJJOTBLWWJRQTd4UVg5b3ZYOXdBTDJ2T2JBWm5tRmpGaG9vUWxJVDFIRzJjZGkxYlNveF8tOE1sMHVGWGRSN0JPQWxMdjR1a2FVUEctNVI2RzltZWFIX2FWLThyTXc2VDRSSDRvNFYxMTVmQVowcHd6NlVSWVBWMWlOaVg0NTNWUG9QRldfaE1TNkM4cjlhQkRuQQ?oc=5"
+        "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
+        "source": "경향신문",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SUElrTVR4VzVmdWlpZmZySTV6Vm9TSEYwMHZfNXp5MWpTQ3JLelZ0MVVKdmlHOXhlaF9vcHpqNmF6VzQwTFRQZkNHbHJyZ3dFM1hzTlJ2a3ByUdIBX0FVX3lxTFA0VHM1SGhib05UMWI1U3BsTTN2ZE1TbGdyZDFERTM2WGd2cE5VOHNJOExyYnVJbUxrMnk5cmFlcFdJUUc5bVktQUR5UTNlUVZaSWNQT2IzbDk4Rk1kdXRV?oc=5"
+      },
+      {
+        "title": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나",
+        "source": "연합인포맥스",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5"
       }
     ]
   },
@@ -50,22 +72,6 @@
         "source": "와이드경제",
         "date": "2026-12-23",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ecb기준금리인상및인플레이션지연우려",
-    "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
-    "first_seen": "2026-12-18",
-    "days_seen": 6,
-    "last_seen": "2026-12-24",
-    "why": "유럽 주요국의 재정적자와 통화정책 기조가 금융시장에 미치는 영향을 지속해서 관찰합니다.",
-    "evidence": [
-      {
-        "title": "미 국채 금리 1주일 만에 최고…연준 강경 기조·ECB 인상에 인플레 우려",
-        "source": "Investing.com 한국어",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5meWdZbkU1OGdLV29WRTZaUHk2allUOUtfdnl3OXJKQUo3ZVpWVVNJRGZINmRKY1VaZl9iM0gwTHF5RzFhVXY2YUppbk96T0lwYzIwYjVMMEhlRXl4cktybW5nTXFyRXM?oc=5"
       }
     ]
   },
