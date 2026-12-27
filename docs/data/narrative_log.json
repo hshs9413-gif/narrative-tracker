@@ -5655,5 +5655,68 @@
     ],
     "at": "2026-12-26T10:48+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-27",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "financial-ai-security-2026",
+    "kind": "update",
+    "verdict": "up",
+    "reason": "네이버클라우드 및 금융권 대상 사이버 공격과 개인정보 유출 사고가 잇따르며 보안 리스크가 고조되고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "이미 가장 강함"
+  },
+  {
+    "date": "2026-12-27",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "kospi-semis-leverage-2026",
+    "kind": "update",
+    "verdict": "up",
+    "reason": "외국인 매도세에도 불구하고 개인의 빚투가 15거래일 연속 증가하며 시장 변동성 확대 우려가 커지고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "이미 가장 강함"
+  },
+  {
+    "date": "2026-12-27",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "event_id": "us-china-trade-rare-earth-2026",
+    "kind": "new",
+    "name": "미·중 무역갈등 및 희토류 공급망 위기",
+    "reason": "미·중 무역 갈등이 심화되면서 중국의 희토류 수출 통제 가능성이 제기되어 글로벌 공급망 리스크가 부각되고 있습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-27",
+    "by": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "kind": "summary",
+    "status": "info",
+    "reason": "엔비디아 관련 리스크와 AI 보안 위협이 시장의 주요 화두로 떠오른 가운데, 미·중 무역 갈등이 희토류 공급망 문제로 번지며 지정학적 불확실성이 고조되고 있습니다. 코스피 시장에서는 개인의 빚투가 지속되며 변동성 확대에 대한 경계감이 커진 상황입니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "공공기관 및 기업 개인정보 유출 사태",
+      "AI 데이터센터 자금난 및 규제 우려",
+      "금융권 및 인프라 사이버 해킹"
+    ],
+    "at": "2026-12-27T10:10+09:00",
+    "trigger": "schedule"
   }
 ]

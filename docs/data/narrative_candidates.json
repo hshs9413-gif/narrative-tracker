@@ -3,9 +3,9 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 10,
-    "last_seen": "2026-12-26",
-    "why": "미 국채 금리의 5%대 재진입 속 통화정책 향방과 시장 영향에 대한 관찰을 지속합니다.",
+    "days_seen": 11,
+    "last_seen": "2026-12-27",
+    "why": "미 국채 금리의 5%대 재진입에 따른 통화정책 향방에 대한 시장의 관찰이 지속되고 있습니다.",
     "evidence": [
       {
         "title": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나",
@@ -19,15 +19,31 @@
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
-    "days_seen": 7,
-    "last_seen": "2026-12-26",
-    "why": "유럽 재정 상황과 글로벌 국채금리 연동에 따른 통화정책 기조 영향을 추적합니다.",
+    "days_seen": 8,
+    "last_seen": "2026-12-27",
+    "why": "유럽의 재정 상황과 글로벌 국채 금리 연동에 따른 통화정책 기조 변화를 추적 중입니다.",
     "evidence": [
       {
         "title": "미 달러화 약보합…英 재정적자 예상 하회에 파운드 강세",
         "source": "연합인포맥스",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미국의중국산자동차판매금지입법추진",
+    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
+    "first_seen": "2026-12-18",
+    "days_seen": 4,
+    "last_seen": "2026-12-27",
+    "why": "북미 관세 위협과 서방 국가의 중국차 규제 논의가 지속되고 있습니다.",
+    "evidence": [
+      {
+        "title": "미국 이어 영국도 중국차 관세 인상 검토…현대차그룹 반사이익 기대감",
+        "source": "와이드경제",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
       }
     ]
   },
@@ -50,28 +66,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국산자동차판매금지입법추진",
-    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
-    "first_seen": "2026-12-18",
-    "days_seen": 3,
-    "last_seen": "2026-12-25",
-    "why": "북미 관세 위협 및 서방 국가의 중국차 규제 논의를 추적함.",
-    "evidence": [
-      {
-        "title": "새해 벽두 ‘50% 관세’ 위협…북미 자동차 공급망 재편 ‘촉각’",
-        "source": "뉴스토마토",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfU3B0eVVzdW5td1ZjYnlrbk5JRzJHdTFxTUJOemdiZDFCVzVnbWtWTi1LNFBOU1psMWZrTnRNS293Z3VJT2xQWDZDYWdYR0xWSkQ1U1dCd1VzNWJDaXBsRQ?oc=5"
-      },
-      {
-        "title": "미국 이어 영국도 중국차 관세 인상 검토…현대차그룹 반사이익 기대감",
-        "source": "와이드경제",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
       }
     ]
   },
@@ -128,44 +122,6 @@
         "source": "CNBC",
         "date": "2026-12-16",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국ai칩우회수출규제",
-    "name": "미국의 중국 AI 칩 우회 수출 규제",
-    "first_seen": "2026-11-13",
-    "days_seen": 17,
-    "last_seen": "2026-12-16",
-    "why": "엔비디아의 자체 우회 방지책 마련 등 AI 반도체 수출 통제 이슈가 계속 언급되고 있습니다.",
-    "evidence": [
-      {
-        "title": "엔비디아 “中밀반입 방지” AI서버 직접소유 선언…산업계 격변 예고",
-        "source": "매일경제",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkX21QQnJkcGE3ZFllcUMzczk3eFpSOEVmQWVyaXRjbXlDR25XS1M3dWFOa1ZTSDc0ZExFNk1uRVRobzF5S21tbXF4ZGxiQQ?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "한국은행기준금리인상및경제전망상향",
-    "name": "한국은행 기준금리 인상 및 경제 전망 상향",
-    "first_seen": "2026-11-26",
-    "days_seen": 9,
-    "last_seen": "2026-12-16",
-    "why": "금통위 소수의견 발표와 환율 안정 효과 등 한은의 통화정책 여파를 추적합니다.",
-    "evidence": [
-      {
-        "title": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
-        "source": "연합인포맥스",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pQW02a3BkVjVLLVlUSHRWTXEzdTEwZFlKV1JubUh3emJ3R05NMlZpOEMxd1dUVzZWUndyeHFtX2tQSVZ2dmhIb0lhWm9xWW9XYXlnbG9HTVpWbWdlUzdPTnN5WGNHYkVhRkI4NF9nS0k?oc=5"
-      },
-      {
-        "title": "소수의견 금통위원 \"금리인상 방향성 유지…속도는 내수 상황 고려\"",
-        "source": "연합인포맥스",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNHMzem9rbDllSHRwbkY5MVQxdF93ZGJjU2tKVFRUbmh6SEJOR2k2N0c5UjNHMVgxczBHRjFJQ1NmWWtMdDAtMkJEVDR6eWR4RmYwRWMzNGFmQ0FjR0pRaS1RRWtGcUtrMjFGOHR6Ql_SAXRBVV95cUxOZzNtdWNtWE15Q0JUQnRvblFQOGMzbmowMnRiNjBuZGNiVTk2b0VPcG84YTdJUWdKY1pBNWpFVlFNQWsycy1zR3pVRE52dlBieXVLLUhfdWpTZXVITUtfNmdqTHliRlVpM3hSV0Q5djZURUxPTg?oc=5"
       }
     ]
   }
