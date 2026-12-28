@@ -23,16 +23,16 @@
     ],
     "anthropic-ipo-valuation-2026": [
       {
-        "title": "\"中기업들, 美앤트로픽의 中소프트웨어·자료 접근 잇따라 제한\"(종합)",
-        "source": "연합뉴스",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwS0J4QzZRTUNPNnE5WDZVd0lWNjdMUjFiaUY2UVU5MFpyXzRwbkp3bFZRaTkyYm1lbG5wTnVqVlVmOHl0VmVuS0MyX092b0diSEZCMVRsX0UydnfSAWBBVV95cUxQa05DVlVxczJ3OXRfN01lczVZdGxhNEtobFBzcHZ1TjV6YUtDc25CREdRMTh3RHlRRFZ4UFhOSGs3YkgwQjl5amJjNjRTaWNUdGt5X0xQWHRWRHRzY0lSNWo?oc=5"
-      },
-      {
         "title": "앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
         "source": "연합뉴스TV",
         "date": "2026-12-26",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5waFVHeHVYY1JZbUpXcWhzeHVoZE1KNDh3N1VkNWJjZHJiYkh4TkNCQnhpM1NoSDk4cDVhUFNKRkZ3SzhVWWJHQnk1Z0FpbDFuYmpjZWVUUUYxNE5uWkVwNDdWYW9QeU0?oc=5"
+      },
+      {
+        "title": "앤트로픽 주가 상장 후 최고… 공모가보다 89% 올라",
+        "source": "한국일보",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwYVlaNEtvZ2NqNHVOa0F4SHRLeUdtTU8tVDBxNy05a3RRUThNZjUzNVVxU3I1R1RBS0pOdzV4ODhhb1VQZzl5WXFHRlB5Z3hTUUtMSjdLeFlNTGMwVXp5WFlMeXRTLXJzS2w1SjNZVVpBc03SAXNBVV95cUxQMGFZWjRLb2djajR1TmtBeEh0S3lHbU1PLVQwcTctOWt0UVE4TWY1MzVVcVNyNUdUQUtKTnc1eDg4YW9VUGc5eVlxR0ZQeWd4U1FLTEo3S3hZTUxjMFV6eVhZTHl0Uy1yc0tsNUozWVVaQXNN?oc=5"
       },
       {
         "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
@@ -103,12 +103,6 @@
     ],
     "global-bond-selloff-2026": [
       {
-        "title": "2027년 미 국채금리, 분기평균 4.8~5.7% 예상",
-        "source": "브런치",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Gc2NGcENDbG5kd0Fkc3p3ZGFVMW9sVFRaM1lzQUo5MGtPT0l1M1pJaERSVDRvZEdxTjN1QUI2cFJPczVuRFE?oc=5"
-      },
-      {
         "title": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나",
         "source": "오피니언뉴스",
         "date": "2026-12-24",
@@ -119,6 +113,12 @@
         "source": "블록미디어",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5"
+      },
+      {
+        "title": "글로벌 국채금리 급등…외인 이탈·中企 자금난 우려",
+        "source": "이데일리",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmJGdlo4MEk4cm5tRVd6aUFZY2pZXy1fUTgtRi1HT2JPbGpmanV5aDdwcWtEX1FoVkNHdDljUDUwSG8tU2Exc09BNWpPcGVBWnlnYnJuUGh5QmF6NWJBUjJTNy1oR0ljQmNVYmpsQWROVEc5QkU2Y1BhNkNyLVdMWA?oc=5"
       }
     ],
     "kospi-semis-leverage-2026": [
@@ -163,12 +163,6 @@
     ],
     "us-labor-cooling-2026": [
       {
-        "title": "【미 증시 개장 전】 오늘 밤 비농업 고용지표 발표, 금값 4,500달러 육박·비트코인 81,000달러 돌파·룰루레몬 19% 급락",
-        "source": "TradingKey",
-        "date": "2026-12-26",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjNqbERlV0ZVUFJobnVoWW1kYWhSMGVWcFpncmdqY1AxRGpVN3EtU19XNGUyS3J1QXdSSXEtMWZKSjR1Y0N5cExfVXJVVGFja3RlMW10clVQTTB0Nnp6RE84RnpVNElEZVFxcy1SNHJkZzZhZkV0TWVLRGxhWFJXcm90cUYxeTZsVHlyMm1rUHR5NFox?oc=5"
-      },
-      {
         "title": "비농업 고용지수 읽는 법: 발표 일정부터 금리·환율 영향까지",
         "source": "데일리바이트",
         "date": "2026-12-24",
@@ -179,6 +173,12 @@
         "source": "YTN",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1ajJHazdRdm5HSmpVVUNyWFJoejc5bDFOczF1NHNSWFh1dmxSWk0yWnNNbm5WLVRNcGJvUzZZWWZuQVNyWHp5eU43ZjBKNk1ONEtLYlJJQ0RiOEdHY21mVXBMRVluQ05ObnRUR3Z2Y2x2ZWRHY2c?oc=5"
+      },
+      {
+        "title": "미 비농업고용, 10월 증가 예상",
+        "source": "BeInCrypto",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15MFFEYlkyR3VkazhXUU1COWFqNG1WQjUyNkVRY2JmOGxwa3dzZEgwYkNQSm5ZektnUHpKcFp6dmZ6U3FUekJGNG1PWHJRZS1WNG44NnFNb0lHQ2l1NmdPcHhCaTV2Q3ZUYlZxQlc4NWthWWZrakE?oc=5"
       }
     ],
     "iran-war-2026": [
@@ -195,18 +195,18 @@
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUxVdTNNNndvMGhTeE14cVNlRVYycWd5TEo1SUVnUFYzRG9oVGdYM01kb1ZaeW5FX0J1LWhWUGsweV82czNNNHJCWE1qcnpua3FUeUVlODllZW12SVhWMk5uTGpGMkozTmF1cDQyUTJUbmxJY3MzWnUzS2hobmdtNnZ3?oc=5"
       },
       {
-        "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
-        "source": "연합뉴스",
+        "title": "국제 유가, 트럼프의 이란 신중론 속에 혼조",
+        "source": "YTN",
         "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GUzhFTFlydU9DMUtia0pvUFJ4Q2lUa2huRF9hZGpwdllhVC0wVTNzQmZTUTFTUS10NF9pTWhaWnR1NjBNUHpvRFdoSlFJanN3a2F2TFdfQ0Z4a0XSAWBBVV95cUxPdkJkMHJNY3Rudl9zRG9QS1JGckRXWFhucTdtbWcxRjhEN2FfT2pjNzI1UXl3dHZLSk9neTRwbW1BbkNjbDRGaHdQNlZMRTdpSG53bjRBU09odXg4dUEwdzg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42bXAwN1pfcG9NVGNySGRXWkY1Sjgyc2FQMzJDdUtNU0ZUUDlkSVhERmc5OWpQMXREaVg4OUx6MEU5dF9Ya1FNS3ZXN2RRcVl2VXhVODBEUWNINU1vSWJwNUNNZGlKVkFKdElfeHZVX25kWUE0R2c?oc=5"
       }
     ],
     "ai-valuation-2024": [
       {
         "title": "[국제경제 10대 뉴스-②] AI 거품 경고등·젠슨 황 불륜 파문",
-        "source": "KB Think",
+        "source": "연합인포맥스",
         "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xRXVNaVhkWDhjbllPazgyOGZMamFuTkg1VnBnZkhyR0FLZzE1N3laQ1hPRG96M1ZuT2NsMWFscWl2SDEtRWJXZTRHRHJIVVVDTnRhOUVaZ2E3bjhFSzAtMV9FR3NzSVViVTdjQmU4WDVVQQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HbjlCenI4Q2FfaVBEWXRjWmxSaHdsRUkyanByTGl2anNTTHhqV1RoVkxsUXBTbnJTYVplSXdrSGpHWHlibE1zQk5KRjBCNlhpTVg4T1d0SWlvdlZBdXNuejVlbkgtWGNFWWRlVUFFaVg?oc=5"
       },
       {
         "title": "\"내년 美 소비 줄고 증시 출렁인다…AI 거품 꺼지면 韓 반도체도 '휘청'\"",
@@ -222,6 +222,12 @@
       }
     ],
     "tariff-shock-2025": [
+      {
+        "title": "美, 캐나다산 車 50% 관세 인상 시한 임박 … 현대차·기아 반사이익 얻나",
+        "source": "뉴데일리 경제",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fZERENHRBZE5pOG4tNVRib3dWdzBIdE5fczVqUi1laEMxbEQtWGVtaFBmSEt0R2hVTnp4NzBSX2k2OUZKbzJ2bFIwYlVpYlk5RTB0U0pUN2JEdGc5bVFVclNQMURBRjJkTjFhTVcxSnVIVndBZUtPVjdLa9IBgAFBVV95cUxNOWZORFpqSW5QVHRKOGh4SDFxanhiVXRBWW9ndmZGSEJ0NFoyQ0JMVFI4RVhURV9NN3lDaGY4ZDZuYXZ0cDVKN3VUU2pHTzZMcFFXWUk3VDh4RXRBY0VpUHk2RUFPc1p2RVZtOVYwdENiSkxTZ2dvdzBYLVU5cExULQ?oc=5"
+      },
       {
         "title": "미중 무역 휴전 6개월 연장…내년 7월 10일까지 관세 인상 유예",
         "source": "라디오코리아",
