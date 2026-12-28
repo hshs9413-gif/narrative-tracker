@@ -3,15 +3,59 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 11,
-    "last_seen": "2026-12-27",
-    "why": "미 국채 금리의 5%대 재진입에 따른 통화정책 향방에 대한 시장의 관찰이 지속되고 있습니다.",
+    "days_seen": 12,
+    "last_seen": "2026-12-28",
+    "why": "미 국채 금리가 5%대에 머무르면서 연준 통화정책 기조에 대한 시장 관찰이 이어지고 있습니다.",
     "evidence": [
       {
         "title": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나",
         "source": "오피니언뉴스",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQm53ODM4clF2dzFvU0hBY25fSU1WV1oyTTdha0l0RmM5UG1ZUnRaV0QzMjQ1cU4tWEptbnRRYkFQNktXekQ5cWhCOFFKTk00b2Fra0h0U21WcnlqdVFreHJjZzd0WG1GR3Jvek5SOXNodw?oc=5"
+      },
+      {
+        "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등",
+        "source": "블록미디어",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미국의중국산자동차판매금지입법추진",
+    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
+    "first_seen": "2026-12-18",
+    "days_seen": 5,
+    "last_seen": "2026-12-28",
+    "why": "미국과 영국의 중국산 자동차 관세 및 규제 검토에 따른 자동차 업계의 영향이 주목받고 있습니다.",
+    "evidence": [
+      {
+        "title": "미국 이어 영국도 중국차 관세 인상 검토…현대차그룹 반사이익 기대감",
+        "source": "와이드경제",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "트럼프반도체수출통제법서명거부",
+    "name": "트럼프 반도체 수출통제법 서명 거부",
+    "first_seen": "2026-12-28",
+    "days_seen": 1,
+    "last_seen": "2026-12-28",
+    "why": "트럼프가 3차 세계대전 우려를 이유로 중국향 AI 반도체 수출통제법 서명을 거부하여 향후 법안의 발효 향방이 관찰 대상입니다.",
+    "evidence": [
+      {
+        "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
+        "source": "한겨레",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5"
+      },
+      {
+        "title": "Trump won't sign China AI chip bill but will let it become law",
+        "source": "Reuters",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
       }
     ]
   },
@@ -28,22 +72,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국산자동차판매금지입법추진",
-    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
-    "first_seen": "2026-12-18",
-    "days_seen": 4,
-    "last_seen": "2026-12-27",
-    "why": "북미 관세 위협과 서방 국가의 중국차 규제 논의가 지속되고 있습니다.",
-    "evidence": [
-      {
-        "title": "미국 이어 영국도 중국차 관세 인상 검토…현대차그룹 반사이익 기대감",
-        "source": "와이드경제",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kSWdkQnI1QkxSSnNPRFZiS1hZbEJaV3QtcTZYVnduTnVkR3JfcHVGZkFsSkJIdmhBWGdfajF2LU9MeS1NUEw2dnZBQnd0RzhuSy12c2Q4UVdOeml5Tk1oLXA0RFQ0ZGRDTHB1bQ?oc=5"
       }
     ]
   },
@@ -66,62 +94,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "ai데이터센터자금난및규제우려",
-    "name": "AI 데이터센터 자금난 및 규제 우려",
-    "first_seen": "2026-11-24",
-    "days_seen": 10,
-    "last_seen": "2026-12-17",
-    "why": "AI 기업들에 대한 각국의 규제 움직임 및 데이터센터 투자의 금융 리스크 논의를 지켜봅니다.",
-    "evidence": [
-      {
-        "title": "\"AI 데이터센터 투자 광풍, 금융시스템 흔들 뇌관\"",
-        "source": "지디넷코리아",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qV2RaRkk2dVNUTDlPbmFwOXhYNnVFbzFjV20tVDJUUWtyb3Y5ZWRJX0ZfNGNleDlCRkV4OWVwQW5Uekd2Y2c2alFXbVZxb0ZWOUVlRmNn?oc=5"
-      },
-      {
-        "title": "미국 4개주, AI기업에 '고위험AI 중단' 소송‥\"러시안룰렛 멈춰야\"",
-        "source": "MBC 뉴스",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51RE95OE1DSUY5a0VPNEdUZWZpa1Zwc1RvRzFzSkhhelZmdGlaNUR5MG52WWVSRmhTVmJpUnlRU2NXS1RXYy1QSXBPb0Iyb2N5Um92WS0xSW95a2NfdkVKMzRRdnVYOVUzWktXSWhVSlF5SWswSHfSAXZBVV95cUxQMDdHcGJ5OU1WLWtmTHNYMUNXelpHdXR2VUdOU0dEU1AtSEhNcFZ2TVNXMWROTkJnc2lhVEtVSmEyRF9oMkhMalhiWWo2Wk9iV05Tb2RibG80TWtmQUEwZjVpMWRjNFNaUU1Oa0N3aG8wZEtsY2Zn?oc=5"
-      },
-      {
-        "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-        "source": "AP News",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "금융권및인프라사이버해킹",
-    "name": "금융권 및 인프라 사이버 해킹",
-    "first_seen": "2026-11-28",
-    "days_seen": 6,
-    "last_seen": "2026-12-17",
-    "why": "AI 기술을 활용한 사이버 공격 및 정부기관·금융권 침해 우려 보도를 지속 추적합니다.",
-    "evidence": [
-      {
-        "title": "크리스마스 앞두고 텅 빈 호주 슈퍼마켓…\"AI가 해킹 증가시켜\"",
-        "source": "JTBC",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZWDVsakJtM3BvZllQbUdjLVV1bkp3c3hubEtadzgtSVVBT1U2NnpfRlFTOHZkZXl6YnJyYjYtY183Yk1YaV9BU19QdHVZcUNaM3dyYQ?oc=5"
-      },
-      {
-        "title": "Justice Department breached as part of AI-powered hacking wave",
-        "source": "CNBC",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlF2ZEtBSHJDUnVUcWRQR0JsdnVqaWxjeFV5R3NUbk5SVmZBaUwyelBSdFpyVV93ZVNBeU8yYVh6UGVHV3RwLTJKckVoRGFfT0lEMW9fRUFRdnZXZ2VOeElxOGZ0NzhlWFRUT3FLalRhUjRRUVB4WXQxOHpxVmdfSjRNQ1A3YzJaTkM2MW5rOEtwYklLRGJ1SWdPNU5LLTRM?oc=5"
-      },
-      {
-        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "source": "CNBC",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpa2JzUmJaYkVTei1TTlA3dy1QSUdxanRucllWTDlZc3FramVHT0xMR1ZtZTVSY1ZQNVNMYjkyVWRDeGNkamt2TlpqSDVhVk5QeE9xcGQ2MjNUYTByaGo1V25hMVg3WGdMcFZoblRMX1ZjX0XSAXhBVV95cUxPWHBscDRsTk0yN2YtWmU2VHNBd0ZWRUNTd2JIaXB2TFZMeE9sWWlpdzRlS25rZ1p5VzdrZnRtYW1vU3h6cGhLckhEakcySUp6R2liLXlSMWpPSmR4aHUtbFpYNXZaenI4RGk3eXNweENUQ3JXMkV4Ykg?oc=5"
       }
     ]
   }
