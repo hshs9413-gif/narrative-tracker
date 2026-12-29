@@ -3,21 +3,47 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 12,
-    "last_seen": "2026-12-28",
-    "why": "미 국채 금리가 5%대에 머무르면서 연준 통화정책 기조에 대한 시장 관찰이 이어지고 있습니다.",
+    "days_seen": 13,
+    "last_seen": "2026-12-29",
+    "why": "미 국채 10년물 금리가 5% 수준을 유지함에 따라 연준의 통화정책 기조에 대한 관심이 이어지고 있습니다.",
     "evidence": [
       {
-        "title": "5%대 진입한 미 국채 금리...1월 효과 기대할 수 있나",
-        "source": "오피니언뉴스",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQm53ODM4clF2dzFvU0hBY25fSU1WV1oyTTdha0l0RmM5UG1ZUnRaV0QzMjQ1cU4tWEptbnRRYkFQNktXekQ5cWhCOFFKTk00b2Fra0h0U21WcnlqdVFreHJjZzd0WG1GR3Jvek5SOXNodw?oc=5"
-      },
+        "title": "얇은 장세 속 美 금리 상승·다음주 입찰 준비…국고 3년 3.5% 상회",
+        "source": "KB Think",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QXJjTWZWdEs2MXV0b0JOenk4UmdxenBscTlZcm55aVNiVTl5dlpFcjhkOEx6OTRqSDJsRUtqRHlmTm1MUzk5Z0Z5SHZFZHFwU0hVLU13TkZMcVlNM2s5MlA1ZHFMa2N1bFk0OUZuUlphQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "공공기관및기업개인정보유출사태",
+    "name": "공공기관 및 기업 개인정보 유출 사태",
+    "first_seen": "2026-12-21",
+    "days_seen": 7,
+    "last_seen": "2026-12-29",
+    "why": "네이버클라우드 해킹으로 공공기관 200곳이 영향을 받는 등 개인정보 유출 우려 보도가 지속되고 있습니다.",
+    "evidence": [
       {
-        "title": "[뉴욕 금·채권·달러] 미 국채금리 5%대 유지…달러 약세에 금 반등",
-        "source": "블록미디어",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VdWxzVGtVTmRDaGI0NVVILXRrdE04ZkhkYjNtSm9TWnpuODhrMldrNlR5Z1NKRk5rclZZcDV5aUZZbzAyV0tYeklGbmktcUxkWnRaamE2Qjg?oc=5"
+        "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+        "source": "동아일보",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "트럼프반도체수출통제법서명거부",
+    "name": "트럼프 반도체 수출통제법 서명 거부",
+    "first_seen": "2026-12-28",
+    "days_seen": 2,
+    "last_seen": "2026-12-29",
+    "why": "대중 반도체 규제법 관련 트럼프의 법안 수용 및 서명 거부 이슈가 증시 및 국채금리에 영향을 주고 있습니다.",
+    "evidence": [
+      {
+        "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+        "source": "연합인포맥스",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4dF9FVUxVNDdOQzRjVmtfM1c5bnNHTDcyTjJzNlZzUW5tSTJIdFRLMnBUNUEza2xpbVBFRTVicld0WnpCQVp4cFRsT1dFaWFDVTd2Q0NmbEp5U3o3R1gzVlhuVlU1Q3lnVWprS0JLQ28?oc=5"
       }
     ]
   },
@@ -38,28 +64,6 @@
     ]
   },
   {
-    "key": "트럼프반도체수출통제법서명거부",
-    "name": "트럼프 반도체 수출통제법 서명 거부",
-    "first_seen": "2026-12-28",
-    "days_seen": 1,
-    "last_seen": "2026-12-28",
-    "why": "트럼프가 3차 세계대전 우려를 이유로 중국향 AI 반도체 수출통제법 서명을 거부하여 향후 법안의 발효 향방이 관찰 대상입니다.",
-    "evidence": [
-      {
-        "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부",
-        "source": "한겨레",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5"
-      },
-      {
-        "title": "Trump won't sign China AI chip bill but will let it become law",
-        "source": "Reuters",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
-      }
-    ]
-  },
-  {
     "key": "ecb기준금리인상및인플레이션지연우려",
     "name": "ECB 기준금리 인상 및 인플레이션 지연 우려",
     "first_seen": "2026-12-18",
@@ -72,28 +76,6 @@
         "source": "연합인포맥스",
         "date": "2026-12-22",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "공공기관및기업개인정보유출사태",
-    "name": "공공기관 및 기업 개인정보 유출 사태",
-    "first_seen": "2026-12-21",
-    "days_seen": 6,
-    "last_seen": "2026-12-26",
-    "why": "네이버클라우드 해킹 사건 보도 등 사이버 침해 및 개인정보 유출 우려 보도가 이어지고 있습니다.",
-    "evidence": [
-      {
-        "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
-        "source": "경향신문",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SUElrTVR4VzVmdWlpZmZySTV6Vm9TSEYwMHZfNXp5MWpTQ3JLelZ0MVVKdmlHOXhlaF9vcHpqNmF6VzQwTFRQZkNHbHJyZ3dFM1hzTlJ2a3ByUdIBX0FVX3lxTFA0VHM1SGhib05UMWI1U3BsTTN2ZE1TbGdyZDFERTM2WGd2cE5VOHNJOExyYnVJbUxrMnk5cmFlcFdJUUc5bVktQUR5UTNlUVZaSWNQT2IzbDk4Rk1kdXRV?oc=5"
-      },
-      {
-        "title": "\"아직도 털릴 게 남았다\" 개인정보 유출, 왜 반복되나",
-        "source": "연합인포맥스",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVSEV2ZEZFX3doVWliS2NubUdXNUFjc251YkNVVWdRMGNtb1RxakJPNWVkb0F3Zm9ETGt3UThOaXpxeDZIbzF2UDBabHVxMzR5bjU2RWpSRTVhOGtFNk1uTmlPTWFHN2s4QWdZUU1TbkM?oc=5"
       }
     ]
   }
