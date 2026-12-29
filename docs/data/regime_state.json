@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:35:04.476202+00:00",
+  "generated_at": "2026-12-29T22:44:30.871152+00:00",
   "thresholds_locked": false,
   "growth_inflation": {
     "label": "미확인",
@@ -66,13 +66,13 @@
   },
   "report_crosscheck": {
     "wti_front_4w": {
-      "value": 78.71,
+      "value": 78.75,
       "as_of": "2026-12-29",
       "base_value": 86.41,
       "base_date": "2026-12-01",
       "lookback_days": 28,
-      "change": -7.7,
-      "change_pct": -8.91
+      "change": -7.66,
+      "change_pct": -8.86
     },
     "breakeven_3m": {
       "status": "no_data"
