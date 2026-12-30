@@ -3,15 +3,15 @@
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
-    "days_seen": 13,
-    "last_seen": "2026-12-29",
-    "why": "미 국채 10년물 금리가 5% 수준을 유지함에 따라 연준의 통화정책 기조에 대한 관심이 이어지고 있습니다.",
+    "days_seen": 14,
+    "last_seen": "2026-12-30",
+    "why": "미 국채 10년물 금리가 5% 수준을 유지함에 따라 연준 통화정책 기조에 대한 관심이 지속되고 있습니다.",
     "evidence": [
       {
-        "title": "얇은 장세 속 美 금리 상승·다음주 입찰 준비…국고 3년 3.5% 상회",
-        "source": "KB Think",
+        "title": "안전자산 수요 약화·인플레이션 우려에 미 국채금리 수주 만에 최고",
+        "source": "Investing.com 한국어",
         "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QXJjTWZWdEs2MXV0b0JOenk4UmdxenBscTlZcm55aVNiVTl5dlpFcjhkOEx6OTRqSDJsRUtqRHlmTm1MUzk5Z0Z5SHZFZHFwU0hVLU13TkZMcVlNM2s5MlA1ZHFMa2N1bFk0OUZuUlphQQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52dGhtZGxJQ3RwWF92RldoUWpld1ZuV3RXMWg5ZHF6X05hUlJ2cVFTajM3QTQtVGtxRXR2cFRpTER3cXlnSWNhWldxNS1OdXN1MmhUNmhuQ1ZneE00T3hIdHJPUktDZ2s?oc=5"
       }
     ]
   },
@@ -19,15 +19,15 @@
     "key": "공공기관및기업개인정보유출사태",
     "name": "공공기관 및 기업 개인정보 유출 사태",
     "first_seen": "2026-12-21",
-    "days_seen": 7,
-    "last_seen": "2026-12-29",
-    "why": "네이버클라우드 해킹으로 공공기관 200곳이 영향을 받는 등 개인정보 유출 우려 보도가 지속되고 있습니다.",
+    "days_seen": 8,
+    "last_seen": "2026-12-30",
+    "why": "네이버클라우드 및 카카오클라우드 개인정보 유출 관련 보도가 연이어 이어지고 있어 지켜볼 필요가 있습니다.",
     "evidence": [
       {
-        "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
-        "source": "동아일보",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56U3dXWUVWRmRKUFctdE94anhTRWpnSVpMZnUzX3RXRmNNTTJoVWx4V2dZUUpIeDRydWlBenVnaXNzMlNRUjB1RGpzWXBXRHliSGZQMl9rN3g2Q3NoNkdBTFBMYzhqVXdoUHI3T2IzdUlYY2VIclHSAWZBVV95cUxOTjBQMzRiRmdZRi1CQThweW5NMkhsczBDVEFZTjY1YW95TEtpOGViOU03QUM4TUJpMTRxbk84cGFpQ2s4VDAyQU1aYXdlaFJXcGFhZzRybjRFWS1EaVZGd2dYTFJhUlE?oc=5"
+        "title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
+        "source": "MBC 뉴스",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81TFNabWhKam16OWdPWDAwZi1ZVm80MUJMa2tmVGc1ME11R0xXN0c3R0JNT0xGR1FoaXdIc3ZLUUhYYWQyZHJhUm1MRmhWaG1icC1PQUMzZ09saFNSUlRQOFpyV3h3V3ViM3J5WmpkdWpQRnJPamfSAXZBVV95cUxPcnVpdnRpVGVDZzdZallzX0RPdDZPWlF2VkxhMWJNWTRaVjlHUjJ3MXpUQ0MybUJ1QXdNRkVXSGRRdjdSakxnakRRb2xPQlItTmtjODRJVzlrNk9NamdzZkVxWnJ6c3VJMWZlaTkzdGJ5WXVuQTB3?oc=5"
       }
     ]
   },
@@ -35,15 +35,15 @@
     "key": "트럼프반도체수출통제법서명거부",
     "name": "트럼프 반도체 수출통제법 서명 거부",
     "first_seen": "2026-12-28",
-    "days_seen": 2,
-    "last_seen": "2026-12-29",
-    "why": "대중 반도체 규제법 관련 트럼프의 법안 수용 및 서명 거부 이슈가 증시 및 국채금리에 영향을 주고 있습니다.",
+    "days_seen": 3,
+    "last_seen": "2026-12-30",
+    "why": "대중 반도체 규제법 관련 트럼프의 서명 거부 이슈가 증시와 국채금리에 미치는 영향 추이를 지켜볼 필요가 있습니다.",
     "evidence": [
       {
-        "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-        "source": "연합인포맥스",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4dF9FVUxVNDdOQzRjVmtfM1c5bnNHTDcyTjJzNlZzUW5tSTJIdFRLMnBUNUEza2xpbVBFRTVicld0WnpCQVp4cFRsT1dFaWFDVTd2Q0NmbEp5U3o3R1gzVlhuVlU1Q3lnVWprS0JLQ28?oc=5"
+        "title": "뉴욕증시 프리뷰, 美 국채금리 급등에 선물 일제히 하락…반도체주 약세·아이온큐 7%↑",
+        "source": "뉴스핌",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iQVpYOU9qRG80RUtzSFE1X0RHLW1tRW5mUWxUSHB4R3ZzVDMtZnlza2VTU2VwQ0ZKN0p1aXVoaUtXdzBTMmZkZHRNV1hITW5yS2lvS0N5M1VUdC1D?oc=5"
       }
     ]
   },

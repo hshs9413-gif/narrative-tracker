@@ -5780,5 +5780,47 @@
     ],
     "at": "2026-12-29T13:02+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "event_id": "us-cuba-military-strike-2026",
+    "kind": "new",
+    "name": "미국의 쿠바 군사 공습 및 지정학적 긴장 확산",
+    "reason": "미군의 쿠바 공습 이후 국제 유가 변동성이 확대되고 항공주 하락 등 시장 영향이 다수 매체에서 보도되었습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-30",
+    "by": "gemini",
+    "model": "gemini-3.6-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "진행 중인 내러티브들은 주요 매체 보도와 시장 영향을 바탕으로 모두 유지 처리했습니다. 미군의 쿠바 공습 이슈가 유가 및 증시에 영향을 주어 신규 내러티브로 추가되었습니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "공공기관 및 기업 개인정보 유출 사태",
+      "트럼프 반도체 수출통제법 서명 거부",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려"
+    ],
+    "at": "2026-12-30T11:17+09:00",
+    "trigger": "schedule"
   }
 ]
