@@ -5822,5 +5822,47 @@
     ],
     "at": "2026-12-30T11:17+09:00",
     "trigger": "schedule"
+  },
+  {
+    "date": "2026-12-31",
+    "by": "gemini",
+    "model": "gemini-3.5-flash",
+    "event_id": "fed-hawkish-minutes-2026",
+    "kind": "new",
+    "name": "미 연준 매파적 의사록과 금리 인상 우려",
+    "reason": "12월 FOMC 의사록에서 매파적 기조와 추가 금리 인상 가능성이 확인되면서 글로벌 증시가 하락하고 국채금리가 반응했습니다.",
+    "status": "rejected",
+    "reject_reason": "진행 중 내러티브가 이미 12개"
+  },
+  {
+    "date": "2026-12-31",
+    "by": "gemini",
+    "model": "gemini-3.5-flash",
+    "kind": "summary",
+    "status": "info",
+    "reason": "12월 FOMC 의사록 발표로 연준의 매파적 금리 기조가 재확인되어 '미 연준 매파적 의사록과 금리 인상 우려'를 신규 내러티브로 등록했습니다. 기존 진행 중인 주요 기술 및 지정학, 국채금리 관련 내러티브들은 흐름을 유지합니다.",
+    "reviews": {
+      "nvidia-probe-filing-delay-2026": "유지",
+      "anthropic-ipo-valuation-2026": "유지",
+      "corporate-credit-stress-2026": "유지",
+      "alaska-lng-trade-2026": "유지",
+      "financial-ai-security-2026": "유지",
+      "global-bond-selloff-2026": "유지",
+      "kospi-semis-leverage-2026": "유지",
+      "boj-normalization-2026": "유지",
+      "us-labor-cooling-2026": "유지",
+      "iran-war-2026": "유지",
+      "ai-valuation-2024": "유지",
+      "tariff-shock-2025": "유지"
+    },
+    "candidates": [
+      "공공기관 및 기업 개인정보 유출 사태",
+      "미국의 중국산 자동차 판매 금지 입법 추진",
+      "트럼프 반도체 수출통제법 서명 거부",
+      "미 연준 기준금리 인상 및 정책 갈등",
+      "ECB 기준금리 인상 및 인플레이션 지연 우려"
+    ],
+    "at": "2026-12-31T11:02+09:00",
+    "trigger": "schedule"
   }
 ]
