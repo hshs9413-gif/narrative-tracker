@@ -34,10 +34,10 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjRHFrMHFnZ2JDb1RXVG5ScVhnSDhLM29WSGRNbk9GQkNkdTZMbFpXSkFibEpHZ1NtNm9jaGRPaEZtam0wUG1Sc3pDR3k5U0FrUnEzWHVCc3NsMVnSAWBBVV95cUxNYklYSUlBanlVV0lET054UHJSWDNFWFRFcm9pbV9EVFpTMTZLZmdlMTJSaWw5em5WVU1pcEl2d3ZuNk9tMWx1SE1ocWdRWERHNldLWDZTZlMzWGlxSExEekI?oc=5"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "엔비디아의 독주에 대한 균열 조짐과 공급망 다변화 관련 보도가 지속되고 있습니다."
+      "reason": "엔비디아의 AI 독점 균열 조짐과 공급망 다변화 보도가 이어지며 시장 영향이 계속되고 있습니다."
     }
   },
   {
@@ -69,16 +69,16 @@
     "added_on": "2026-11-11",
     "candidate_since": "2026-10-28",
     "headline": {
-      "title": "몰래 클로드로 그록 학습시킨 머스크...앤트로픽에 딱 걸렸다",
-      "source": "한국경제",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80RWpQYnBGc2VQOWFMNlZYbWR6WVBNWW9xUkFfWGxNOGdZUlV3V2RoVVhQc0hjNTZOand4WXlESEVUazdjc1Jnam1LaTcycXEzUTJvVnBROVRhdw?oc=5"
+      "title": "AI 권력 독점 막자던 앤트로픽…가장 강력한 도구는 '우리만 쓴다'",
+      "source": "스브스프리미엄",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yc0tCRHEwbi1XM0hITElDTlUyYjlPU1ZvM1FkZHZVeF9jRVR1eTcwQkNMajFRUVlMNi1NLTlTVG92ZGpxaFlHMlBmbEZUY0dGYzJidEpUNA?oc=5"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "스페이스X의 클로드 무단 도용 논란 등 앤트로픽 관련 이슈 보도가 이어지고 있습니다."
+      "reason": "앤트로픽의 개인정보 수집 논란 및 독점 우려 관련 보도가 지속되며 시장의 관심이 유지되고 있습니다."
     }
   },
   {
@@ -108,16 +108,16 @@
     "added_by": "gemini",
     "added_on": "2026-10-23",
     "headline": {
-      "title": "손정의 어쩌나…소프트뱅크 ‘부도 위험’ 경고음, 금융위기 후 최고",
-      "source": "한국경제",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mWmRiV1JkaU0wc01iay1IVTN2bHY0TXJCTnVBU05CZ295R21RT2E5MDlhQ3FTdWMwUzNxdWJ5enQ2aERBTEo4Yy12NFBvLW96cFMtdnc2SXFiZw?oc=5"
+      "title": "'상장 리츠 첫 디폴트' 제이알리츠, 벨기에 빌딩 차환 조건 합의",
+      "source": "머니투데이",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11NW5PQ2JrSWtsdHI1VkxyNk9BQk91cEFiQXdNLXZxdGZUb3ZObTlld3RYSkQzU01Db0pTbEhhYS1aUHdzNVptdVl3Z0RZOWtldUU5WWZuWnlkS01sd3J2d3g0Mm1xMlhu0gFuQVVfeXFMTkNsbHBxTFdMdWtmdThmUWY2NDc4M2xmbmRoSW5ZLUozXzhWLS1BbnMwdGF2cFdfVlc5MHRXYjhvWGhWdFRQODd3dkZpOXlWc2wtLXB2WFpuTG5wLS1YR1U0LUxZTm5oM3FFT1g1aUE?oc=5"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "소프트뱅크의 부도 위험 경고음 등 기업 신용 위험 우려 보도가 계속되고 있습니다."
+      "reason": "상장 리츠 디폴트의 차환 조건 합의 등 기업 신용 위험 및 부도 우려 보도가 이어지고 있습니다."
     }
   },
   {
@@ -147,16 +147,16 @@
     "added_on": "2026-10-20",
     "candidate_since": "2026-10-17",
     "headline": {
-      "title": "산업장관, 알래스카 신임 주지사와 ’알래스카 LNG’ 사업 논의",
-      "source": "연합뉴스TV",
-      "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWV9fY0ExRTJPeEdBb1BUS09mSEpsNmRnZkMyYVEzd3FLT0c5Sk5ldEdIV01VYUpIMjZmakJFZEE3MDEtVHp1emNkYXJVaU1GZVNGUjIxM0kzTWJQRXlQUlU3UklQaHM?oc=5"
+      "title": "한-알래스카 LNG 협력…상업적 합리성 원칙 재확인",
+      "source": "에너지타임즈",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ERVE5WEFlc3gyVl84YmtRMG9WNWJNSXpEWHB4bi1qSWRlUVVadHdXWXZYYjF4dnlydDZhWW5nYVRmdThxdWM3aEdRYm41QTZyNUl5ZEVVOHZsUUQydEpoWXRfV2pGTzVNTGpTdw?oc=5"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "한국 산업통상자원부 장관과 알래스카 주지사의 LNG 사업 협력 논의가 전해졌습니다."
+      "reason": "한미 간 알래스카 LNG 사업 및 북극 협력 논의가 상업적 합리성 원칙 아래 지속되고 있습니다."
     }
   },
   {
@@ -228,16 +228,16 @@
     "added_on": "2026-10-15",
     "candidate_since": "2026-10-11",
     "headline": {
-      "title": "'AI 사이버공격'에 와이오밍주 비상사태 선포‥주방위군 투입",
-      "source": "MBC 뉴스",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnNmhXU0xkaUdtSmlFTWJab1Y4S0FHWl9KT3JjUUtLR2xTOEZXMEpxRElLVllwN2prdy13TjhVczFTMVFKUWJrQ1R6bXpXTzZkYzkxRnMxcS01ZG5wdTk3Sk1DVkZXWEF4SDMyOXBXZE5BZkRIVFHSAXZBVV95cUxOeldENUNsLTA4Y0FfZVA0dTRkY2hDcWNvUTVnTng1SjBWUVV1eVQtbjdGUzdvYVl0MXhyb1FYdG9GcXkzcVFDMmhQZ0tKYjdzUmlhRFcyMW5pUXctMm1ZU1lxSi15YVEweUJjN0lhMTRoZkxJSi1R?oc=5"
+      "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+      "source": "보안뉴스",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "미국 와이오밍주의 AI 사이버 공격 비상사태 선포 등 사이버 보안 리스크 보도가 잇따르고 있습니다."
+      "reason": "AI를 활용한 사이버 공격 확산으로 미국 주정부가 비상사태를 선포하는 등 보안 리스크가 고조되고 있습니다."
     }
   },
   {
@@ -349,16 +349,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
-      "verdict": "강화",
-      "reason": "미 국채 10년물 금리가 연말 5%를 돌파하는 등 글로벌 채권 매도세가 심화되었습니다."
+      "verdict": "유지",
+      "reason": "미 국채 금리가 연말 최고치를 기록하는 등 글로벌 채권 매도세가 이어지고 있습니다."
     },
     "headline": {
-      "title": "美 이란 재공습 검토에 국채금리 급등…10년물 25년 만에 연말 5% 돌파 눈앞",
-      "source": "뉴스핌",
+      "title": "2026년 마지막 날 미 국채 금리...\"27년 만에 최고\"",
+      "source": "YTN",
       "date": "2026-12-31",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01VXJ4OEl5OHpxZ0VSdk43TndyVTlXQWUwcnhSRzlXNHVXU2loMWVTeFJGMDhwVE83OFhxVTJldVNiMXJOZHlGd3VpQlN1RVdYWmdwQ0J2UkVpX29t?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tak9CaXBQeFVmTFNfTVVTWWJ0dmxnd1BLRGpESUVrSzd3bXBLMDNnbkZuRl9BUnp2eFNzaC1fSW1GajNZTkVENTR1cGQ5NTJYRDVGdWY2OHpYOEYzOHc?oc=5"
     }
   },
   {
@@ -391,10 +391,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "코스피 반도체 하락세 속에서 개인 신용융자 잔고 증가세가 이어지고 있습니다."
+      "reason": "반도체 충격 속에 코스피가 하락 마감하고 신용융자 잔고가 높은 수준을 나타내고 있습니다."
     },
     "headline": {
       "title": "코스피, 반도체 쇼크에 1%대 하락…5177.80 폐장",
@@ -432,10 +432,10 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "일본은행 금리 인상 가시화와 엔화 환율 변동성에 대한 보도가 지속되고 있습니다."
+      "reason": "일본은행의 금리 인상 가시화와 엔화 변동성에 따른 캐리 트레이드 영향이 관찰되고 있습니다."
     },
     "headline": {
       "title": "금리인상 가시화에 엔화 강세…\"엔캐리 트레이드 이번엔 달라\"",
@@ -474,16 +474,16 @@
     "added_by": "claude",
     "added_on": "2026-10-11",
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "AI 고용시장의 구조적 변화와 미 고용 지표에 대한 시장 관망세가 이어지고 있습니다."
+      "reason": "미국 12월 고용지표 발표를 앞두고 연준의 추가 금리 인상 여부에 관심이 집중되고 있습니다."
     },
     "headline": {
-      "title": "데이터센터 건설직 +10만, 신입 개발자 채용 -40%… ‘조용한 채용 동결’이 드러낸 AI 고용시장의 두 얼굴",
-      "source": "유스연합",
-      "date": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ydmY2aUNyWFBHaExzck94ZmZYR05uUU9URE1LTkdCMWlSYnhLcHBoelluTjlycGJpbzVWLXdwWE80WFJSTUhkUHZocmNWTkxhWU9V?oc=5"
+      "title": "미국 12월 고용지표, 연준 추가 금리인상 여부 가를 분수령",
+      "source": "데일리바이트",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVcyV1VDQmFNd3lLdGJjWV84RjM2ZlNGZFdEb2ZSU3ZPWFRQczZsdGFzVEZEZnZVUXB4RWhjUzhvMl9haWhuZDhxSlkxQVpLR3V0V1cxX25QNmQwUzAteUJlYVhBT1dKTDhhOVZQTGJaUDVEdVNId25xeF92WHVOTFA4V0VaM21xM2VKNG1RRmU0bFhiZWpGYQ?oc=5"
     }
   },
   {
@@ -558,16 +558,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "중동 지역 긴장이 이어지는 가운데 국제 유가가 변동성을 보이고 있습니다."
+      "reason": "미국의 이란 공습 재개 검토 소식에 국제유가가 급등하며 지정학적 리스크가 고조되었습니다."
     },
     "headline": {
-      "title": "국제유가, 중동긴장 악화 속 2주 상승 후 보합세",
-      "source": "연합뉴스",
-      "date": "2026-12-28",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oVncxb0F5bzBqRzVRM2V1VlNfUXJOMEpvTXpCTy00ejh5dUZKOVhBSUpsWDZDeVFtOXBudGN2bjJqb3JEbFlkV1RNbHR3cHYzTGNqOTJNaDBzaWfSAWBBVV95cUxPMHFZZG5CNUpqMm9ZSVpOaTVfRElMdEN1S0t6aEtHamw5MXZuS0M2Rk5peTJnWUxJM0o1aE13UkFLNjN0OFoxaC1OUE1SYklpLUdDYzZYd3ZDem03bXZfVHI?oc=5"
+      "title": "[뉴욕유가] 트럼프 이란 공습 재개 검토에 급등…WTI 5.91%↑",
+      "source": "연합인포맥스",
+      "date": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04TlhKV3ZCRWt6ZXBrdW9uczF4UGpQSV81a1VwLWY0NmY1anM0MTdFVy1TdmdUelp0ODBXMFRVUXRtLXlGbHB2THNlU1lnWmhIVkVhOWo4SlNzT3U5eERweWhJcDQ1bWxxN05ubnlMaHPSAXRBVV95cUxOSm9xel9wYTRza2owamlxVnk0ZjVfQ2xIMXNuUkpxRDZNNkwzWHd5cHh6aFcyUDdKZ1FVYWZRNWFrSjdSWGh4dUJ6T0xZQ214RnhVVkpueU9NZWs1RS1TX1psRHA4WXhGR2RjMkNXYWdreVd4NQ?oc=5"
     }
   },
   {
@@ -596,10 +596,10 @@
     ],
     "notes": "구조테마 층. 수년 주기로 잘 안 뒤집히나 실적 시즌마다 변동성 확대.\n[10-11 검증] 빅테크 4사 2026 설비투자 전망 약 7,250억 달러, 엔비디아 10월 첫 주 사상 최고가 후 조정, 버블 경고 확산. 7/28 코스피 반도체 레버리지 붕괴(-10.84%). 키워드는 언급량이 66일 중 57일 100건 포화라 더 좁힘.",
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "빅테크의 데이터센터 투자 확대 전망과 AI 밸류에이션 경고 보도가 이어지고 있습니다."
+      "reason": "AI 거품 경고와 데이터센터 투자 지속 전망이 교차하며 구조적 테마 영향이 이어지고 있습니다."
     },
     "headline": {
       "title": "골드만삭스, \"내년 미국 AI 데이터센터 투자 더 늘어난다\"",
@@ -637,16 +637,16 @@
       "change": "dormant->active"
     },
     "last_review": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "by": "gemini",
       "verdict": "유지",
-      "reason": "트럼프의 자동차 관세 인상 언급으로 통상 불확실성이 지속되고 있습니다."
+      "reason": "트럼프의 캐나다산 자동차 관세 인상 발표로 무역 갈등 불확실성이 지속되고 있습니다."
     },
     "headline": {
-      "title": "트럼프, 캐나다 자동차·부품 관세 인상하며 한국도 언급…새해 무역 긴장 고조",
-      "source": "키즈맘",
+      "title": "트럼프, 캐나다산 자동차 관세 인상...북미 무역 갈등 격화",
+      "source": "BBC",
       "date": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XY2J0YnU2UkNYS1UtRHNSSmFLZjNDTDJQVzZ4Z1BxNUdjSXVuUlh1QkhoUDk2ZllybnJLb183Rm5id2lRdmZrckFYT0xFckZ6TjVNSmMwN2lTMzdRR2JnUjZiN2h6aWZt?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5"
     }
   },
   {

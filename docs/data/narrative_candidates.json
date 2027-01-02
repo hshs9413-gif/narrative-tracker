@@ -1,5 +1,59 @@
 [
   {
+    "key": "공공기관및기업개인정보유출사태",
+    "name": "공공기관 및 기업 개인정보 유출 사태",
+    "first_seen": "2026-12-21",
+    "days_seen": 11,
+    "last_seen": "2027-01-02",
+    "why": "글로벌 AI 해킹 피해 확대 및 비상사태 선포 등 사이버 보안 리스크를 추적 중입니다.",
+    "evidence": [
+      {
+        "title": "미국 와이오밍 주지사, 주 정부 겨냥 사이버 공격에 비상사태 선포",
+        "source": "보안뉴스",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0Z3F2bXQzdXJfVWg0OVQ2S3RLcHhXWjlFZkNlNE9lNGY1OWxub1dCQ3VfNUFaRWhTYVcySHp1Y3VSekZEb0hucVh6MXJxN1o5SGN5QllYZDA4UGZXd2tabHFwVXppSzZGdF9B?oc=5"
+      },
+      {
+        "title": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+        "source": "머니투데이",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdlBEMmpqbDVKaFNrLW1BYTJlbmdra2o5dDVGU05yU255aWNlOXJSVjBXY3MwTzBtNHNBNXdwYlRyRUtKUTlTWlo3aTFsenY5SzJKaDFpSXVRMnVyVW5ZbWFqaE1NdENK0gFuQVVfeXFMTTNCaWpoUWFDTTlNbVBud21RQ21LcWU0cjhvNlEzdUtjOEFjV0xqbXhNM2cxUGtKclEtZXFZRDdnSUFtYnYwaFJqbmFsMldYSm5ETHpVZVZMVHhzRmJ5V0FFZWdyeUpXeXV1TTdEa1E?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "미국의중국산자동차판매금지입법추진",
+    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
+    "first_seen": "2026-12-18",
+    "days_seen": 7,
+    "last_seen": "2027-01-02",
+    "why": "미국의 중국차 15년 진출 금지 법안 서명 등 무역 장벽 강화 영향을 관찰합니다.",
+    "evidence": [
+      {
+        "title": "트럼프, ‘중국차 미 진출 15년 금지’법 서명…중 반격 예고",
+        "source": "한겨레",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jUTN2UDBBcDl3bDI1dXYtSTJWT3RGYlpQWFpVdG4xOW1DdlRIQTV5MHJ1LUhoZFp6dHU2bU5ZTm5BUkpFd3BYcXYydzV5cVN2WWQyeTRhRTg4Q2kzTDRUV09ZTjk5WHN4SlRXWA?oc=5"
+      }
+    ]
+  },
+  {
+    "key": "트럼프반도체수출통제법서명거부",
+    "name": "트럼프 반도체 수출통제법 서명 거부",
+    "first_seen": "2026-12-28",
+    "days_seen": 6,
+    "last_seen": "2027-01-02",
+    "why": "트럼프의 반도체 수출 규제 법안 서명 거부에 따른 정책적 불확실성을 추적합니다.",
+    "evidence": [
+      {
+        "title": "트럼프가 서명 거부한 반도체 수출 규제 법안, 그래도 법이 된다고?",
+        "source": "네이버페이 머니스토리",
+        "date": "2027-01-02",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByRUtIYnM4Y1lGd00zMFk4VFpjZHZicnhHcEFwOHFMeDdXNmp4bjd6VVFRYk9XbVJPV0ZJbWpkekhQZXdLVDJoWkpSTGRnTmZoZDk1VHNCc3E?oc=5"
+      }
+    ]
+  },
+  {
     "key": "미연준기준금리인상및정책갈등",
     "name": "미 연준 기준금리 인상 및 정책 갈등",
     "first_seen": "2026-12-13",
@@ -18,60 +72,6 @@
         "source": "Realtor.com",
         "date": "2026-12-31",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTEdkNThLSzE3YkxfZ2N2Z28zSFg1ZmJMbWRUM1F6MF9EQ0pTenc5aVVYZXZVTDZ0SVYzOTYwLWVYTGZPSE15VDRoTGhFVnpPTHg1T3BwUUR2enFob2xkLU94cnIwaWxzMWd3UW9aMUJBZVpxN2ZmdVJ2cVR6RHB0aUJJTmpIM2dDTUVFZ0JNZFM2UGRu?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "공공기관및기업개인정보유출사태",
-    "name": "공공기관 및 기업 개인정보 유출 사태",
-    "first_seen": "2026-12-21",
-    "days_seen": 10,
-    "last_seen": "2027-01-01",
-    "why": "해외 정부 웹사이트 변조 및 AI 활용 사이버 공격 등 글로벌 해킹 이슈가 이어져 관찰이 필요합니다.",
-    "evidence": [
-      {
-        "title": "검은 화면으로 바뀐 프랑스 하원 웹사이트... 총선 사이트까지 변조돼 검찰 수사",
-        "source": "보안뉴스",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DWWI2MjdHMDl3c2x3VmhyTllqV200UzNvdlk4ZDhpRmZqc3dkLUVHbF9nZFJPeGdBaEd1azZDZlFDYk1SVXBraXNmak5VbUJNVktnYlREaXRpME5tbUJxbzV4eFF4R1k5RDM4?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "트럼프반도체수출통제법서명거부",
-    "name": "트럼프 반도체 수출통제법 서명 거부",
-    "first_seen": "2026-12-28",
-    "days_seen": 5,
-    "last_seen": "2027-01-01",
-    "why": "대중 반도체 규제 및 글로벌 기술주에 미칠 정치적 불확실성을 추적하고 있습니다.",
-    "evidence": [
-      {
-        "title": "트럼프, 캐나다 자동차·부품 관세 인상하며 한국도 언급…새해 무역 긴장 고조",
-        "source": "키즈맘",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XY2J0YnU2UkNYS1UtRHNSSmFLZjNDTDJQVzZ4Z1BxNUdjSXVuUlh1QkhoUDk2ZllybnJLb183Rm5id2lRdmZrckFYT0xFckZ6TjVNSmMwN2lTMzdRR2JnUjZiN2h6aWZt?oc=5"
-      }
-    ]
-  },
-  {
-    "key": "미국의중국산자동차판매금지입법추진",
-    "name": "미국의 중국산 자동차 판매 금지 입법 추진",
-    "first_seen": "2026-12-18",
-    "days_seen": 6,
-    "last_seen": "2026-12-31",
-    "why": "주요국의 무역 장벽 강화 및 자동차 업계 영향 추이를 계속 관찰합니다.",
-    "evidence": [
-      {
-        "title": "中 자동차 수출, 무역장벽에 제동…EU 쿼터·브라질 관세 인상 부담",
-        "source": "아주경제",
-        "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ycVNsa2VjM3drQmRJVTZmUlBIVGJTTVBtUHF5bU8zZ0Z2Y21BZDR4VjdEZHBtRm9yZVkwRF9VUGozOEFEMlB5T1ZxTU54YVdvV0dUUXNkcTNxUQ?oc=5"
-      },
-      {
-        "title": "中자동차 수출, 무역장벽에 발목…\"내년 증가율 10% 안팎\"",
-        "source": "연합뉴스",
-        "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IeEFCR3l0dkhDbDNRUUNCbHQxQzhsVGhVQUs4bTVJQTNrbEV2N2FyVlhZSkFhQnpVUzhoMXpXbWRSZXdYZDZ3ZkJPOFkxcW5CcUlvcC1TNG01SUHSAWBBVV95cUxPdWlsYzcwdUNpbm4weVREYjQtZUlOSkRWS083eFFVTjdFaHpLakFKSld1T2tLMGJOYzVCRHlGVVFkYjdNR1hoSEgzLWJRWGdETW5VcUZmSHlFbFQ5Um5hTnE?oc=5"
       }
     ]
   },
